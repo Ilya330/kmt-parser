@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-17 09:40">
+<yml_catalog date="2026-12-17 15:38">
 <shop>
 <name>KMT5</name><company>KMT5</company><url>https://kmt5.com.ua/</url>
 <currencies><currency id="UAH" rate="1"/></currencies>
@@ -210,6 +210,7 @@
 <category id="48417745" parentId="29159238">Apple watch 38 mm / 40 mm / 41 mm</category>
 <category id="59885727" parentId="29159238">Apple watch 42 mm / 44 mm / 45 mm</category>
 <category id="30265711" parentId="29159238">Galaxy Watch</category>
+<category id="17777900" parentId="29159238">Xiaomi Mi Band 2</category>
 <category id="99057200" parentId="29159238">Xiaomi Mi Band 3 / 4</category>
 <category id="22922428" parentId="29159238">Xiaomi Mi Band 5 / 6</category>
 <category id="83441251" parentId="29159238">Xiaomi Mi Band 7</category>
@@ -739,7 +740,7 @@
 <code>789966</code>
 <name>Чохол Yind з MagSafe — Samsung S26 Ultra — Light Pink</name>
 <description><![CDATA[Чохол для Samsung S26 Ultra для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe.]]></description>
-<quantity_in_stock>5</quantity_in_stock>
+<quantity_in_stock>7</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Samsung</param>
 <param name="Модель девайса">Samsung S26 Ultra</param>
@@ -1129,7 +1130,7 @@
 <code>792959</code>
 <name>Магнітний чохол AreoArmor Pro AA-202 — iPhone 17 Pro/iPhone 18 Pro  — Black</name>
 <description><![CDATA[Чохол для iPhone 18 Pro для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень.]]></description>
-<quantity_in_stock>4</quantity_in_stock>
+<quantity_in_stock>3</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 17 Pro, Apple iPhone 18 Pro</param>
@@ -1879,7 +1880,7 @@
 <code>793256</code>
 <name>Магнітний чохол Polo Hip Hop Bear — iPhone 17 Pro Max / 18 Pro Max — Blue</name>
 <description><![CDATA[Чохол для iPhone 17 Pro Max/iPhone 18 Pro Max для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень.]]></description>
-<quantity_in_stock>3</quantity_in_stock>
+<quantity_in_stock>2</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 18 Pro Max, Apple iPhone 17 Pro Max</param>
@@ -3758,7 +3759,7 @@
 <code>788747</code>
 <name>Оригінальний TechWoven чохол — iPhone 17 Pro Max/iPhone 18 Pro Max — Black</name>
 <description><![CDATA[Чохол для iPhone 17 Pro Max/iPhone 18 Pro Max для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень.]]></description>
-<quantity_in_stock>2</quantity_in_stock>
+<quantity_in_stock>1</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 17 Pro Max, Apple iPhone 18 Pro Max</param>
@@ -3786,7 +3787,7 @@
 <code>788749</code>
 <name>Оригінальний TechWoven чохол — iPhone 17 Pro Max/iPhone 18 Pro Max — Blue</name>
 <description><![CDATA[Чохол для iPhone 17 Pro Max/iPhone 18 Pro Max для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень.]]></description>
-<quantity_in_stock>9</quantity_in_stock>
+<quantity_in_stock>8</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 17 Pro Max, Apple iPhone 18 Pro Max</param>
@@ -3978,7 +3979,7 @@
 <code>734753</code>
 <name>Силіконовий чохол оригінальний повнорозмірний — iPhone 11 — Black (18)</name>
 <description><![CDATA[Чохол для iPhone 11 для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Силіконовий матеріал забезпечує гнучкість і комфортне використання.]]></description>
-<quantity_in_stock>4</quantity_in_stock>
+<quantity_in_stock>3</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 11</param>
@@ -4041,6 +4042,37 @@
 <name>Силіконовий чохол оригінальний повнорозмірний — iPhone 11 — Cactus (61)</name>
 <description><![CDATA[Чохол для iPhone 11 для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Силіконовий матеріал забезпечує гнучкість і комфортне використання.]]></description>
 <quantity_in_stock>2</quantity_in_stock>
+<param name="Форм-фактор">Накладка</param>
+<param name="Марка">Apple</param>
+<param name="Модель девайса">Apple iPhone 11</param>
+<param name="Бренд">Apple</param>
+<param name="Опт від 5 шт">$1.87</param>
+<param name="Опт від 7 шт">$1.83</param>
+<param name="Опт від 10 шт">$1.79</param>
+<param name="Drop">$2.15</param>
+</offer>
+<offer id="ts000068663000012803" available="true">
+<url>https://kmt5.com.ua/original-silicone-case-full-size-iphone-11-dark-green-49</url>
+<price>155</price>
+<vendorprice>92</vendorprice>
+<vendorpricedoll>2.01</vendorpricedoll>
+<rrcdoll>3.41</rrcdoll>
+<currencyId>UAH</currencyId>
+<categoryId>32288668</categoryId>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMDcvMjYv0KYtMDAwMDY4NjYzXzE0LmpwZzoxMDAwOjEwMDA=.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNzcvZDcv0KYtMDAwMDY4NjYzXzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvM2MvMDIv0KYtMDAwMDY4NjYzXzUzLmpwZzoxMDAwOjEwMDA=.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMDAvZmYv0KYtMDAwMDY4NjYzXzU0LmpwZzoxMDAwOjEwMDA=.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZjkvOWIv0KYtMDAwMDY4NjYzXzU1LmpwZzoxMDAwOjEwMDA=.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZTAvNTkv0KYtMDAwMDY4NjYzXzU2LmpwZzoxMDAwOjEwMDA=.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZDIvYTUv0KYtMDAwMDY4NjYzXzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvN2UvMDQv0KYtMDAwMDY4NjYzXzMuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<vendor>Apple</vendor>
+<vendorCode>Ц-000068663</vendorCode>
+<code>734743</code>
+<name>Силіконовий чохол оригінальний повнорозмірний — iPhone 11 — Dark Green (49)</name>
+<description><![CDATA[Чохол для iPhone 11 для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Силіконовий матеріал забезпечує гнучкість і комфортне використання.]]></description>
+<quantity_in_stock>1</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 11</param>
@@ -4338,7 +4370,7 @@
 <code>742393</code>
 <name>Силіконовий чохол оригінальний повнорозмірний — iPhone 12 Pro Max 6.7&quot; — Midnight blue (8)</name>
 <description><![CDATA[Чохол для iPhone 12 Pro Max для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Силіконовий матеріал забезпечує гнучкість і комфортне використання.]]></description>
-<quantity_in_stock>5</quantity_in_stock>
+<quantity_in_stock>4</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 12 Pro Max 6.7&quot;</param>
@@ -4426,7 +4458,7 @@
 <code>750953</code>
 <name>Силіконовий чохол оригінальний повнорозмірний — iPhone 13 6.1&quot; — Black (18)</name>
 <description><![CDATA[Чохол для iPhone 13 для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Силіконовий матеріал забезпечує гнучкість і комфортне використання.]]></description>
-<quantity_in_stock>47</quantity_in_stock>
+<quantity_in_stock>45</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 13 6.1&quot;</param>
@@ -4486,7 +4518,7 @@
 <code>750954</code>
 <name>Силіконовий чохол оригінальний повнорозмірний — iPhone 13 6.1&quot; — Midnight blue (8)</name>
 <description><![CDATA[Чохол для iPhone 13 для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Силіконовий матеріал забезпечує гнучкість і комфортне використання.]]></description>
-<quantity_in_stock>24</quantity_in_stock>
+<quantity_in_stock>25</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 13 6.1&quot;</param>
@@ -4640,7 +4672,7 @@
 <code>754016</code>
 <name>Силіконовий чохол оригінальний повнорозмірний — iPhone 14 6.1&quot; — Charcoal Gray (15)</name>
 <description><![CDATA[Чохол для iPhone 14 для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Силіконовий матеріал забезпечує гнучкість і комфортне використання.]]></description>
-<quantity_in_stock>6</quantity_in_stock>
+<quantity_in_stock>5</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 14 6.1&quot;</param>
@@ -4849,36 +4881,6 @@
 <vendorCode>Ц-000072931</vendorCode>
 <code>790204</code>
 <name>Силіконовий чохол оригінальний повнорозмірний — iPhone 14 Pro 6.1&quot; — Hermes Orange (81)</name>
-<description><![CDATA[Чохол для iPhone 14 Pro для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Силіконовий матеріал забезпечує гнучкість і комфортне використання.]]></description>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Форм-фактор">Накладка</param>
-<param name="Марка">Apple</param>
-<param name="Модель девайса">Apple iPhone 14 Pro 6.1&quot;</param>
-<param name="Бренд">Apple</param>
-<param name="Опт від 5 шт">$1.87</param>
-<param name="Опт від 7 шт">$1.83</param>
-<param name="Опт від 10 шт">$1.79</param>
-<param name="Drop">$2.15</param>
-</offer>
-<offer id="ts000072931000022249" available="true">
-<url>https://kmt5.com.ua/original-silicone-case-full-size-iphone-14-pro-61-midnight-blue-8</url>
-<price>154</price>
-<vendorprice>92</vendorprice>
-<vendorpricedoll>2.01</vendorpricedoll>
-<rrcdoll>3.39</rrcdoll>
-<currencyId>UAH</currencyId>
-<categoryId>65522936</categoryId>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZjEvM2Qv0KYtMDAwMDcyOTMxXzEzLmpwZzoxMDAwOjEwMDA=.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZWMvNTMv0KYtMDAwMDcyOTMxXzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNWIvNTgv0KYtMDAwMDcyOTMxXzIwLmpwZzoxMDAwOjEwMDA=.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZGIvYzkv0KYtMDAwMDcyOTMxXzIyLmpwZzoxMDAwOjEwMDA=.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZTAvNjkv0KYtMDAwMDcyOTMxXzIzLmpwZzoxMDAwOjEwMDA=.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMDkvYTcv0KYtMDAwMDcyOTMxXzI2LmpwZzoxMDAwOjEwMDA=.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYjcvOTgv0KYtMDAwMDcyOTMxXzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<vendor>Apple</vendor>
-<vendorCode>Ц-000072931</vendorCode>
-<code>754032</code>
-<name>Силіконовий чохол оригінальний повнорозмірний — iPhone 14 Pro 6.1&quot; — Midnight Blue (8)</name>
 <description><![CDATA[Чохол для iPhone 14 Pro для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Силіконовий матеріал забезпечує гнучкість і комфортне використання.]]></description>
 <quantity_in_stock>1</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
@@ -5437,7 +5439,7 @@
 <code>772091</code>
 <name>Силіконовий чохол оригінальний повнорозмірний — iPhone 15 Pro Max — Ametist (71)</name>
 <description><![CDATA[Чохол для iPhone 15 Pro Max для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Силіконовий матеріал забезпечує гнучкість і комфортне використання.]]></description>
-<quantity_in_stock>3</quantity_in_stock>
+<quantity_in_stock>2</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 15 Pro Max</param>
@@ -5868,7 +5870,7 @@
 <code>772048</code>
 <name>Силіконовий чохол оригінальний повнорозмірний — iPhone 15 — Black (18)</name>
 <description><![CDATA[Чохол для iPhone 15 для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Силіконовий матеріал забезпечує гнучкість і комфортне використання.]]></description>
-<quantity_in_stock>5</quantity_in_stock>
+<quantity_in_stock>4</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 15</param>
@@ -5968,7 +5970,7 @@
 <code>772055</code>
 <name>Силіконовий чохол оригінальний повнорозмірний — iPhone 15 — Midnight Blue (8)</name>
 <description><![CDATA[Чохол для iPhone 15 для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Силіконовий матеріал забезпечує гнучкість і комфортне використання.]]></description>
-<quantity_in_stock>2</quantity_in_stock>
+<quantity_in_stock>1</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 15</param>
@@ -7043,7 +7045,7 @@
 <code>790214</code>
 <name>Силіконовий чохол оригінальний повнорозмірний — iPhone 16 — Hermes Orange (81)</name>
 <description><![CDATA[Чохол для iPhone 16 для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Силіконовий матеріал забезпечує гнучкість і комфортне використання.]]></description>
-<quantity_in_stock>6</quantity_in_stock>
+<quantity_in_stock>5</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 16</param>
@@ -8096,7 +8098,7 @@
 <code>790247</code>
 <name>Шкіряний чохол з MagSafe — iPhone 17 Pro Max/iPhone 18 Pro Max — Black</name>
 <description><![CDATA[Чохол для iPhone 17 Pro Max/iPhone 18 Pro Max для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe. Шкіряне оздоблення надає чохлу стриманого класичного вигляду.]]></description>
-<quantity_in_stock>15</quantity_in_stock>
+<quantity_in_stock>13</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 17 Pro Max, Apple iPhone 18 Pro Max</param>
@@ -8200,7 +8202,7 @@
 <code>790238</code>
 <name>Шкіряний чохол з MagSafe — iPhone 17 Pro/iPhone 18 Pro — Black</name>
 <description><![CDATA[Чохол для iPhone 17 Pro/iPhone 18 Pro для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe. Шкіряне оздоблення надає чохлу стриманого класичного вигляду.]]></description>
-<quantity_in_stock>17</quantity_in_stock>
+<quantity_in_stock>15</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 17 Pro, Apple iPhone 18 Pro</param>
@@ -8226,7 +8228,7 @@
 <code>790240</code>
 <name>Шкіряний чохол з MagSafe — iPhone 17 Pro/iPhone 18 Pro — Blue</name>
 <description><![CDATA[Чохол для iPhone 17 Pro/iPhone 18 Pro для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe. Шкіряне оздоблення надає чохлу стриманого класичного вигляду.]]></description>
-<quantity_in_stock>6</quantity_in_stock>
+<quantity_in_stock>5</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 17 Pro, Apple iPhone 18 Pro</param>
@@ -8329,7 +8331,7 @@
 <code>791461</code>
 <name>Full камери Armor чохол з MagSafe — iPhone 11 — Brown</name>
 <description><![CDATA[Чохол для iPhone 11 для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe. Конструкція передбачає додатковий захист зони камери.]]></description>
-<quantity_in_stock>1</quantity_in_stock>
+<quantity_in_stock>8</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 11</param>
@@ -8354,7 +8356,7 @@
 <code>791463</code>
 <name>Full камери Armor чохол з MagSafe — iPhone 12 / 12 Pro — Black</name>
 <description><![CDATA[Чохол для iPhone 12 для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe. Конструкція передбачає додатковий захист зони камери.]]></description>
-<quantity_in_stock>2</quantity_in_stock>
+<quantity_in_stock>1</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 12 6.1&quot;, Apple iPhone 12 Pro 6.1&quot;</param>
@@ -8479,7 +8481,7 @@
 <code>791480</code>
 <name>Full камери Armor чохол з MagSafe — iPhone 13 / 14 — Dark Blue</name>
 <description><![CDATA[Чохол для iPhone 13 для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe. Конструкція передбачає додатковий захист зони камери.]]></description>
-<quantity_in_stock>6</quantity_in_stock>
+<quantity_in_stock>5</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 13 6.1&quot;, Apple iPhone 14 6.1&quot;</param>
@@ -9083,7 +9085,7 @@
 <code>791517</code>
 <name>Full камери Armor чохол з MagSafe — iPhone 17 Pro Max/iPhone 18 Pro Max — Black</name>
 <description><![CDATA[Чохол для iPhone 17 Pro Max/iPhone 18 Pro Max для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe. Конструкція передбачає додатковий захист зони камери.]]></description>
-<quantity_in_stock>3</quantity_in_stock>
+<quantity_in_stock>7</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 17 Pro Max, Apple iPhone 18 Pro Max</param>
@@ -10335,6 +10337,37 @@
 <param name="Опт від 10 шт">$2.74</param>
 <param name="Drop">$3.28</param>
 </offer>
+<offer id="ts000083274000031429" available="true">
+<url>https://kmt5.com.ua/smoky-case-with-magsafe-iphone-14-pro-cherry-red</url>
+<price>228</price>
+<vendorprice>140</vendorprice>
+<vendorpricedoll>3.07</vendorpricedoll>
+<rrcdoll>5.0</rrcdoll>
+<currencyId>UAH</currencyId>
+<categoryId>65522936</categoryId>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMzAvNjMv0KYtMDAwMDgzMjc0XzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMGIvY2Qv0KYtMDAwMDgzMjc0XzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMjEvMWIv0KYtMDAwMDgzMjc0XzMuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNDIvMGEv0KYtMDAwMDgzMjc0XzQuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYjcvMmIv0KYtMDAwMDgzMjc0XzUuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZTAvMjMv0KYtMDAwMDgzMjc0XzYuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvOTIvMzEv0KYtMDAwMDgzMjc0XzcuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNDkvZWYv0KYtMDAwMDgzMjc0XzguanBnOjEwMDA6MTAwMA==.jpg</picture>
+<vendor>Все</vendor>
+<vendorCode>Ц-000083274</vendorCode>
+<code>790382</code>
+<name>Чохол Smoky з MagSafe — iPhone 14 Pro — Cherry Red</name>
+<description><![CDATA[Чохол для iPhone 14 Pro для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe.]]></description>
+<quantity_in_stock>3</quantity_in_stock>
+<param name="Форм-фактор">Накладка</param>
+<param name="Марка">Apple</param>
+<param name="Модель девайса">Apple iPhone 14 Pro 6.1&quot;</param>
+<param name="Бренд">Apple</param>
+<param name="Опт від 5 шт">$2.86</param>
+<param name="Опт від 7 шт">$2.8</param>
+<param name="Опт від 10 шт">$2.74</param>
+<param name="Drop">$3.28</param>
+</offer>
 <offer id="ts000083274000031428" available="true">
 <url>https://kmt5.com.ua/smoky-case-with-magsafe-iphone-14-pro-coffee-brown</url>
 <price>233</price>
@@ -10749,7 +10782,7 @@
 <code>790409</code>
 <name>Чохол Smoky з MagSafe — iPhone 15 Pro — Cherry Red</name>
 <description><![CDATA[Чохол для iPhone 15 Pro для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe.]]></description>
-<quantity_in_stock>4</quantity_in_stock>
+<quantity_in_stock>5</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 15 Pro</param>
@@ -11036,7 +11069,7 @@
 <code>790396</code>
 <name>Чохол Smoky з MagSafe — iPhone 15 — Light Pink</name>
 <description><![CDATA[Чохол для iPhone 15 для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe.]]></description>
-<quantity_in_stock>2</quantity_in_stock>
+<quantity_in_stock>1</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 15</param>
@@ -11803,7 +11836,7 @@
 <code>790497</code>
 <name>Чохол Smoky з MagSafe — iPhone 17 Pro Max/iPhone 18 Pro Max — Gray</name>
 <description><![CDATA[Чохол для iPhone 17 Pro Max/iPhone 18 Pro Max для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe.]]></description>
-<quantity_in_stock>3</quantity_in_stock>
+<quantity_in_stock>4</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 17 Pro Max, Apple iPhone 18 Pro Max</param>
@@ -13766,7 +13799,7 @@
 <code>791627</code>
 <name>Чохол Wave з MagSafe — iPhone 17 Pro Max/iPhone 18 Pro Max — Pink</name>
 <description><![CDATA[Чохол для iPhone 17 Pro Max/iPhone 18 Pro Max для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe.]]></description>
-<quantity_in_stock>4</quantity_in_stock>
+<quantity_in_stock>9</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 17 Pro Max, Apple iPhone 18 Pro Max</param>
@@ -14045,6 +14078,32 @@
 <name>Чохол Wave з MagSafe — iPhone 17 — Brown</name>
 <description><![CDATA[Чохол для iPhone 17 для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe.]]></description>
 <quantity_in_stock>7</quantity_in_stock>
+<param name="Форм-фактор">Накладка</param>
+<param name="Марка">Apple</param>
+<param name="Модель девайса">Apple iPhone 17</param>
+<param name="Бренд">Apple</param>
+<param name="Опт від 5 шт">$3.26</param>
+<param name="Опт від 7 шт">$3.2</param>
+<param name="Опт від 10 шт">$3.13</param>
+<param name="Drop">$3.74</param>
+</offer>
+<offer id="ts000084034000031922" available="true">
+<url>https://kmt5.com.ua/wave-case-with-magsafe-iphone-17-lavander</url>
+<price>284</price>
+<vendorprice>160</vendorprice>
+<vendorpricedoll>3.5</vendorpricedoll>
+<rrcdoll>6.24</rrcdoll>
+<currencyId>UAH</currencyId>
+<categoryId>54622491</categoryId>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYTcvNTEv0KYtMDAwMDg0MDM0XzUuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNzIvYTgv0KYtMDAwMDg0MDM0XzcuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZGIvYmMv0KYtMDAwMDg0MDM0XzYuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<vendor>Apple</vendor>
+<vendorCode>Ц-000084034</vendorCode>
+<code>791610</code>
+<name>Чохол Wave з MagSafe — iPhone 17 — Lavander</name>
+<description><![CDATA[Чохол для iPhone 17 для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe.]]></description>
+<quantity_in_stock>3</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 17</param>
@@ -22731,7 +22790,7 @@
 <code>779012</code>
 <name>OC матовий чохол з MagSafe — iPhone 11 — Black</name>
 <description><![CDATA[Чохол для iPhone 11 для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe. Матова поверхня має стриманий вигляд і менш помітні сліди дотиків.]]></description>
-<quantity_in_stock>3</quantity_in_stock>
+<quantity_in_stock>2</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 11</param>
@@ -22761,6 +22820,58 @@
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 11</param>
+<param name="Бренд">Apple</param>
+<param name="Опт від 5 шт">$2.28</param>
+<param name="Опт від 7 шт">$2.24</param>
+<param name="Опт від 10 шт">$2.19</param>
+<param name="Drop">$2.62</param>
+</offer>
+<offer id="ts000079246000027131" available="true">
+<url>https://kmt5.com.ua/oc-matte-case-with-magsafe-iphone-11-grey</url>
+<price>181</price>
+<vendorprice>112</vendorprice>
+<vendorpricedoll>2.45</vendorpricedoll>
+<rrcdoll>3.97</rrcdoll>
+<currencyId>UAH</currencyId>
+<categoryId>32288668</categoryId>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNjEvZjUv0KYtMDAwMDc5MjQ2XzQuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMjMvZjIv0KYtMDAwMDc5MjQ2XzkuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYWYvOTkv0KYtMDAwMDc5MjQ2XzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<vendor>Все</vendor>
+<vendorCode>Ц-000079246</vendorCode>
+<code>779011</code>
+<name>OC матовий чохол з MagSafe — iPhone 11 — Grey</name>
+<description><![CDATA[Чохол для iPhone 11 для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe. Матова поверхня має стриманий вигляд і менш помітні сліди дотиків.]]></description>
+<quantity_in_stock>3</quantity_in_stock>
+<param name="Форм-фактор">Накладка</param>
+<param name="Марка">Apple</param>
+<param name="Модель девайса">Apple iPhone 11</param>
+<param name="Бренд">Apple</param>
+<param name="Опт від 5 шт">$2.28</param>
+<param name="Опт від 7 шт">$2.24</param>
+<param name="Опт від 10 шт">$2.19</param>
+<param name="Drop">$2.62</param>
+</offer>
+<offer id="ts000079247000027136" available="true">
+<url>https://kmt5.com.ua/oc-matte-case-with-magsafe-iphone-1212-pro-61-black</url>
+<price>181</price>
+<vendorprice>112</vendorprice>
+<vendorpricedoll>2.45</vendorpricedoll>
+<rrcdoll>3.97</rrcdoll>
+<currencyId>UAH</currencyId>
+<categoryId>36174719</categoryId>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvOWUvNTgv0KYtMDAwMDc5MjQ3XzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvM2UvNDEv0KYtMDAwMDc5MjQ3XzYuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZWEvMmQv0KYtMDAwMDc5MjQ3XzEwLmpwZzoxMDAwOjEwMDA=.jpg</picture>
+<vendor>Все</vendor>
+<vendorCode>Ц-000079247</vendorCode>
+<code>779016</code>
+<name>OC матовий чохол з MagSafe — iPhone 12 / 12 Pro 6.1&quot; — Black</name>
+<description><![CDATA[Чохол для iPhone 12 для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe. Матова поверхня має стриманий вигляд і менш помітні сліди дотиків.]]></description>
+<quantity_in_stock>5</quantity_in_stock>
+<param name="Форм-фактор">Накладка</param>
+<param name="Марка">Apple</param>
+<param name="Модель девайса">Apple iPhone 12 Pro 6.1&quot;, Apple iPhone 12 6.1&quot;</param>
 <param name="Бренд">Apple</param>
 <param name="Опт від 5 шт">$2.28</param>
 <param name="Опт від 7 шт">$2.24</param>
@@ -22835,10 +22946,36 @@
 <code>779037</code>
 <name>OC матовий чохол з MagSafe — iPhone 13 Pro Max — Pink</name>
 <description><![CDATA[Чохол для iPhone 13 Pro Max для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe. Матова поверхня має стриманий вигляд і менш помітні сліди дотиків.]]></description>
-<quantity_in_stock>1</quantity_in_stock>
+<quantity_in_stock>6</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 13 Pro Max 6.7&quot;</param>
+<param name="Бренд">Apple</param>
+<param name="Опт від 5 шт">$2.28</param>
+<param name="Опт від 7 шт">$2.24</param>
+<param name="Опт від 10 шт">$2.19</param>
+<param name="Drop">$2.62</param>
+</offer>
+<offer id="ts000079333000027148" available="true">
+<url>https://kmt5.com.ua/oc-matte-case-with-magsafe-iphone-13-pro-black</url>
+<price>180</price>
+<vendorprice>112</vendorprice>
+<vendorpricedoll>2.45</vendorpricedoll>
+<rrcdoll>3.96</rrcdoll>
+<currencyId>UAH</currencyId>
+<categoryId>70706401</categoryId>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMGUvY2Ev0KYtMDAwMDc5MzMzXzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZDEvOGYv0KYtMDAwMDc5MzMzXzYuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMjMvNzgv0KYtMDAwMDc5MzMzXzkuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<vendor>Все</vendor>
+<vendorCode>Ц-000079333</vendorCode>
+<code>779031</code>
+<name>OC матовий чохол з MagSafe — iPhone 13 Pro — Black</name>
+<description><![CDATA[Чохол для iPhone 13 Pro для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe. Матова поверхня має стриманий вигляд і менш помітні сліди дотиків.]]></description>
+<quantity_in_stock>11</quantity_in_stock>
+<param name="Форм-фактор">Накладка</param>
+<param name="Марка">Apple</param>
+<param name="Модель девайса">Apple iPhone 13 Pro 6.1&quot;</param>
 <param name="Бренд">Apple</param>
 <param name="Опт від 5 шт">$2.28</param>
 <param name="Опт від 7 шт">$2.24</param>
@@ -22894,7 +23031,7 @@
 <code>791189</code>
 <name>OC матовий чохол з MagSafe — iPhone 13 Pro — White</name>
 <description><![CDATA[Чохол для iPhone 13 Pro для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe. Матова поверхня має стриманий вигляд і менш помітні сліди дотиків.]]></description>
-<quantity_in_stock>2</quantity_in_stock>
+<quantity_in_stock>3</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 13 Pro 6.1&quot;</param>
@@ -23034,6 +23171,39 @@
 <param name="Опт від 10 шт">$2.19</param>
 <param name="Drop">$2.62</param>
 </offer>
+<offer id="ts000079336000031695" available="true">
+<url>https://kmt5.com.ua/oc-matte-case-with-magsafe-iphone-14-pro-max-white</url>
+<price>178</price>
+<vendorprice>112</vendorprice>
+<vendorpricedoll>2.45</vendorpricedoll>
+<rrcdoll>3.91</rrcdoll>
+<currencyId>UAH</currencyId>
+<categoryId>65522936</categoryId>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMjEvOTAv0KYtMDAwMDc5MzM2XzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZjUvYzYv0KYtMDAwMDc5MzM2XzYuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNzMvNDYv0KYtMDAwMDc5MzM2XzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNWMvOWUv0KYtMDAwMDc5MzM2XzMuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNzQvMWIv0KYtMDAwMDc5MzM2XzQuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZWIvYTEv0KYtMDAwMDc5MzM2XzUuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZjYvYTUv0KYtMDAwMDc5MzM2XzcuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMmEvYzkv0KYtMDAwMDc5MzM2XzguanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNmEvMDcv0KYtMDAwMDc5MzM2XzkuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMmIvZmYv0KYtMDAwMDc5MzM2XzEwLmpwZzoxMDAwOjEwMDA=.jpg</picture>
+<vendor>Все</vendor>
+<vendorCode>Ц-000079336</vendorCode>
+<code>791195</code>
+<name>OC матовий чохол з MagSafe — iPhone 14 Pro Max — White</name>
+<description><![CDATA[Чохол для iPhone 14 Pro Max для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe. Матова поверхня має стриманий вигляд і менш помітні сліди дотиків.]]></description>
+<quantity_in_stock>1</quantity_in_stock>
+<param name="Форм-фактор">Накладка</param>
+<param name="Марка">Apple</param>
+<param name="Модель девайса">Apple iPhone 14 Pro Max 6.7&quot;</param>
+<param name="Бренд">Apple</param>
+<param name="Опт від 5 шт">$2.28</param>
+<param name="Опт від 7 шт">$2.24</param>
+<param name="Опт від 10 шт">$2.19</param>
+<param name="Drop">$2.62</param>
+</offer>
 <offer id="ts000079335000027155" available="true">
 <url>https://kmt5.com.ua/oc-matte-case-with-magsafe-iphone-14-pro-grey</url>
 <price>180</price>
@@ -23132,6 +23302,39 @@
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 15 Plus</param>
+<param name="Бренд">Apple</param>
+<param name="Опт від 5 шт">$2.28</param>
+<param name="Опт від 7 шт">$2.24</param>
+<param name="Опт від 10 шт">$2.19</param>
+<param name="Drop">$2.62</param>
+</offer>
+<offer id="ts000079339000031696" available="true">
+<url>https://kmt5.com.ua/oc-matte-case-with-magsafe-iphone-15-pro-white</url>
+<price>181</price>
+<vendorprice>112</vendorprice>
+<vendorpricedoll>2.45</vendorpricedoll>
+<rrcdoll>3.97</rrcdoll>
+<currencyId>UAH</currencyId>
+<categoryId>16203878</categoryId>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNTUvZGIv0KYtMDAwMDc5MzM5XzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMGMvMDkv0KYtMDAwMDc5MzM5XzYuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNmUvNWIv0KYtMDAwMDc5MzM5XzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYjUvZjgv0KYtMDAwMDc5MzM5XzMuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMTQvZGIv0KYtMDAwMDc5MzM5XzQuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYjAvY2Ev0KYtMDAwMDc5MzM5XzUuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZWMvOTAv0KYtMDAwMDc5MzM5XzcuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvODgvZTUv0KYtMDAwMDc5MzM5XzguanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvY2UvYmYv0KYtMDAwMDc5MzM5XzkuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMzQvOGIv0KYtMDAwMDc5MzM5XzEwLmpwZzoxMDAwOjEwMDA=.jpg</picture>
+<vendor>Все</vendor>
+<vendorCode>Ц-000079339</vendorCode>
+<code>791196</code>
+<name>OC матовий чохол з MagSafe — iPhone 15 Pro — White</name>
+<description><![CDATA[Чохол для iPhone 15 Pro для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe. Матова поверхня має стриманий вигляд і менш помітні сліди дотиків.]]></description>
+<quantity_in_stock>1</quantity_in_stock>
+<param name="Форм-фактор">Накладка</param>
+<param name="Марка">Apple</param>
+<param name="Модель девайса">Apple iPhone 15 Pro</param>
 <param name="Бренд">Apple</param>
 <param name="Опт від 5 шт">$2.28</param>
 <param name="Опт від 7 шт">$2.24</param>
@@ -23255,6 +23458,31 @@
 <name>OC матовий чохол з MagSafe — iPhone 16 Pro — Black</name>
 <description><![CDATA[Чохол для iPhone 16 Pro для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe. Матова поверхня має стриманий вигляд і менш помітні сліди дотиків.]]></description>
 <quantity_in_stock>17</quantity_in_stock>
+<param name="Форм-фактор">Накладка</param>
+<param name="Марка">Apple</param>
+<param name="Модель девайса">Apple iPhone 16 Pro</param>
+<param name="Бренд">Apple</param>
+<param name="Опт від 5 шт">$2.28</param>
+<param name="Опт від 7 шт">$2.24</param>
+<param name="Опт від 10 шт">$2.19</param>
+<param name="Drop">$2.62</param>
+</offer>
+<offer id="ts000079810000027775" available="true">
+<url>https://kmt5.com.ua/oc-matte-case-with-magsafe-iphone-16-pro-gray</url>
+<price>181</price>
+<vendorprice>112</vendorprice>
+<vendorpricedoll>2.45</vendorpricedoll>
+<rrcdoll>3.98</rrcdoll>
+<currencyId>UAH</currencyId>
+<categoryId>60652165</categoryId>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZGEvZWEv0KYtMDAwMDc5ODEwXzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNjkvOTgv0KYtMDAwMDc5ODEwXzUuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<vendor>Все</vendor>
+<vendorCode>Ц-000079810</vendorCode>
+<code>780117</code>
+<name>OC матовий чохол з MagSafe — iPhone 16 Pro — Gray</name>
+<description><![CDATA[Чохол для iPhone 16 Pro для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe. Матова поверхня має стриманий вигляд і менш помітні сліди дотиків.]]></description>
+<quantity_in_stock>2</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 16 Pro</param>
@@ -23462,32 +23690,7 @@
 <code>788083</code>
 <name>OC матовий чохол з MagSafe — iPhone 17 Pro Max/iPhone 18 Pro Max — Dark Blue</name>
 <description><![CDATA[Чохол для iPhone 17 Pro Max/iPhone 18 Pro Max для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe. Матова поверхня має стриманий вигляд і менш помітні сліди дотиків.]]></description>
-<quantity_in_stock>13</quantity_in_stock>
-<param name="Форм-фактор">Накладка</param>
-<param name="Марка">Apple</param>
-<param name="Модель девайса">Apple iPhone 17 Pro Max, Apple iPhone 18 Pro Max</param>
-<param name="Бренд">Apple</param>
-<param name="Опт від 5 шт">$2.28</param>
-<param name="Опт від 7 шт">$2.24</param>
-<param name="Опт від 10 шт">$2.19</param>
-<param name="Drop">$2.62</param>
-</offer>
-<offer id="ts000082161-93314" available="true">
-<url>https://kmt5.com.ua/oc-matte-case-with-magsafe-iphone-17-pro-max-gray</url>
-<price>177</price>
-<vendorprice>112</vendorprice>
-<vendorpricedoll>2.45</vendorpricedoll>
-<rrcdoll>3.89</rrcdoll>
-<currencyId>UAH</currencyId>
-<categoryId>16060343</categoryId>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYWYvOTkv0KYtMDAwMDgyMTYxXzguanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvODIvYmMv0KYtMDAwMDgyMTYxXzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<vendor>Все</vendor>
-<vendorCode>Ц-000082161</vendorCode>
-<code>788086</code>
-<name>OC матовий чохол з MagSafe — iPhone 17 Pro Max/iPhone 18 Pro Max — Gray</name>
-<description><![CDATA[Чохол для iPhone 17 Pro Max/iPhone 18 Pro Max для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe. Матова поверхня має стриманий вигляд і менш помітні сліди дотиків.]]></description>
-<quantity_in_stock>1</quantity_in_stock>
+<quantity_in_stock>12</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 17 Pro Max, Apple iPhone 18 Pro Max</param>
@@ -23628,6 +23831,32 @@
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 17 Pro, Apple iPhone 18 Pro</param>
+<param name="Бренд">Apple</param>
+<param name="Опт від 5 шт">$2.28</param>
+<param name="Опт від 7 шт">$2.24</param>
+<param name="Опт від 10 шт">$2.19</param>
+<param name="Drop">$2.62</param>
+</offer>
+<offer id="ts000082163000030229" available="true">
+<url>https://kmt5.com.ua/oc-matte-case-with-magsafe-iphone-17-black</url>
+<price>178</price>
+<vendorprice>112</vendorprice>
+<vendorpricedoll>2.45</vendorpricedoll>
+<rrcdoll>3.92</rrcdoll>
+<currencyId>UAH</currencyId>
+<categoryId>54622491</categoryId>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMjUvMDUv0KYtMDAwMDgyMTYzXzMuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZTQvODUv0KYtMDAwMDgyMTYzXzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZjAvYjMv0KYtMDAwMDgyMTYzXzcuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<vendor>Все</vendor>
+<vendorCode>Ц-000082163</vendorCode>
+<code>788095</code>
+<name>OC матовий чохол з MagSafe — iPhone 17 — Black</name>
+<description><![CDATA[Чохол для iPhone 17 для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe. Матова поверхня має стриманий вигляд і менш помітні сліди дотиків.]]></description>
+<quantity_in_stock>2</quantity_in_stock>
+<param name="Форм-фактор">Накладка</param>
+<param name="Марка">Apple</param>
+<param name="Модель девайса">Apple iPhone 17</param>
 <param name="Бренд">Apple</param>
 <param name="Опт від 5 шт">$2.28</param>
 <param name="Опт від 7 шт">$2.24</param>
@@ -23955,7 +24184,7 @@
 <code>792355</code>
 <name>OC матовий чохол з MagSafe — Samsung S25 Ultra — Grey</name>
 <description><![CDATA[Чохол для Samsung S25 Ultra для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe. Матова поверхня має стриманий вигляд і менш помітні сліди дотиків.]]></description>
-<quantity_in_stock>8</quantity_in_stock>
+<quantity_in_stock>7</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Samsung</param>
 <param name="Модель девайса">Samsung S25 Ultra</param>
@@ -25148,7 +25377,7 @@
 <code>777002</code>
 <name>PC матовий чохол з MagSafe — iPhone 15 Pro — White</name>
 <description><![CDATA[Чохол для iPhone 15 Pro для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe. Жорстка PC-основа допомагає зберігати форму чохла. Матова поверхня має стриманий вигляд і менш помітні сліди дотиків.]]></description>
-<quantity_in_stock>7</quantity_in_stock>
+<quantity_in_stock>6</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 15 Pro</param>
@@ -25679,52 +25908,26 @@
 <param name="Опт від 10 шт">$3.47</param>
 <param name="Drop">$4.15</param>
 </offer>
-<offer id="ts000084037000031943" available="true">
-<url>https://kmt5.com.ua/rimova-metal-case-iphone-1314-silver</url>
-<price>317</price>
+<offer id="ts000084041000031954" available="true">
+<url>https://kmt5.com.ua/rimova-metal-case-iphone-15-pro-max-blue</url>
+<price>318</price>
 <vendorprice>177</vendorprice>
 <vendorpricedoll>3.88</vendorpricedoll>
-<rrcdoll>6.97</rrcdoll>
+<rrcdoll>6.99</rrcdoll>
 <currencyId>UAH</currencyId>
-<categoryId>65522936</categoryId>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYWQvOTMv0KYtMDAwMDg0MDM3XzguanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNzMvYmIv0KYtMDAwMDg0MDM3XzMuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNjgvOTQv0KYtMDAwMDg0MDM3XzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<categoryId>16203878</categoryId>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYmMvMDAv0KYtMDAwMDg0MDQxXzkuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvOTYvMTYv0KYtMDAwMDg0MDQxXzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMTgvODIv0KYtMDAwMDg0MDQxXzQuanBnOjEwMDA6MTAwMA==.jpg</picture>
 <vendor>Apple</vendor>
-<vendorCode>Ц-000084037</vendorCode>
-<code>791634</code>
-<name>Rimova металевий чохол — iPhone 13 / 14 — Silver</name>
-<description><![CDATA[Чохол для iPhone 13 для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень.]]></description>
-<quantity_in_stock>2</quantity_in_stock>
+<vendorCode>Ц-000084041</vendorCode>
+<code>791648</code>
+<name>Rimova металевий чохол — iPhone 15 Pro Max — Blue</name>
+<description><![CDATA[Чохол для iPhone 15 Pro Max для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень.]]></description>
+<quantity_in_stock>5</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
-<param name="Модель девайса">Apple iPhone 13 6.1&quot;, Apple iPhone 14 6.1&quot;</param>
-<param name="Бренд">Различные</param>
-<param name="Опт від 5 шт">$3.62</param>
-<param name="Опт від 7 шт">$3.54</param>
-<param name="Опт від 10 шт">$3.47</param>
-<param name="Drop">$4.15</param>
-</offer>
-<offer id="ts000084039000031947" available="true">
-<url>https://kmt5.com.ua/rimova-metal-case-iphone-14-pro-silver</url>
-<price>317</price>
-<vendorprice>177</vendorprice>
-<vendorpricedoll>3.88</vendorpricedoll>
-<rrcdoll>6.97</rrcdoll>
-<currencyId>UAH</currencyId>
-<categoryId>65522936</categoryId>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNTQvY2Mv0KYtMDAwMDg0MDM5XzEwLmpwZzoxMDAwOjEwMDA=.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvOWMvZTYv0KYtMDAwMDg0MDM5XzMuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYTQvNTgv0KYtMDAwMDg0MDM5XzUuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<vendor>Apple</vendor>
-<vendorCode>Ц-000084039</vendorCode>
-<code>791639</code>
-<name>Rimova металевий чохол — iPhone 14 Pro — Silver</name>
-<description><![CDATA[Чохол для iPhone 14 Pro для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень.]]></description>
-<quantity_in_stock>2</quantity_in_stock>
-<param name="Форм-фактор">Накладка</param>
-<param name="Марка">Apple</param>
-<param name="Модель девайса">Apple iPhone 14 Pro 6.1&quot;</param>
+<param name="Модель девайса">Apple iPhone 15 Pro Max</param>
 <param name="Бренд">Различные</param>
 <param name="Опт від 5 шт">$3.62</param>
 <param name="Опт від 7 шт">$3.54</param>
@@ -25747,7 +25950,7 @@
 <code>791652</code>
 <name>Rimova металевий чохол — iPhone 15 Pro — Black</name>
 <description><![CDATA[Чохол для iPhone 15 Pro для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень.]]></description>
-<quantity_in_stock>5</quantity_in_stock>
+<quantity_in_stock>1</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 15 Pro</param>
@@ -25773,7 +25976,7 @@
 <code>791654</code>
 <name>Rimova металевий чохол — iPhone 15 Pro — Silver</name>
 <description><![CDATA[Чохол для iPhone 15 Pro для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень.]]></description>
-<quantity_in_stock>1</quantity_in_stock>
+<quantity_in_stock>6</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 15 Pro</param>
@@ -25798,32 +26001,6 @@
 <vendorCode>Ц-000084043</vendorCode>
 <code>791657</code>
 <name>Rimova металевий чохол — iPhone 16 Pro Max — Black</name>
-<description><![CDATA[Чохол для iPhone 16 Pro Max для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень.]]></description>
-<quantity_in_stock>2</quantity_in_stock>
-<param name="Форм-фактор">Накладка</param>
-<param name="Марка">Apple</param>
-<param name="Модель девайса">Apple iPhone 16 Pro Max</param>
-<param name="Бренд">Различные</param>
-<param name="Опт від 5 шт">$3.62</param>
-<param name="Опт від 7 шт">$3.54</param>
-<param name="Опт від 10 шт">$3.47</param>
-<param name="Drop">$4.15</param>
-</offer>
-<offer id="ts000084043000031962" available="true">
-<url>https://kmt5.com.ua/rimova-metal-case-iphone-16-pro-max-blue</url>
-<price>317</price>
-<vendorprice>177</vendorprice>
-<vendorpricedoll>3.88</vendorpricedoll>
-<rrcdoll>6.97</rrcdoll>
-<currencyId>UAH</currencyId>
-<categoryId>60652165</categoryId>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNzYvOGUv0KYtMDAwMDg0MDQzXzkuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMzEvN2Uv0KYtMDAwMDg0MDQzXzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNDgvMTcv0KYtMDAwMDg0MDQzXzQuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<vendor>Apple</vendor>
-<vendorCode>Ц-000084043</vendorCode>
-<code>791658</code>
-<name>Rimova металевий чохол — iPhone 16 Pro Max — Blue</name>
 <description><![CDATA[Чохол для iPhone 16 Pro Max для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень.]]></description>
 <quantity_in_stock>2</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
@@ -25877,7 +26054,7 @@
 <code>791659</code>
 <name>Rimova металевий чохол — iPhone 16 Pro Max — Silver</name>
 <description><![CDATA[Чохол для iPhone 16 Pro Max для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень.]]></description>
-<quantity_in_stock>1</quantity_in_stock>
+<quantity_in_stock>5</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 16 Pro Max</param>
@@ -25903,7 +26080,7 @@
 <code>791662</code>
 <name>Rimova металевий чохол — iPhone 16 Pro — Black</name>
 <description><![CDATA[Чохол для iPhone 16 Pro для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень.]]></description>
-<quantity_in_stock>12</quantity_in_stock>
+<quantity_in_stock>9</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 16 Pro</param>
@@ -25929,7 +26106,7 @@
 <code>791663</code>
 <name>Rimova металевий чохол — iPhone 16 Pro — Blue</name>
 <description><![CDATA[Чохол для iPhone 16 Pro для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень.]]></description>
-<quantity_in_stock>4</quantity_in_stock>
+<quantity_in_stock>1</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 16 Pro</param>
@@ -25956,32 +26133,6 @@
 <name>Rimova металевий чохол — iPhone 16 Pro — Orange</name>
 <description><![CDATA[Чохол для iPhone 16 Pro для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень.]]></description>
 <quantity_in_stock>8</quantity_in_stock>
-<param name="Форм-фактор">Накладка</param>
-<param name="Марка">Apple</param>
-<param name="Модель девайса">Apple iPhone 16 Pro</param>
-<param name="Бренд">Различные</param>
-<param name="Опт від 5 шт">$3.62</param>
-<param name="Опт від 7 шт">$3.54</param>
-<param name="Опт від 10 шт">$3.47</param>
-<param name="Drop">$4.15</param>
-</offer>
-<offer id="ts000084044000031967" available="true">
-<url>https://kmt5.com.ua/rimova-metal-case-iphone-16-pro-silver</url>
-<price>317</price>
-<vendorprice>177</vendorprice>
-<vendorpricedoll>3.88</vendorpricedoll>
-<rrcdoll>6.97</rrcdoll>
-<currencyId>UAH</currencyId>
-<categoryId>60652165</categoryId>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNTcvMDQv0KYtMDAwMDg0MDQ0XzEwLmpwZzoxMDAwOjEwMDA=.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNmMvYWEv0KYtMDAwMDg0MDQ0XzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvM2YvMDIv0KYtMDAwMDg0MDQ0XzUuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<vendor>Apple</vendor>
-<vendorCode>Ц-000084044</vendorCode>
-<code>791664</code>
-<name>Rimova металевий чохол — iPhone 16 Pro — Silver</name>
-<description><![CDATA[Чохол для iPhone 16 Pro для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень.]]></description>
-<quantity_in_stock>3</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 16 Pro</param>
@@ -26796,7 +26947,7 @@
 <code>789895</code>
 <name>Rock Guard Touch магнітний захист чохол (металевий Lens Frame) — iPhone 17 Pro Max/iPhone 18 Pro Max — White</name>
 <description><![CDATA[Чохол для iPhone 17 Pro Max/iPhone 18 Pro Max для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень.]]></description>
-<quantity_in_stock>6</quantity_in_stock>
+<quantity_in_stock>10</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 17 Pro Max, Apple iPhone 18 Pro Max</param>
@@ -29246,30 +29397,6 @@
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 14 Pro 6.1&quot;</param>
-<param name="Бренд">Различные</param>
-<param name="Опт від 5 шт">$1.25</param>
-<param name="Опт від 7 шт">$1.22</param>
-<param name="Опт від 10 шт">$1.2</param>
-<param name="Drop">$1.43</param>
-</offer>
-<offer id="ts000079683000027621" available="true">
-<url>https://kmt5.com.ua/soft-touch-magsafe-case-15-pro-max-pink-sand</url>
-<price>97</price>
-<vendorprice>61</vendorprice>
-<vendorpricedoll>1.34</vendorpricedoll>
-<rrcdoll>2.13</rrcdoll>
-<currencyId>UAH</currencyId>
-<categoryId>16203878</categoryId>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvOTQvYjAv0KYtMDAwMDc5NjgzXzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<vendor>Apple</vendor>
-<vendorCode>Ц-000079683</vendorCode>
-<code>779845</code>
-<name>Soft Touch MagSafe чохол 15 Pro Max — Pink sand</name>
-<description><![CDATA[Чохол для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe.]]></description>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Форм-фактор">Накладка</param>
-<param name="Марка">Apple</param>
-<param name="Модель девайса">Apple iPhone 15 Pro Max</param>
 <param name="Бренд">Различные</param>
 <param name="Опт від 5 шт">$1.25</param>
 <param name="Опт від 7 шт">$1.22</param>
@@ -36012,31 +36139,6 @@
 <param name="Опт від 10 шт">$0.74</param>
 <param name="Drop">$0.88</param>
 </offer>
-<offer id="ts000081256000029740" available="true">
-<url>https://kmt5.com.ua/hello-toy-tpu-case-samsung-a16-5g-pink</url>
-<price>60</price>
-<vendorprice>38</vendorprice>
-<vendorpricedoll>0.82</vendorpricedoll>
-<rrcdoll>1.31</rrcdoll>
-<currencyId>UAH</currencyId>
-<categoryId>90750134</categoryId>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvOGEvNmEv0KYtMDAwMDgxMjU2XzUuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZjQvNDEv0KYtMDAwMDgxMjU2XzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<vendor>Все</vendor>
-<vendorCode>Ц-000081256</vendorCode>
-<code>786724</code>
-<name>TPU-чохол Hello Toy — Samsung A16 5G — Pink</name>
-<description><![CDATA[Чохол для Samsung A16 5G для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. TPU-матеріал поєднує гнучкість і зносостійкість.]]></description>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Форм-фактор">Накладка</param>
-<param name="Марка">Samsung</param>
-<param name="Модель девайса">Samsung A16 5G</param>
-<param name="Бренд">Различные</param>
-<param name="Опт від 5 шт">$0.77</param>
-<param name="Опт від 7 шт">$0.75</param>
-<param name="Опт від 10 шт">$0.74</param>
-<param name="Drop">$0.88</param>
-</offer>
 <offer id="ts000081259000029747" available="true">
 <url>https://kmt5.com.ua/hello-toy-tpu-case-samsung-a26-5g-black</url>
 <price>60</price>
@@ -39121,6 +39223,31 @@
 <param name="Опт від 10 шт">$8.56</param>
 <param name="Drop">$10.23</param>
 </offer>
+<offer id="ts000084361-96520" available="true">
+<url>https://kmt5.com.ua/tpuchohol-rock-crystal-nakladka-antidrop-series-z-magsafe-iphone-18-pro-red</url>
+<price>753</price>
+<vendorprice>436</vendorprice>
+<vendorpricedoll>9.58</vendorpricedoll>
+<rrcdoll>16.56</rrcdoll>
+<currencyId>UAH</currencyId>
+<categoryId>16060343</categoryId>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNGUvY2Yv0KYtMDAwMDg0MzYxXzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<vendor>Apple</vendor>
+<vendorCode>Ц-000084361</vendorCode>
+<code>792298</code>
+<name>TPU-чохол Rock Crystal накладка Anti-drop Series з MagSafe — iPhone 17 Pro/iPhone 18 Pro — Red</name>
+<description><![CDATA[Накладка для iPhone 18 Pro для захисту задньої панелі та бокових граней смартфона від подряпин і потертостей. Сумісний із магнітними аксесуарами MagSafe. TPU-матеріал поєднує гнучкість і зносостійкість.]]></description>
+<quantity_in_stock>1</quantity_in_stock>
+<param name="Форм-фактор">Накладка</param>
+<param name="Марка">Apple</param>
+<param name="Модель девайса">Apple iPhone 18 Pro</param>
+<param name="Бренд">Rock</param>
+<param name="Матеріал">Пластик &amp; TPU</param>
+<param name="Опт від 5 шт">$8.93</param>
+<param name="Опт від 7 шт">$8.74</param>
+<param name="Опт від 10 шт">$8.56</param>
+<param name="Drop">$10.23</param>
+</offer>
 <offer id="ts000078213000026491" available="true">
 <url>https://kmt5.com.ua/rock-guard-antidrop-series-tpu-case-with-magsafe-iphone-15-white</url>
 <price>536</price>
@@ -39317,7 +39444,7 @@
 <code>792294</code>
 <name>TPU-чохол Rock Iridescent Series з MagSafe — iPhone 17 Pro Max/iPhone 18 Pro Max — Gray</name>
 <description><![CDATA[Чохол для iPhone 18 Pro Max для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe. TPU-матеріал поєднує гнучкість і зносостійкість.]]></description>
-<quantity_in_stock>6</quantity_in_stock>
+<quantity_in_stock>5</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 18 Pro Max, Apple iPhone 17 Pro Max</param>
@@ -41472,6 +41599,30 @@
 <param name="Опт від 10 шт">$0.74</param>
 <param name="Drop">$0.88</param>
 </offer>
+<offer id="ts000077740000026083" available="true">
+<url>https://kmt5.com.ua/soft-touch-tpu-case-samsung-a54-pink-sand</url>
+<price>60</price>
+<vendorprice>38</vendorprice>
+<vendorpricedoll>0.82</vendorpricedoll>
+<rrcdoll>1.31</rrcdoll>
+<currencyId>UAH</currencyId>
+<categoryId>90750134</categoryId>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMjAvY2Yv0KYtMDAwMDc3NzQwXzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<vendor>Все</vendor>
+<vendorCode>Ц-000077740</vendorCode>
+<code>776375</code>
+<name>TPU-чохол Soft Touch — Samsung A54 — Pink Sand</name>
+<description><![CDATA[Чохол для Samsung A54 для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. TPU-матеріал поєднує гнучкість і зносостійкість.]]></description>
+<quantity_in_stock>5</quantity_in_stock>
+<param name="Форм-фактор">Накладка</param>
+<param name="Марка">Samsung</param>
+<param name="Модель девайса">Samsung A54</param>
+<param name="Бренд">Различные</param>
+<param name="Опт від 5 шт">$0.77</param>
+<param name="Опт від 7 шт">$0.75</param>
+<param name="Опт від 10 шт">$0.74</param>
+<param name="Drop">$0.88</param>
+</offer>
 <offer id="ts000070602000019040" available="true">
 <url>https://kmt5.com.ua/soft-touch-tpu-case-samsung-a72-a725f-orange</url>
 <price>60</price>
@@ -42532,6 +42683,32 @@
 <name>TPU-чохол Soft Touch — Xiaomi Redmi Note 11 Pro — Black</name>
 <description><![CDATA[Чохол для Xiaomi Redmi Note 11 Pro для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. TPU-матеріал поєднує гнучкість і зносостійкість.]]></description>
 <quantity_in_stock>19</quantity_in_stock>
+<param name="Форм-фактор">Накладка</param>
+<param name="Марка">Xiaomi</param>
+<param name="Модель девайса">Xiaomi Redmi Note 11 Pro</param>
+<param name="Бренд">Различные</param>
+<param name="Опт від 5 шт">$0.77</param>
+<param name="Опт від 7 шт">$0.75</param>
+<param name="Опт від 10 шт">$0.74</param>
+<param name="Drop">$0.88</param>
+</offer>
+<offer id="ts000072672000022165" available="true">
+<url>https://kmt5.com.ua/soft-touch-tpu-case-xiaomi-redmi-note-11-pro-purple</url>
+<price>60</price>
+<vendorprice>38</vendorprice>
+<vendorpricedoll>0.82</vendorpricedoll>
+<rrcdoll>1.31</rrcdoll>
+<currencyId>UAH</currencyId>
+<categoryId>71957840</categoryId>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNmEvZGQv0KYtMDAwMDcyNjcyXzMuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZmMvZTQv0KYtMDAwMDcyNjcyXzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYjUvNjMv0KYtMDAwMDcyNjcyXzUuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<vendor>Все</vendor>
+<vendorCode>Ц-000072672</vendorCode>
+<code>753686</code>
+<name>TPU-чохол Soft Touch — Xiaomi Redmi Note 11 Pro — Purple</name>
+<description><![CDATA[Чохол для Xiaomi Redmi Note 11 Pro для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. TPU-матеріал поєднує гнучкість і зносостійкість.]]></description>
+<quantity_in_stock>5</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Xiaomi</param>
 <param name="Модель девайса">Xiaomi Redmi Note 11 Pro</param>
@@ -44007,31 +44184,6 @@
 <param name="Опт від 7 шт">$0.47</param>
 <param name="Опт від 10 шт">$0.46</param>
 <param name="Drop">$0.55</param>
-</offer>
-<offer id="ts000077297000025283" available="true">
-<url>https://kmt5.com.ua/uag-adventure-magnetic-case-iphone-12-pro-max-67-camouflage-green</url>
-<price>292</price>
-<vendorprice>169</vendorprice>
-<vendorpricedoll>3.71</vendorpricedoll>
-<rrcdoll>6.42</rrcdoll>
-<currencyId>UAH</currencyId>
-<categoryId>36174719</categoryId>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNWQvMjEv0KYtMDAwMDc3Mjk3XzQuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMDIvZDcv0KYtMDAwMDc3Mjk3XzguanBnOjEwMDA6MTAwMA==.jpg</picture>
-<vendor>Apple</vendor>
-<vendorCode>Ц-000077297</vendorCode>
-<code>773371</code>
-<name>UAG Adventure магнітний чохол — iPhone 12 Pro Max 6.7&quot; — Camouflage Green</name>
-<description><![CDATA[Чохол для iPhone 12 Pro Max для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень.]]></description>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Форм-фактор">Накладка</param>
-<param name="Марка">Apple</param>
-<param name="Модель девайса">Apple iPhone 12 Pro Max 6.7&quot;</param>
-<param name="Бренд">Различные</param>
-<param name="Опт від 5 шт">$3.46</param>
-<param name="Опт від 7 шт">$3.38</param>
-<param name="Опт від 10 шт">$3.31</param>
-<param name="Drop">$3.96</param>
 </offer>
 <offer id="ts000077297000028448" available="true">
 <url>https://kmt5.com.ua/uag-adventure-magnetic-case-iphone-12-pro-max-67-white</url>
@@ -49308,7 +49460,7 @@
 <code>759896</code>
 <name>Блискітки Marble чохол — iPhone 14 — Pink</name>
 <description><![CDATA[Чохол для iPhone 14 для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень.]]></description>
-<quantity_in_stock>2</quantity_in_stock>
+<quantity_in_stock>1</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 14 6.1&quot;</param>
@@ -51825,7 +51977,7 @@
 <code>771312</code>
 <name>Захисний чохол-підставка — Xiaomi Redmi 12C — Black</name>
 <description><![CDATA[Чохол для Xiaomi Redmi 12C для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Вбудована підставка зручна для перегляду відео.]]></description>
-<quantity_in_stock>8</quantity_in_stock>
+<quantity_in_stock>9</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Xiaomi</param>
 <param name="Модель девайса">Xiaomi Redmi 12C</param>
@@ -52006,7 +52158,7 @@
 <code>792372</code>
 <name>Кільце-підставка магнітний чохол 360-degree rotating — iPhone 11 Pro Max — Black</name>
 <description><![CDATA[Чохол для iPhone 11 Pro Max для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Вбудована підставка зручна для перегляду відео. Кільце полегшує утримання смартфона та може використовуватися як підставка.]]></description>
-<quantity_in_stock>3</quantity_in_stock>
+<quantity_in_stock>5</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 11 Pro Max</param>
@@ -53606,7 +53758,7 @@
 <code>754563</code>
 <name>Карбоновий чохол з MagSafe — iPhone 14 Plus — Black</name>
 <description><![CDATA[Чохол для iPhone 14 Plus для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe.]]></description>
-<quantity_in_stock>1</quantity_in_stock>
+<quantity_in_stock>2</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 14 Plus 6.7&quot;</param>
@@ -55583,7 +55735,7 @@
 <code>792526</code>
 <name>Металевий чохол Rimova — iPhone 17 Pro Max/iPhone 18 Pro Max — Orange</name>
 <description><![CDATA[Чохол для iPhone 17 Pro Max/iPhone 18 Pro Max для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень.]]></description>
-<quantity_in_stock>3</quantity_in_stock>
+<quantity_in_stock>2</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 17 Pro Max, Apple iPhone 18 Pro Max</param>
@@ -55594,22 +55746,22 @@
 <param name="Drop">$14.08</param>
 </offer>
 <offer id="ts000084434" available="true">
-<url>https://kmt5.com.ua/metaleviy-chohol-rimova-iphone-17-proiphone-18-pro-dark-blue</url>
+<url>https://kmt5.com.ua/metaleviy-chohol-rimova-iphone-17-proiphone-18-pro-black</url>
 <price>1041</price>
 <vendorprice>600</vendorprice>
 <vendorpricedoll>13.18</vendorpricedoll>
 <rrcdoll>22.89</rrcdoll>
 <currencyId>UAH</currencyId>
 <categoryId>16060343</categoryId>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMjcvYzcv0KYtMDAwMDg0NDM0XzYuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZTMvYjEv0KYtMDAwMDg0NDM0XzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYzcvZDQv0KYtMDAwMDg0NDM0XzcuanBnOjEwMDA6MTAwMA==.jpg</picture>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvOTUvZDAv0KYtMDAwMDg0NDM0XzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
 <vendor>Apple</vendor>
 <vendorCode>Ц-000084434</vendorCode>
-<code>792522</code>
-<name>Металевий чохол Rimova — iPhone 17 Pro/iPhone 18 Pro — Dark Blue</name>
+<code>792518</code>
+<name>Металевий чохол Rimova — iPhone 17 Pro/iPhone 18 Pro — Black</name>
 <description><![CDATA[Чохол для iPhone 17 Pro/iPhone 18 Pro для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень.]]></description>
-<quantity_in_stock>3</quantity_in_stock>
+<quantity_in_stock>2</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 17 Pro, Apple iPhone 18 Pro</param>
@@ -58023,7 +58175,7 @@
 <code>780002</code>
 <name>Силіконовий чохол Be Happy — iPhone 12 — Dog</name>
 <description><![CDATA[Чохол для iPhone 12 для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Силіконовий матеріал забезпечує гнучкість і комфортне використання.]]></description>
-<quantity_in_stock>20</quantity_in_stock>
+<quantity_in_stock>21</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 12 6.1&quot;</param>
@@ -61939,7 +62091,7 @@
 <code>792643</code>
 <name>Силіконовий чохол з магнітом та ремінцем (захист камери) — iPhone 13 Pro Max — Navy Blue</name>
 <description><![CDATA[Чохол для iPhone 13 Pro Max для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Силіконовий матеріал забезпечує гнучкість і комфортне використання. Шнурок дозволяє зручно носити смартфон.]]></description>
-<quantity_in_stock>7</quantity_in_stock>
+<quantity_in_stock>6</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 13 Pro Max 6.7&quot;</param>
@@ -63812,7 +63964,7 @@
 <code>792729</code>
 <name>Силіконовий чохол з магнітом та ремінцем (захист камери) — iPhone 15 Pro Max — Black</name>
 <description><![CDATA[Чохол для iPhone 15 Pro Max для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Силіконовий матеріал забезпечує гнучкість і комфортне використання. Шнурок дозволяє зручно носити смартфон.]]></description>
-<quantity_in_stock>6</quantity_in_stock>
+<quantity_in_stock>5</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 15 Pro Max</param>
@@ -64387,7 +64539,7 @@
 <code>792723</code>
 <name>Силіконовий чохол з магнітом та ремінцем (захист камери) — iPhone 15 Pro — Red</name>
 <description><![CDATA[Чохол для iPhone 15 Pro для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Силіконовий матеріал забезпечує гнучкість і комфортне використання. Шнурок дозволяє зручно носити смартфон.]]></description>
-<quantity_in_stock>2</quantity_in_stock>
+<quantity_in_stock>1</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 15 Pro</param>
@@ -70812,31 +70964,6 @@
 <param name="Бренд">Различные</param>
 <param name="Drop">$2.31</param>
 </offer>
-<offer id="ts000081449000029979" available="true">
-<url>https://kmt5.com.ua/original-silicone-case-samsung-a36-5g-maroon</url>
-<price>172</price>
-<vendorprice>108</vendorprice>
-<vendorpricedoll>2.37</vendorpricedoll>
-<rrcdoll>3.79</rrcdoll>
-<currencyId>UAH</currencyId>
-<categoryId>90750134</categoryId>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvOGIvYjUv0KYtMDAwMDgxNDQ5XzUuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvN2EvZDYv0KYtMDAwMDgxNDQ5XzQuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<vendor>Все</vendor>
-<vendorCode>Ц-000081449</vendorCode>
-<code>787155</code>
-<name>Силіконовий чохол Оригінальний — Samsung A36 5G — Maroon</name>
-<description><![CDATA[Чохол для Samsung A36 5G для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Силіконовий матеріал забезпечує гнучкість і комфортне використання.]]></description>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Форм-фактор">Накладка</param>
-<param name="Марка">Samsung</param>
-<param name="Модель девайса">Samsung A36 5G</param>
-<param name="Бренд">Различные</param>
-<param name="Опт від 5 шт">$2.21</param>
-<param name="Опт від 7 шт">$2.16</param>
-<param name="Опт від 10 шт">$2.12</param>
-<param name="Drop">$2.53</param>
-</offer>
 <offer id="ts000081449000029980" available="true">
 <url>https://kmt5.com.ua/original-silicone-case-samsung-a36-5g-pink-sand</url>
 <price>172</price>
@@ -72906,7 +73033,7 @@
 <code>775732</code>
 <name>Чорний матовий чохол з MagSafe — iPhone 15 Plus — Black</name>
 <description><![CDATA[Чохол для iPhone 15 Plus для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe. Матова поверхня має стриманий вигляд і менш помітні сліди дотиків.]]></description>
-<quantity_in_stock>4</quantity_in_stock>
+<quantity_in_stock>3</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 15 Plus</param>
@@ -73246,7 +73373,7 @@
 <code>788871</code>
 <name>Чохол AG Glass з MagSafe — iPhone 16 Pro — Desert Gold</name>
 <description><![CDATA[Чохол для iPhone 16 Pro для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe.]]></description>
-<quantity_in_stock>1</quantity_in_stock>
+<quantity_in_stock>7</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 16 Pro</param>
@@ -83035,7 +83162,7 @@
 <code>742168</code>
 <name>Чохол Original Silicone Case — Xiaomi Mi Note 10 — Black (1)</name>
 <description><![CDATA[Чохол для Xiaomi Mi Note 10 для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Силіконовий матеріал забезпечує гнучкість і комфортне використання.]]></description>
-<quantity_in_stock>2</quantity_in_stock>
+<quantity_in_stock>1</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Xiaomi</param>
 <param name="Модель девайса">Xiaomi Redmi Note 10</param>
@@ -86805,6 +86932,31 @@
 <param name="Опт від 10 шт">$1.84</param>
 <param name="Drop">$2.2</param>
 </offer>
+<offer id="ts000084215000032149" available="true">
+<url>https://kmt5.com.ua/vibe-case-with-magsafe-iphone-11-black</url>
+<price>313</price>
+<vendorprice>186</vendorprice>
+<vendorpricedoll>4.07</vendorpricedoll>
+<rrcdoll>6.88</rrcdoll>
+<currencyId>UAH</currencyId>
+<categoryId>32288668</categoryId>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNTEvMWQv0KYtMDAwMDg0MjE1XzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNzcvNzcv0KYtMDAwMDg0MjE1XzUuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<vendor>Apple</vendor>
+<vendorCode>Ц-000084215</vendorCode>
+<code>792013</code>
+<name>Чохол Vibe з MagSafe — iPhone 11 — Black</name>
+<description><![CDATA[Чохол для iPhone 11 для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe.]]></description>
+<quantity_in_stock>1</quantity_in_stock>
+<param name="Форм-фактор">Накладка</param>
+<param name="Марка">Apple</param>
+<param name="Модель девайса">Apple iPhone 11</param>
+<param name="Бренд">Apple</param>
+<param name="Опт від 5 шт">$3.79</param>
+<param name="Опт від 7 шт">$3.71</param>
+<param name="Опт від 10 шт">$3.63</param>
+<param name="Drop">$4.35</param>
+</offer>
 <offer id="ts000084215000032151" available="true">
 <url>https://kmt5.com.ua/vibe-case-with-magsafe-iphone-11-grey</url>
 <price>320</price>
@@ -86820,7 +86972,7 @@
 <code>792015</code>
 <name>Чохол Vibe з MagSafe — iPhone 11 — Grey</name>
 <description><![CDATA[Чохол для iPhone 11 для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe.]]></description>
-<quantity_in_stock>1</quantity_in_stock>
+<quantity_in_stock>3</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 11</param>
@@ -87471,6 +87623,31 @@
 <name>Чохол Vibe з MagSafe — iPhone 15 — Pink</name>
 <description><![CDATA[Чохол для iPhone 15 для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe.]]></description>
 <quantity_in_stock>3</quantity_in_stock>
+<param name="Форм-фактор">Накладка</param>
+<param name="Марка">Apple</param>
+<param name="Модель девайса">Apple iPhone 15</param>
+<param name="Бренд">Apple</param>
+<param name="Опт від 5 шт">$3.79</param>
+<param name="Опт від 7 шт">$3.71</param>
+<param name="Опт від 10 шт">$3.63</param>
+<param name="Drop">$4.35</param>
+</offer>
+<offer id="ts000084223000032180" available="true">
+<url>https://kmt5.com.ua/vibe-case-with-magsafe-iphone-15-white</url>
+<price>320</price>
+<vendorprice>186</vendorprice>
+<vendorpricedoll>4.07</vendorpricedoll>
+<rrcdoll>7.03</rrcdoll>
+<currencyId>UAH</currencyId>
+<categoryId>16203878</categoryId>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNDYvNTgv0KYtMDAwMDg0MjIzXzMuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvM2MvZGYv0KYtMDAwMDg0MjIzXzYuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<vendor>Apple</vendor>
+<vendorCode>Ц-000084223</vendorCode>
+<code>792052</code>
+<name>Чохол Vibe з MagSafe — iPhone 15 — White</name>
+<description><![CDATA[Чохол для iPhone 15 для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe.]]></description>
+<quantity_in_stock>2</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 15</param>
@@ -88478,7 +88655,7 @@
 <code>773140</code>
 <name>Шкіряний чохол Military з MagSafe — iPhone 12 Pro Max — Gray</name>
 <description><![CDATA[Чохол для iPhone 12 Pro Max для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe. Шкіряне оздоблення надає чохлу стриманого класичного вигляду.]]></description>
-<quantity_in_stock>5</quantity_in_stock>
+<quantity_in_stock>4</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 12 Pro Max 6.7&quot;</param>
@@ -91094,7 +91271,7 @@
 <code>776429</code>
 <name>Шкіряний чохол-книжка — Samsung A31 — Black</name>
 <description><![CDATA[Чохол-книжка для Samsung A31 прикриває корпус і екран смартфона та підходить для щоденного використання. Шкіряне оздоблення надає чохлу стриманого класичного вигляду.]]></description>
-<quantity_in_stock>2</quantity_in_stock>
+<quantity_in_stock>1</quantity_in_stock>
 <param name="Форм-фактор">Книжка</param>
 <param name="Марка">Samsung</param>
 <param name="Модель девайса">Samsung A31</param>
@@ -91943,7 +92120,7 @@
 <code>779335</code>
 <name>Tri-fold flat з pen slot чохол-книжка — iPad 10.9&quot; / 11&quot; — Black</name>
 <description><![CDATA[Чохол-книжка для iPad 10.9 для захисту корпусу та екрана планшета під час щоденного використання.]]></description>
-<quantity_in_stock>3</quantity_in_stock>
+<quantity_in_stock>2</quantity_in_stock>
 <param name="Форм-фактор">Книжка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPad Air 10.9&quot; (2022), Apple iPad Pro 11&quot; {2022}</param>
@@ -91976,7 +92153,7 @@
 <code>790995</code>
 <name>WiWU Classic Pro захисний чохол — iPad 10.2&quot; / 10.5&quot; GF-005 — Black</name>
 <description><![CDATA[Чохол для iPad 10.2 для захисту корпусу планшета від подряпин і потертостей під час щоденного використання.]]></description>
-<quantity_in_stock>4</quantity_in_stock>
+<quantity_in_stock>3</quantity_in_stock>
 <param name="Форм-фактор">Книжка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPad 10.2&quot; (2019), Apple iPad 10.5&quot;</param>
@@ -92496,7 +92673,7 @@
 <code>780949</code>
 <name>WiWU захисний чохол — iPad Pro 11&quot; (2024) — Purple</name>
 <description><![CDATA[Чохол для iPad Pro 11 для захисту корпусу планшета від подряпин і потертостей під час щоденного використання.]]></description>
-<quantity_in_stock>10</quantity_in_stock>
+<quantity_in_stock>9</quantity_in_stock>
 <param name="Форм-фактор">Книжка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPad Pro 11&quot; {2024}</param>
@@ -92906,7 +93083,7 @@
 <code>788493</code>
 <name>Чохол Magi Series-книжка — iPad 10,9&quot; / 11&quot; — Black</name>
 <description><![CDATA[Чохол-книжка для iPad 10 для захисту корпусу та екрана планшета під час щоденного використання.]]></description>
-<quantity_in_stock>14</quantity_in_stock>
+<quantity_in_stock>11</quantity_in_stock>
 <param name="Форм-фактор">Книжка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPad Air 10.9&quot; (2022), Apple iPad Air 11&quot; (2024)</param>
@@ -93108,7 +93285,7 @@
 <code>780942</code>
 <name>Чохол WiWU Classic II — iPad Pro 13&quot; (2024) — Black</name>
 <description><![CDATA[Чохол для iPad Pro 13 для захисту корпусу планшета від подряпин і потертостей під час щоденного використання.]]></description>
-<quantity_in_stock>26</quantity_in_stock>
+<quantity_in_stock>25</quantity_in_stock>
 <param name="Форм-фактор">Книжка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPad Pro 13&quot; {2024}</param>
@@ -99330,7 +99507,7 @@
 <code>785319</code>
 <name>Чохол для AirPods Pro — пластик Lock — Transparent</name>
 <description><![CDATA[Чохол для AirPods Pro для захисту зарядного кейса від подряпин, потертостей і щоденних пошкоджень.]]></description>
-<quantity_in_stock>28</quantity_in_stock>
+<quantity_in_stock>27</quantity_in_stock>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple Airpods Pro</param>
 <param name="Бренд">Различные</param>
@@ -103304,7 +103481,7 @@
 <code>791338</code>
 <name>Захисне скло Metal Color для камери iPhone 17 Pro — Silver</name>
 <description><![CDATA[Захисне скло для камери iPhone 17 Pro допомагає захистити лінзи від подряпин, потертостей і дрібних пошкоджень.]]></description>
-<quantity_in_stock>1</quantity_in_stock>
+<quantity_in_stock>6</quantity_in_stock>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 17 Pro</param>
 <param name="Бренд">Различные</param>
@@ -109210,31 +109387,6 @@
 <param name="Опт від 10 шт">$9.38</param>
 <param name="Drop">$11.22</param>
 </offer>
-<offer id="ts000082577000030574" available="true">
-<url>https://kmt5.com.ua/tpupc-hardshell-case-macbook-pro-162-a2485-gray</url>
-<price>776</price>
-<vendorprice>479</vendorprice>
-<vendorpricedoll>10.51</vendorpricedoll>
-<rrcdoll>17.05</rrcdoll>
-<currencyId>UAH</currencyId>
-<categoryId>61259600</categoryId>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMjcvYjcv0KYtMDAwMDgyNTc3XzQuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZDEvMjAv0KYtMDAwMDgyNTc3XzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<vendor>Apple</vendor>
-<vendorCode>Ц-000082577</vendorCode>
-<code>788844</code>
-<name>Захисна накладка TPU+PC HardShell — MacBook Pro 16.2&quot; A2485 — Gray</name>
-<description><![CDATA[Захисна накладка для MacBook для щоденного захисту корпусу від подряпин, потертостей і слідів використання.]]></description>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Форм-фактор">Накладка</param>
-<param name="Марка">Apple</param>
-<param name="Модель девайса">Apple Macbook Pro 16.2 A2485</param>
-<param name="Бренд">Apple</param>
-<param name="Опт від 5 шт">$9.79</param>
-<param name="Опт від 7 шт">$9.59</param>
-<param name="Опт від 10 шт">$9.38</param>
-<param name="Drop">$11.22</param>
-</offer>
 <offer id="ts000072493000021944" available="true">
 <url>https://kmt5.com.ua/protective-case-macbook-air-13-a1932-a2179-a2337-white</url>
 <price>455</price>
@@ -109402,7 +109554,7 @@
 <code>756209</code>
 <name>Карбонова накладка — MacBook Air 13.6'' M2 A2681 — Black</name>
 <description><![CDATA[Захисна накладка для MacBook для щоденного захисту корпусу від подряпин, потертостей і слідів використання.]]></description>
-<quantity_in_stock>6</quantity_in_stock>
+<quantity_in_stock>5</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple Macbook Air 13.6</param>
@@ -109603,7 +109755,7 @@
 <code>788783</code>
 <name>Рюкзак — WiWU Osun — Black</name>
 <description><![CDATA[Рюкзак для перенесення ноутбука та повсякденних аксесуарів. Зручний для роботи, навчання й поїздок.]]></description>
-<quantity_in_stock>4</quantity_in_stock>
+<quantity_in_stock>2</quantity_in_stock>
 <param name="Форм-фактор">Сумка</param>
 <param name="Бренд">Wiwu</param>
 <param name="Опт від 5 шт">$22.08</param>
@@ -109627,7 +109779,7 @@
 <code>788784</code>
 <name>Рюкзак — WiWU Osun — Green</name>
 <description><![CDATA[Рюкзак для перенесення ноутбука та повсякденних аксесуарів. Зручний для роботи, навчання й поїздок.]]></description>
-<quantity_in_stock>3</quantity_in_stock>
+<quantity_in_stock>2</quantity_in_stock>
 <param name="Форм-фактор">Сумка</param>
 <param name="Бренд">Wiwu</param>
 <param name="Опт від 5 шт">$22.08</param>
@@ -109939,34 +110091,6 @@
 <param name="Опт від 7 шт">$14.95</param>
 <param name="Опт від 10 шт">$14.63</param>
 <param name="Drop">$17.49</param>
-</offer>
-<offer id="ts000082407000030396" available="true">
-<url>https://kmt5.com.ua/sumka-14-154-lbjb-series-shoulder-bag-laptop-dark-grey</url>
-<price>905</price>
-<vendorprice>558</vendorprice>
-<vendorpricedoll>12.26</vendorpricedoll>
-<rrcdoll>19.89</rrcdoll>
-<currencyId>UAH</currencyId>
-<categoryId>71284098</categoryId>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYjAvNDYv0KYtMDAwMDgyNDA3XzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMGYvOWQv0KYtMDAwMDgyNDA3XzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZTMvYTgv0KYtMDAwMDgyNDA3XzMuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvY2MvZTgv0KYtMDAwMDgyNDA3XzQuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMjMvM2Iv0KYtMDAwMDgyNDA3XzUuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMjAvYTgv0KYtMDAwMDgyNDA3XzYuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<vendor>Все</vendor>
-<vendorCode>Ц-000082407</vendorCode>
-<code>788500</code>
-<name>Сумка 14'' (15.4'') — LBJB Series Shoulder Laptop — Dark Grey</name>
-<description><![CDATA[Сумка для ноутбука для зручного зберігання та перенесення пристрою й аксесуарів.]]></description>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Форм-фактор">Сумка</param>
-<param name="Марка">Universal</param>
-<param name="Бренд">Различные</param>
-<param name="Опт від 5 шт">$11.42</param>
-<param name="Опт від 7 шт">$11.19</param>
-<param name="Опт від 10 шт">$10.95</param>
-<param name="Drop">$13.09</param>
 </offer>
 <offer id="ts000084090000032082" available="true">
 <url>https://kmt5.com.ua/sumka-14-wiwu-terrace-laptop-sleeve-white</url>
@@ -111766,7 +111890,7 @@
 <code>789988</code>
 <name>Магнітна LED-лампа для смартфона, MagSafe — Orange</name>
 <description><![CDATA[Магнітна LED-лампа для смартфона, MagSafe — джерело світла для локального або допоміжного освітлення. Основні характеристики: • Тип: LED-світильник • Особливості: магнітне кріплення • Призначення: побутове та допоміжне освітлення]]></description>
-<quantity_in_stock>3</quantity_in_stock>
+<quantity_in_stock>2</quantity_in_stock>
 <param name="Опт від 3 шт">$3.17</param>
 <param name="Опт від 5 шт">$3.1</param>
 <param name="Опт від 7 шт">$3.04</param>
@@ -111899,7 +112023,7 @@
 <code>722820</code>
 <name>Нічник Neon Lamp Series — Unicorn White</name>
 <description><![CDATA[Нічник Neon Lamp Series — локальне джерело світла для нічного та декоративного підсвічування. Основні характеристики: • Тип: LED-нічник • Призначення: спальня, дитяча кімната, коридор або зона відпочинку]]></description>
-<quantity_in_stock>11</quantity_in_stock>
+<quantity_in_stock>10</quantity_in_stock>
 <param name="Опт від 3 шт">$3.36</param>
 <param name="Опт від 5 шт">$3.29</param>
 <param name="Опт від 7 шт">$3.22</param>
@@ -112046,7 +112170,7 @@
 <code>747809</code>
 <name>Нічник Neon Sign — Red Arrow Heart</name>
 <description><![CDATA[Нічник Neon Sign — локальне джерело світла для нічного та декоративного підсвічування. Основні характеристики: • Тип: LED-нічник • Призначення: спальня, дитяча кімната, коридор або зона відпочинку]]></description>
-<quantity_in_stock>9</quantity_in_stock>
+<quantity_in_stock>6</quantity_in_stock>
 <param name="Опт від 3 шт">$3.36</param>
 <param name="Опт від 5 шт">$3.29</param>
 <param name="Опт від 7 шт">$3.22</param>
@@ -112067,7 +112191,7 @@
 <code>747808</code>
 <name>Нічник Neon Sign — Rose Arrow Heart</name>
 <description><![CDATA[Нічник Neon Sign — локальне джерело світла для нічного та декоративного підсвічування. Основні характеристики: • Тип: LED-нічник • Призначення: спальня, дитяча кімната, коридор або зона відпочинку]]></description>
-<quantity_in_stock>15</quantity_in_stock>
+<quantity_in_stock>14</quantity_in_stock>
 <param name="Опт від 3 шт">$3.36</param>
 <param name="Опт від 5 шт">$3.29</param>
 <param name="Опт від 7 шт">$3.22</param>
@@ -112159,7 +112283,7 @@
 <code>790871</code>
 <name>Нічник-проєктор BL-DQY02 — Black</name>
 <description><![CDATA[Нічник-проєктор BL-DQY02 — проєктор для декоративного підсвічування та створення світлових ефектів у приміщенні. Основні характеристики: • Тип: LED-нічник-проєктор • Призначення: спальня, дитяча кімната та декоративне освітлення]]></description>
-<quantity_in_stock>10</quantity_in_stock>
+<quantity_in_stock>4</quantity_in_stock>
 <param name="Опт від 3 шт">$18.05</param>
 <param name="Опт від 5 шт">$17.67</param>
 <param name="Опт від 7 шт">$17.3</param>
@@ -112524,7 +112648,36 @@
 <code>791059</code>
 <name>Брелок «Antistress» — Beaver with fruit Yellow</name>
 <description><![CDATA[Брелок «Antistress» — компактний декоративний аксесуар для ключів, сумки, рюкзака або чохла смартфона. Допомагає персоналізувати речі та швидше знаходити їх серед інших.]]></description>
-<quantity_in_stock>9</quantity_in_stock>
+<quantity_in_stock>8</quantity_in_stock>
+<param name="Опт від 3 шт">$1.06</param>
+<param name="Опт від 5 шт">$1.03</param>
+<param name="Опт від 7 шт">$1.01</param>
+<param name="Drop">$1.21</param>
+</offer>
+<offer id="ts000083738000031658" available="true">
+<url>https://kmt5.com.ua/brelok-antistress-beaver-yellow</url>
+<price>94</price>
+<vendorprice>52</vendorprice>
+<vendorpricedoll>1.13</vendorpricedoll>
+<rrcdoll>2.07</rrcdoll>
+<currencyId>UAH</currencyId>
+<categoryId>26128749</categoryId>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNDYvM2Uv0KYtMDAwMDgzNzM4XzE3LmpwZzoxMDAwOjEwMDA=.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMzgvZTAv0KYtMDAwMDgzNzM4XzIxLmpwZzoxMDAwOjEwMDA=.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMjQvYzEv0KYtMDAwMDgzNzM4XzIwLmpwZzoxMDAwOjEwMDA=.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNjgvYjIv0KYtMDAwMDgzNzM4XzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYjcvODYv0KYtMDAwMDgzNzM4XzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNWIvNDYv0KYtMDAwMDgzNzM4XzMuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNjkvYTUv0KYtMDAwMDgzNzM4XzQuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMGQvNzUv0KYtMDAwMDgzNzM4XzUuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNWEvMjMv0KYtMDAwMDgzNzM4XzYuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvOGIvZTkv0KYtMDAwMDgzNzM4XzguanBnOjEwMDA6MTAwMA==.jpg</picture>
+<vendor>Другие</vendor>
+<vendorCode>Ц-000083738</vendorCode>
+<code>791057</code>
+<name>Брелок «Antistress» — Beaver Yellow</name>
+<description><![CDATA[Брелок «Antistress» — компактний декоративний аксесуар для ключів, сумки, рюкзака або чохла смартфона. Допомагає персоналізувати речі та швидше знаходити їх серед інших.]]></description>
+<quantity_in_stock>25</quantity_in_stock>
 <param name="Опт від 3 шт">$1.06</param>
 <param name="Опт від 5 шт">$1.03</param>
 <param name="Опт від 7 шт">$1.01</param>
@@ -112611,7 +112764,7 @@
 <code>791056</code>
 <name>Брелок «Antistress» — Labubu Pink</name>
 <description><![CDATA[Брелок «Antistress» — компактний декоративний аксесуар для ключів, сумки, рюкзака або чохла смартфона. Допомагає персоналізувати речі та швидше знаходити їх серед інших.]]></description>
-<quantity_in_stock>2</quantity_in_stock>
+<quantity_in_stock>22</quantity_in_stock>
 <param name="Опт від 3 шт">$1.06</param>
 <param name="Опт від 5 шт">$1.03</param>
 <param name="Опт від 7 шт">$1.01</param>
@@ -113128,7 +113281,7 @@
 <code>792849</code>
 <name>Брелок «Bread» — Пирожок</name>
 <description><![CDATA[Брелок «Bread» — компактний декоративний аксесуар для ключів, сумки, рюкзака або чохла смартфона. Допомагає персоналізувати речі та швидше знаходити їх серед інших.]]></description>
-<quantity_in_stock>24</quantity_in_stock>
+<quantity_in_stock>23</quantity_in_stock>
 <param name="Опт від 3 шт">$0.91</param>
 <param name="Опт від 5 шт">$0.89</param>
 <param name="Опт від 7 шт">$0.87</param>
@@ -113426,7 +113579,7 @@
 <code>790093</code>
 <name>Брелок «Labubu Hat» — Gold</name>
 <description><![CDATA[Брелок «Labubu Hat» — компактний декоративний аксесуар для ключів, сумки, рюкзака або чохла смартфона. Допомагає персоналізувати речі та швидше знаходити їх серед інших.]]></description>
-<quantity_in_stock>13</quantity_in_stock>
+<quantity_in_stock>12</quantity_in_stock>
 <param name="Опт від 3 шт">$3.46</param>
 <param name="Опт від 5 шт">$3.38</param>
 <param name="Опт від 7 шт">$3.31</param>
@@ -114061,7 +114214,7 @@
 <code>790749</code>
 <name>Двосторонній тримач-присоска для телефона Double Side Silicone, силіконовий — Yellow 6.5*10</name>
 <description><![CDATA[Двосторонній тримач-присоска для телефона Double Side Silicone, силіконовий фіксує смартфон у зручному положенні для перегляду відео, дзвінків, навігації або знімання. Силіконові елементи допомагають зменшити ковзання та появу подряпин.]]></description>
-<quantity_in_stock>7</quantity_in_stock>
+<quantity_in_stock>6</quantity_in_stock>
 <param name="Опт від 3 шт">$0.38</param>
 <param name="Опт від 5 шт">$0.38</param>
 <param name="Опт від 7 шт">$0.37</param>
@@ -117027,6 +117180,29 @@
 <param name="Опт від 7 шт">$0.81</param>
 <param name="Drop">$0.97</param>
 </offer>
+<offer id="ts000079358000031020" available="true">
+<url>https://kmt5.com.ua/shnurok-na-sheyu-round-clip-blue</url>
+<price>80</price>
+<vendorprice>46</vendorprice>
+<vendorpricedoll>1.01</vendorpricedoll>
+<rrcdoll>1.76</rrcdoll>
+<currencyId>UAH</currencyId>
+<categoryId>26128749</categoryId>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMjUvNzkv0KYtMDAwMDc5MzU4XzEzLmpwZzoxMDAwOjEwMDA=.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvOGUvNTEv0KYtMDAwMDc5MzU4XzcuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNDgvNTgv0KYtMDAwMDc5MzU4XzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<vendor>Другие</vendor>
+<vendorCode>Ц-000079358</vendorCode>
+<code>789715</code>
+<name>Ремінець для телефона на шию «Round Clip» — Blue</name>
+<description><![CDATA[Ремінець для телефона на шию «Round Clip» дає змогу зручно носити смартфон і тримати його під рукою. Аксесуар підходить для щоденного використання, прогулянок і подорожей.]]></description>
+<quantity_in_stock>3</quantity_in_stock>
+<param name="Бренд">Различные</param>
+<param name="Опт від 3 шт">$0.91</param>
+<param name="Опт від 5 шт">$0.89</param>
+<param name="Опт від 7 шт">$0.87</param>
+<param name="Drop">$1.05</param>
+</offer>
 <offer id="ts000079358000027212" available="true">
 <url>https://kmt5.com.ua/shnurok-na-sheyu-round-clip-dark-blue</url>
 <price>80</price>
@@ -117044,6 +117220,29 @@
 <name>Ремінець для телефона на шию «Round Clip» — Dark Blue</name>
 <description><![CDATA[Ремінець для телефона на шию «Round Clip» дає змогу зручно носити смартфон і тримати його під рукою. Аксесуар підходить для щоденного використання, прогулянок і подорожей.]]></description>
 <quantity_in_stock>3</quantity_in_stock>
+<param name="Бренд">Различные</param>
+<param name="Опт від 3 шт">$0.91</param>
+<param name="Опт від 5 шт">$0.89</param>
+<param name="Опт від 7 шт">$0.87</param>
+<param name="Drop">$1.05</param>
+</offer>
+<offer id="ts000079358000031018" available="true">
+<url>https://kmt5.com.ua/shnurok-na-sheyu-round-clip-neon-green</url>
+<price>80</price>
+<vendorprice>46</vendorprice>
+<vendorpricedoll>1.01</vendorpricedoll>
+<rrcdoll>1.76</rrcdoll>
+<currencyId>UAH</currencyId>
+<categoryId>26128749</categoryId>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvM2YvMjAv0KYtMDAwMDc5MzU4XzExLmpwZzoxMDAwOjEwMDA=.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvOGUvNTEv0KYtMDAwMDc5MzU4XzcuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNDgvNTgv0KYtMDAwMDc5MzU4XzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<vendor>Другие</vendor>
+<vendorCode>Ц-000079358</vendorCode>
+<code>789713</code>
+<name>Ремінець для телефона на шию «Round Clip» — Neon Green</name>
+<description><![CDATA[Ремінець для телефона на шию «Round Clip» дає змогу зручно носити смартфон і тримати його під рукою. Аксесуар підходить для щоденного використання, прогулянок і подорожей.]]></description>
+<quantity_in_stock>5</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Опт від 3 шт">$0.91</param>
 <param name="Опт від 5 шт">$0.89</param>
@@ -117964,7 +118163,7 @@
 <code>726848</code>
 <name>Тримач-кільце для смартфона «Animals» — Design 2</name>
 <description><![CDATA[Тримач-кільце для смартфона «Animals» покращує хват смартфона та зменшує ризик випадкового вислизання з руки. Аксесуар також можна використовувати як компактну підставку для перегляду контенту.]]></description>
-<quantity_in_stock>2</quantity_in_stock>
+<quantity_in_stock>1</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Матеріал">Пластик</param>
 <param name="Тип прикраси для телефонів">Попсокет та Кільце</param>
@@ -119382,7 +119581,7 @@
 <code>778377</code>
 <name>AUX-кабель (1 м) — Earldom ET-AUX34 — Black</name>
 <description><![CDATA[Аудіокабель для передавання звуку між сумісними пристроями. Довжина — 1 м.]]></description>
-<quantity_in_stock>32</quantity_in_stock>
+<quantity_in_stock>33</quantity_in_stock>
 <param name="Бренд">Earldom</param>
 <param name="Роз'єм підключення">Cable Aux</param>
 <param name="Опт від 5 шт">$0.79</param>
@@ -120040,7 +120239,7 @@
 <code>777120</code>
 <name>OTG-адаптер USB-C — USB-A — Hoco UA17 016 — Black</name>
 <description><![CDATA[Компактний перехідник для з’єднання пристроїв та аксесуарів із зазначеними в назві інтерфейсами.]]></description>
-<quantity_in_stock>42</quantity_in_stock>
+<quantity_in_stock>41</quantity_in_stock>
 <param name="Бренд">Hoco</param>
 <param name="Опт від 5 шт">$0.82</param>
 <param name="Опт від 7 шт">$0.8</param>
@@ -121904,7 +122103,7 @@
 <code>785188</code>
 <name>Кабель Lightning 2,4 А (1 м) — Hoco X88 — Black</name>
 <description><![CDATA[Кабель Lightning для заряджання та підключення сумісних пристроїв. Довжина — 1 м; струм — до 2,4 А.]]></description>
-<quantity_in_stock>428</quantity_in_stock>
+<quantity_in_stock>25</quantity_in_stock>
 <param name="Бренд">Hoco</param>
 <param name="Роз'єм підключення">Cable USB to Lightning</param>
 <param name="Опт від 5 шт">$0.51</param>
@@ -122125,7 +122324,7 @@
 <code>750046</code>
 <name>Кабель Lightning 3 А (1 м) — Hoco X37 — White</name>
 <description><![CDATA[Кабель Lightning для заряджання та підключення сумісних пристроїв. Довжина — 1 м; струм — до 3 А.]]></description>
-<quantity_in_stock>18</quantity_in_stock>
+<quantity_in_stock>19</quantity_in_stock>
 <param name="Бренд">Hoco</param>
 <param name="Роз'єм підключення">Cable USB to Lightning</param>
 <param name="Опт від 5 шт">$0.57</param>
@@ -122502,7 +122701,7 @@
 <code>785191</code>
 <name>Кабель Micro-USB 2,4 А (1 м) — Hoco X88 — Black</name>
 <description><![CDATA[Кабель Micro-USB для заряджання та підключення сумісних пристроїв. Довжина — 1 м; струм — до 2,4 А.]]></description>
-<quantity_in_stock>222</quantity_in_stock>
+<quantity_in_stock>32</quantity_in_stock>
 <param name="Бренд">Hoco</param>
 <param name="Роз'єм підключення">Cable USB to Micro</param>
 <param name="Опт від 5 шт">$0.48</param>
@@ -122716,7 +122915,7 @@
 <code>770522</code>
 <name>Кабель USB-C 2 А (1 м) — JK-TPC — White</name>
 <description><![CDATA[Кабель USB-C для заряджання та підключення сумісних пристроїв. Довжина — 1 м; струм — до 2 А.]]></description>
-<quantity_in_stock>17</quantity_in_stock>
+<quantity_in_stock>16</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Роз'єм підключення">Cable USB to C</param>
 <param name="Опт від 5 шт">$0.84</param>
@@ -122900,7 +123099,7 @@
 <code>785195</code>
 <name>Кабель USB-C 2,4 А (1 м) — Hoco X88 — White</name>
 <description><![CDATA[Кабель USB-C для заряджання та підключення сумісних пристроїв. Довжина — 1 м; струм — до 2,4 А.]]></description>
-<quantity_in_stock>48</quantity_in_stock>
+<quantity_in_stock>19</quantity_in_stock>
 <param name="Бренд">Hoco</param>
 <param name="Роз'єм підключення">Cable USB to C</param>
 <param name="Опт від 5 шт">$0.55</param>
@@ -123456,7 +123655,7 @@
 <code>789253</code>
 <name>Кабель USB-C — Lightning 30 Вт PD (1 м) — Hoco X125 — Black</name>
 <description><![CDATA[Кабель USB-C — Lightning для заряджання та підключення сумісних пристроїв. Довжина — 1 м; потужність — до 30 Вт. Підтримує передавання даних. Нейлонове обплетення підвищує зносостійкість.]]></description>
-<quantity_in_stock>28</quantity_in_stock>
+<quantity_in_stock>29</quantity_in_stock>
 <param name="Бренд">Hoco</param>
 <param name="Роз'єм підключення">Cable USB C To Lightning</param>
 <param name="Опт від 5 шт">$1.68</param>
@@ -124189,7 +124388,7 @@
 <code>756398</code>
 <name>Органайзер для кабелів — Hoco U114 — Black</name>
 <description><![CDATA[Аксесуар для акуратної організації, фіксації та зберігання кабелів і зарядних аксесуарів.]]></description>
-<quantity_in_stock>18</quantity_in_stock>
+<quantity_in_stock>16</quantity_in_stock>
 <param name="Бренд">Hoco</param>
 <param name="Роз'єм підключення">Multifunctional Charging Cable</param>
 <param name="Опт від 5 шт">$2.74</param>
@@ -124341,7 +124540,7 @@
 <code>782464</code>
 <name>Силіконовий кабель Lightning 27 Вт (1 м) — Veron SL-X82 — Black</name>
 <description><![CDATA[Кабель Lightning для заряджання та підключення сумісних пристроїв. Довжина — 1 м; потужність — до 27 Вт. Силіконова оболонка підвищує зносостійкість.]]></description>
-<quantity_in_stock>235</quantity_in_stock>
+<quantity_in_stock>234</quantity_in_stock>
 <param name="Бренд">VERON</param>
 <param name="Роз'єм підключення">Cable USB to Lightning</param>
 <param name="Опт від 5 шт">$1.06</param>
@@ -124734,7 +124933,7 @@
 <code>770998</code>
 <name>Силіконовий кабель USB-C — USB-C 60 Вт PD (1,8 м) — Veron CC13 — Black</name>
 <description><![CDATA[Кабель USB-C — USB-C для заряджання та підключення сумісних пристроїв. Довжина — 1,8 м; потужність — до 60 Вт. Силіконова оболонка підвищує зносостійкість.]]></description>
-<quantity_in_stock>62</quantity_in_stock>
+<quantity_in_stock>61</quantity_in_stock>
 <param name="Бренд">VERON</param>
 <param name="Роз'єм підключення">Cable USB C to C</param>
 <param name="Опт від 5 шт">$2.5</param>
@@ -127630,7 +127829,7 @@
 <code>741427</code>
 <name>Зарядний пристрій Hoco C80A, 20 Вт, PD, QC3.0, кабель USB-C – USB-C (1 м) — White</name>
 <description><![CDATA[Мережевий зарядний пристрій Hoco C80A для заряджання сумісних смартфонів та інших гаджетів від розетки. Потужність — 20 Вт. Роз’єми: USB-C + USB-A. Підтримує швидке заряджання Power Delivery. Підтримує QC 3.0. У комплекті зазначено кабель USB-C—USB-C 1 м.]]></description>
-<quantity_in_stock>23</quantity_in_stock>
+<quantity_in_stock>28</quantity_in_stock>
 <param name="Бренд">Hoco</param>
 <param name="Кількість USB портів">1 U | 1 C</param>
 <param name="Зарядні пристрої">СЗУ &amp; Кабель Type C</param>
@@ -127740,7 +127939,7 @@
 <code>781947</code>
 <name>Зарядний пристрій Hoco CS11A, 2.1A, USB-A, кабель USB-C (1 м) — Black</name>
 <description><![CDATA[Мережевий зарядний пристрій Hoco CS11A для заряджання сумісних смартфонів та інших гаджетів від розетки. Зазначений вихідний струм — 2,1 А. Роз’єми: USB-A. У комплекті зазначено кабель USB-C 1 м.]]></description>
-<quantity_in_stock>30</quantity_in_stock>
+<quantity_in_stock>29</quantity_in_stock>
 <param name="Бренд">Hoco</param>
 <param name="Кількість USB портів">1 USB</param>
 <param name="Опт від 5 шт">$1.43</param>
@@ -127768,7 +127967,7 @@
 <code>787537</code>
 <name>Зарядний пристрій Hoco CS75A, 70 Вт, 2PD, QC 3.0 — Black</name>
 <description><![CDATA[Мережевий зарядний пристрій Hoco CS75A для заряджання сумісних смартфонів та інших гаджетів від розетки. Потужність — 70 Вт. Роз’єми: 2×USB-C + USB-A. Підтримує швидке заряджання Power Delivery. Підтримує QC 3.0.]]></description>
-<quantity_in_stock>48</quantity_in_stock>
+<quantity_in_stock>46</quantity_in_stock>
 <param name="Бренд">Hoco</param>
 <param name="Кількість USB портів">1 USB | 2 Type - C</param>
 <param name="Зарядні пристрої">Home Chargers</param>
@@ -129413,7 +129612,7 @@
 <code>777110</code>
 <name>Bluetooth-адаптер Hoco UA18, USB, Bluetooth 5.0 — Black</name>
 <description><![CDATA[Bluetooth-адаптер Hoco UA18, USB, Bluetooth 5.0 додає підтримку бездротового Bluetooth-з’єднання комп’ютеру або ноутбуку. Дає змогу підключати сумісні навушники, колонки, клавіатури, миші та інші пристрої.]]></description>
-<quantity_in_stock>14</quantity_in_stock>
+<quantity_in_stock>12</quantity_in_stock>
 <param name="Бренд">Hoco</param>
 <param name="Опт від 3 шт">$1.8</param>
 <param name="Опт від 5 шт">$1.77</param>
@@ -132271,7 +132470,7 @@
 <code>749433</code>
 <name>Дротові навушники Hoco W21, повнорозмірні, 3.5 мм, з мікрофоном — Black</name>
 <description><![CDATA[Дротові навушники Hoco W21, повнорозмірні, 3.5 мм, з мікрофоном призначені для прослуховування музики та телефонних розмов. Дротове підключення забезпечує стабільну передачу звуку без потреби заряджати навушники. Вбудований у кабель мікрофон дає змогу відповідати на дзвінки. Основні характеристики: тип навушників — накладні; мікрофон — вбудований; роз’єм — AUX; діапазон частот — 20 – 20000; матеріал — пластик soft touch; опір — 32; динамік — 40 мм; довжина кабелю — 1.2.]]></description>
-<quantity_in_stock>12</quantity_in_stock>
+<quantity_in_stock>11</quantity_in_stock>
 <param name="Бренд">Hoco</param>
 <param name="Опт від 2 шт">$5.28</param>
 <param name="Опт від 3 шт">$5.17</param>
@@ -133257,7 +133456,7 @@
 <code>742764</code>
 <name>Кардридер Earldom ET-OT12 — Black</name>
 <description><![CDATA[Кардридер Earldom ET-OT12 призначений для читання й передавання даних із сумісних карт пам’яті. Інтерфейси підключення зазначені в назві товару.]]></description>
-<quantity_in_stock>21</quantity_in_stock>
+<quantity_in_stock>19</quantity_in_stock>
 <param name="Бренд">Earldom</param>
 <param name="Опт від 3 шт">$0.57</param>
 <param name="Опт від 5 шт">$0.55</param>
@@ -133719,7 +133918,7 @@
 <code>785930</code>
 <name>Килимок для миші Razer Goliathus Long, 700 × 300 мм — Mix — Design 2</name>
 <description><![CDATA[Килимок для миші Razer Goliathus Long, 700 × 300 мм створює рівну поверхню для точного й плавного переміщення миші. Розмір та додаткові особливості вказані в назві.]]></description>
-<quantity_in_stock>16</quantity_in_stock>
+<quantity_in_stock>14</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Опт від 3 шт">$2.5</param>
 <param name="Опт від 5 шт">$2.44</param>
@@ -134267,7 +134466,7 @@
 <code>779332</code>
 <name>Наліпки на клавіатуру, українська розкладка — Yellow</name>
 <description><![CDATA[Наліпки на клавіатуру, українська розкладка допомагають оновити або додати потрібне маркування клавіш. Наносяться на очищену суху поверхню клавіатури.]]></description>
-<quantity_in_stock>50</quantity_in_stock>
+<quantity_in_stock>49</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Опт від 3 шт">$0.29</param>
 <param name="Опт від 5 шт">$0.28</param>
@@ -134992,7 +135191,7 @@
 <code>756395</code>
 <name>Портативна Bluetooth-колонка Hoco HC16 Vocal sports — Black</name>
 <description><![CDATA[Портативна Bluetooth-колонка Hoco HC16 Vocal sports призначена для бездротового відтворення музики зі смартфона, планшета або іншого Bluetooth-пристрою. Портативне виконання зручне для використання вдома, у поїздках і на відпочинку.]]></description>
-<quantity_in_stock>2</quantity_in_stock>
+<quantity_in_stock>3</quantity_in_stock>
 <param name="Бренд">Hoco</param>
 <param name="Опт від 2 шт">$8.54</param>
 <param name="Опт від 3 шт">$8.37</param>
@@ -135228,7 +135427,7 @@
 <code>791020</code>
 <name>Портативна Bluetooth-колонка Veron BS6 — Navy Blue</name>
 <description><![CDATA[Портативна Bluetooth-колонка Veron BS6 призначена для відтворення музики зі смартфона та інших сумісних пристроїв. Автономне живлення дає змогу використовувати акустику вдома, у дорозі або на відпочинку. Основні характеристики: розміри — 260*88*88мм; маса — 775г; Bluetooth — 5.0; чип — Blue trum; акумулятор — 4000мА·год; час заряджання — близько 4 год; підтримка — 6 год; потужність — 10W * 2.]]></description>
-<quantity_in_stock>88</quantity_in_stock>
+<quantity_in_stock>87</quantity_in_stock>
 <param name="Бренд">VERON</param>
 <param name="Опт від 2 шт">$17.76</param>
 <param name="Опт від 3 шт">$17.39</param>
@@ -147001,7 +147200,7 @@
 <code>777300</code>
 <name>Бездротові Bluetooth-навушники Hoco ES70 — Black</name>
 <description><![CDATA[Бездротові Bluetooth-навушники Hoco ES70 призначені для прослуховування музики та дзвінків без дротів. Підключення через Bluetooth забезпечує сумісність зі смартфонами, планшетами та іншими аудіопристроями. Основні характеристики: Bluetooth — JL7003; час роботи — 80 год; акумулятор — 500 мА·год.]]></description>
-<quantity_in_stock>9</quantity_in_stock>
+<quantity_in_stock>7</quantity_in_stock>
 <param name="Бренд">Hoco</param>
 <param name="Аудіо товари">Навушники Bluetooth</param>
 <param name="Опт від 2 шт">$5.28</param>
@@ -147523,7 +147722,7 @@
 <code>781915</code>
 <name>Бездротові Bluetooth-навушники Hoco W56, накладні — Black</name>
 <description><![CDATA[Бездротові Bluetooth-навушники Hoco W56, накладні призначені для прослуховування музики та дзвінків без дротів. Підключення через Bluetooth забезпечує сумісність зі смартфонами, планшетами та іншими аудіопристроями. Основні характеристики: Bluetooth — JL JL7003F4; акумулятор — 250 мА·год.]]></description>
-<quantity_in_stock>19</quantity_in_stock>
+<quantity_in_stock>18</quantity_in_stock>
 <param name="Бренд">Hoco</param>
 <param name="Аудіо товари">Навушники Bluetooth</param>
 <param name="Опт від 2 шт">$8.83</param>
@@ -148502,6 +148701,30 @@
 <param name="Опт від 5 шт">$6.9</param>
 <param name="Drop">$8.25</param>
 </offer>
+<offer id="ts000082715000030654" available="true">
+<url>https://kmt5.com.ua/bluetooth-garntura-tws-hoco-eq34-white</url>
+<price>462</price>
+<vendorprice>338</vendorprice>
+<vendorpricedoll>7.42</vendorpricedoll>
+<rrcdoll>10.16</rrcdoll>
+<currencyId>UAH</currencyId>
+<categoryId>54581499</categoryId>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZGEvYjcv0KYtMDAwMDgyNzE1XzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYWEvMzUv0KYtMDAwMDgyNzE1XzUuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNzEvMzAv0KYtMDAwMDgyNzE1XzMuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZTEvNTQv0KYtMDAwMDgyNzE1XzQuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<vendor>Все</vendor>
+<vendorCode>Ц-000082715</vendorCode>
+<code>789062</code>
+<name>Бездротові TWS-навушники Hoco EQ34 Plus — White</name>
+<description><![CDATA[1. Bluetooth 5.4; чіп: Jerry AC7003D4 2. Ємність акумулятора: зарядний футляр 300 мАг; гарнітура 40 мАг 3. Час використання: 7 годин (ANC 6 годин) 4. Матеріал: ABS; розмір: 61*51,5*28,5 мм; загальна вага: 44,8 г 5. З функцією APP, підтримується перемикач Hall Switch]]></description>
+<quantity_in_stock>1</quantity_in_stock>
+<param name="Бренд">Hoco</param>
+<param name="Опт від 2 шт">$6.91</param>
+<param name="Опт від 3 шт">$6.77</param>
+<param name="Опт від 5 шт">$6.62</param>
+<param name="Drop">$7.92</param>
+</offer>
 <offer id="ts000084104000032092" available="true">
 <url>https://kmt5.com.ua/bezdrotov-twsnavushniki-hoco-eq37-black</url>
 <price>861</price>
@@ -149073,28 +149296,6 @@
 <param name="Опт від 5 шт">$14.26</param>
 <param name="Drop">$17.05</param>
 </offer>
-<offer id="ts000084088000032078" available="true">
-<url>https://kmt5.com.ua/bluetooth-garntura-tws-wiwu-o502-white</url>
-<price>1100</price>
-<vendorprice>778</vendorprice>
-<vendorpricedoll>17.1</vendorpricedoll>
-<rrcdoll>24.18</rrcdoll>
-<currencyId>UAH</currencyId>
-<categoryId>54581499</categoryId>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYTIvMWIv0KYtMDAwMDg0MDg4XzQuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZTEvMmIv0KYtMDAwMDg0MDg4XzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<vendor>Все</vendor>
-<vendorCode>Ц-000084088</vendorCode>
-<code>791819</code>
-<name>Бездротові TWS-навушники WiWU O502 — White</name>
-<description><![CDATA[Бездротові TWS-навушники WiWU O502 — компактна модель для бездротового прослуховування музики та голосових викликів. Підключення до смартфона, планшета або іншого сумісного пристрою здійснюється через Bluetooth.]]></description>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Бренд">Wiwu</param>
-<param name="Опт від 2 шт">$15.94</param>
-<param name="Опт від 3 шт">$15.6</param>
-<param name="Опт від 5 шт">$15.27</param>
-<param name="Drop">$18.26</param>
-</offer>
 <offer id="ts000082426000030404" available="true">
 <url>https://kmt5.com.ua/bluetooth-garntura-tws-wiwu-t33-black</url>
 <price>1100</price>
@@ -149347,7 +149548,7 @@
 <code>793273</code>
 <name>Дротові навушники Hoco M1 Pro, 3.5 мм, з мікрофоном — White</name>
 <description><![CDATA[Дротові навушники Hoco M1 Pro для прослуховування аудіо на сумісних пристроях. Підключаються через 3.5 мм. Вбудований мікрофон підходить для голосового спілкування та дзвінків.]]></description>
-<quantity_in_stock>36</quantity_in_stock>
+<quantity_in_stock>34</quantity_in_stock>
 <param name="Бренд">Hoco</param>
 <param name="Аудіо товари">Навушники з мікрофоном 3.5mm</param>
 <param name="Опт від 2 шт">$2.11</param>
@@ -150485,7 +150686,7 @@
 <code>785140</code>
 <name>Дитячий смарт-годинник Hoco Y100, Дзвінки — Blue</name>
 <description><![CDATA[Дитячий смарт-годинник Hoco Y100, Дзвінки призначений для зв’язку з дитиною та контролю її місцезнаходження за наявності відповідних функцій моделі. Основні характеристики: • Тип: дитячий смарт-годинник • Функції: Bluetooth-дзвінки, сповіщення зі смартфона]]></description>
-<quantity_in_stock>4</quantity_in_stock>
+<quantity_in_stock>3</quantity_in_stock>
 <param name="Бренд">Hoco</param>
 <param name="Матеріал">Силікон</param>
 <param name="Опт від 3 шт">$14.3</param>
@@ -151261,7 +151462,7 @@
 <code>755772</code>
 <name>Ремінець Alpine Loop Design,  Apple Watch 42/44/45/49 мм — Green</name>
 <description><![CDATA[Ремінець Alpine Loop Design призначений для Apple Watch 42/44/45/49 мм. Основні характеристики: • Тип: ремінець для смарт-годинника • Сумісність: Apple Watch 42/44/45/49 мм • Призначення: заміна штатного ремінця та повсякденне носіння]]></description>
-<quantity_in_stock>8</quantity_in_stock>
+<quantity_in_stock>7</quantity_in_stock>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple Watch Series 3 42 mm, Apple Watch Series 4 44 mm, Apple Watch Series 7 45 mm, Apple Watch Series 8 49 mm</param>
 <param name="Бренд">Различные</param>
@@ -153306,7 +153507,7 @@
 <code>793290</code>
 <name>Ремінець Chanel Style,  Apple Watch 38/40/41 мм — Silver</name>
 <description><![CDATA[Ремінець Chanel Style призначений для Apple Watch 38/40/41 мм. Основні характеристики: • Тип: ремінець для смарт-годинника • Сумісність: Apple Watch 38/40/41 мм • Призначення: заміна штатного ремінця та повсякденне носіння]]></description>
-<quantity_in_stock>5</quantity_in_stock>
+<quantity_in_stock>4</quantity_in_stock>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple Watch Series 7 41 mm, Apple Watch Series 3 38 mm, Apple Watch Series 4 40 mm</param>
 <param name="Бренд">Различные</param>
@@ -153363,30 +153564,6 @@
 <param name="Опт від 7 шт">$5.43</param>
 <param name="Drop">$6.49</param>
 </offer>
-<offer id="ts000084637000032854" available="true">
-<url>https://kmt5.com.ua/remnets-chanel-style-apple-watch-42444549-mm-pink</url>
-<price>386</price>
-<vendorprice>277</vendorprice>
-<vendorpricedoll>6.08</vendorpricedoll>
-<rrcdoll>8.48</rrcdoll>
-<currencyId>UAH</currencyId>
-<categoryId>59885727</categoryId>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNGMvZTEv0KYtMDAwMDg0NjM3XzYuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNjMvOTcv0KYtMDAwMDg0NjM3XzcuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<vendor>Apple</vendor>
-<vendorCode>Ц-000084637</vendorCode>
-<code>793299</code>
-<name>Ремінець Chanel Style,  Apple Watch 42/44/45/49 мм — Pink</name>
-<description><![CDATA[Ремінець Chanel Style призначений для Apple Watch 42/44/45/49 мм. Основні характеристики: • Тип: ремінець для смарт-годинника • Сумісність: Apple Watch 42/44/45/49 мм • Призначення: заміна штатного ремінця та повсякденне носіння]]></description>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Марка">Apple</param>
-<param name="Модель девайса">Apple Watch Series 3 42 mm, Apple Watch Series 4 44 mm, Apple Watch Series 7 45 mm, Apple Watch Series 8 49 mm</param>
-<param name="Бренд">Различные</param>
-<param name="Опт від 3 шт">$5.66</param>
-<param name="Опт від 5 шт">$5.55</param>
-<param name="Опт від 7 шт">$5.43</param>
-<param name="Drop">$6.49</param>
-</offer>
 <offer id="ts000084637000032851" available="true">
 <url>https://kmt5.com.ua/remnets-chanel-style-apple-watch-42444549-mm-silver</url>
 <price>386</price>
@@ -153426,7 +153603,7 @@
 <code>793297</code>
 <name>Ремінець Chanel Style,  Apple Watch 42/44/45/49 мм — Starlight</name>
 <description><![CDATA[Ремінець Chanel Style призначений для Apple Watch 42/44/45/49 мм. Основні характеристики: • Тип: ремінець для смарт-годинника • Сумісність: Apple Watch 42/44/45/49 мм • Призначення: заміна штатного ремінця та повсякденне носіння]]></description>
-<quantity_in_stock>3</quantity_in_stock>
+<quantity_in_stock>2</quantity_in_stock>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple Watch Series 3 42 mm, Apple Watch Series 4 44 mm, Apple Watch Series 7 45 mm, Apple Watch Series 8 49 mm</param>
 <param name="Бренд">Различные</param>
@@ -155939,7 +156116,7 @@
 <code>789530</code>
 <name>Ремінець Magic Silicone, силіконовий,  Apple Watch 38/40/41 мм — Gray&amp;Orange</name>
 <description><![CDATA[Ремінець Magic Silicone призначений для Apple Watch 38/40/41 мм. Основні характеристики: • Тип: ремінець для смарт-годинника • Сумісність: Apple Watch 38/40/41 мм • Матеріал: силікон • Призначення: заміна штатного ремінця та повсякденне носіння]]></description>
-<quantity_in_stock>7</quantity_in_stock>
+<quantity_in_stock>6</quantity_in_stock>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple Watch Series 2 38 mm, Apple Watch Series 4 40 mm, Apple Watch Series 7 41 mm</param>
 <param name="Бренд">Различные</param>
@@ -158193,7 +158370,7 @@
 <code>751132</code>
 <name>Ремінець Nylon Loop, нейлоновий,  Apple Watch 42/44/45/49 мм — Black</name>
 <description><![CDATA[Ремінець Nylon Loop призначений для Apple Watch 42/44/45/49 мм. Основні характеристики: • Тип: ремінець для смарт-годинника • Сумісність: Apple Watch 42/44/45/49 мм • Матеріал: нейлон • Призначення: заміна штатного ремінця та повсякденне носіння]]></description>
-<quantity_in_stock>4</quantity_in_stock>
+<quantity_in_stock>3</quantity_in_stock>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple Watch Series 3 42 mm, Apple Watch Series 4 44 mm, Apple Watch Series 7 45 mm, Apple Watch Series 8 49 mm</param>
 <param name="Бренд">Различные</param>
@@ -158395,6 +158572,31 @@
 <name>Ремінець Nylon Loop, нейлоновий,  Xiaomi Mi Band 8/9/10 — Pralila Green</name>
 <description><![CDATA[Ремінець Nylon Loop призначений для Xiaomi Mi Band 8/9/10. Основні характеристики: • Тип: ремінець для смарт-годинника • Сумісність: Xiaomi Mi Band 8/9/10 • Матеріал: нейлон • Призначення: заміна штатного ремінця та повсякденне носіння]]></description>
 <quantity_in_stock>12</quantity_in_stock>
+<param name="Марка">Xiaomi</param>
+<param name="Модель девайса">Xiaomi Mi Band 8, Xiaomi Mi Band 9, Xiaomi Mi Band 10</param>
+<param name="Бренд">Различные</param>
+<param name="Матеріал">Металл</param>
+<param name="Опт від 3 шт">$1.3</param>
+<param name="Опт від 5 шт">$1.27</param>
+<param name="Опт від 7 шт">$1.24</param>
+<param name="Drop">$1.49</param>
+</offer>
+<offer id="ts000082968000030825" available="true">
+<url>https://kmt5.com.ua/remnets-nylon-loop-xiaomi-mi-band-8-9-10-starlight</url>
+<price>87</price>
+<vendorprice>64</vendorprice>
+<vendorpricedoll>1.39</vendorpricedoll>
+<rrcdoll>1.92</rrcdoll>
+<currencyId>UAH</currencyId>
+<categoryId>93183730</categoryId>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMjQvZmYv0KYtMDAwMDgyOTY4XzcuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYjMvNTAv0KYtMDAwMDgyOTY4XzE0LmpwZzoxMDAwOjEwMDA=.jpg</picture>
+<vendor>Xiaomi</vendor>
+<vendorCode>Ц-000082968</vendorCode>
+<code>789482</code>
+<name>Ремінець Nylon Loop, нейлоновий,  Xiaomi Mi Band 8/9/10 — Starlight</name>
+<description><![CDATA[Ремінець Nylon Loop призначений для Xiaomi Mi Band 8/9/10. Основні характеристики: • Тип: ремінець для смарт-годинника • Сумісність: Xiaomi Mi Band 8/9/10 • Матеріал: нейлон • Призначення: заміна штатного ремінця та повсякденне носіння]]></description>
+<quantity_in_stock>2</quantity_in_stock>
 <param name="Марка">Xiaomi</param>
 <param name="Модель девайса">Xiaomi Mi Band 8, Xiaomi Mi Band 9, Xiaomi Mi Band 10</param>
 <param name="Бренд">Различные</param>
@@ -160690,7 +160892,7 @@
 <code>773091</code>
 <name>Ремінець Silicone Band, силіконовий,  Samsung Galaxy Watch4/5 — Starlight</name>
 <description><![CDATA[Ремінець Silicone Band призначений для Samsung Galaxy Watch4/5. Основні характеристики: • Тип: ремінець для смарт-годинника • Сумісність: Samsung Galaxy Watch4/5 • Матеріал: силікон • Призначення: заміна штатного ремінця та повсякденне носіння]]></description>
-<quantity_in_stock>5</quantity_in_stock>
+<quantity_in_stock>8</quantity_in_stock>
 <param name="Марка">Samsung</param>
 <param name="Модель девайса">Samsung Galaxy Watch 4, Samsung Galaxy Watch 5</param>
 <param name="Бренд">Различные</param>
@@ -160715,7 +160917,7 @@
 <code>773087</code>
 <name>Ремінець Silicone Band, силіконовий,  Samsung Galaxy Watch4/5 — White</name>
 <description><![CDATA[Ремінець Silicone Band призначений для Samsung Galaxy Watch4/5. Основні характеристики: • Тип: ремінець для смарт-годинника • Сумісність: Samsung Galaxy Watch4/5 • Матеріал: силікон • Призначення: заміна штатного ремінця та повсякденне носіння]]></description>
-<quantity_in_stock>5</quantity_in_stock>
+<quantity_in_stock>4</quantity_in_stock>
 <param name="Марка">Samsung</param>
 <param name="Модель девайса">Samsung Galaxy Watch 4, Samsung Galaxy Watch 5</param>
 <param name="Бренд">Различные</param>
@@ -161381,6 +161583,32 @@
 <param name="Опт від 7 шт">$3.22</param>
 <param name="Drop">$3.85</param>
 </offer>
+<offer id="ts000043037000013026" available="true">
+<url>https://kmt5.com.ua/remnets-silicone-sport-band-xiaomi-mi-band-2-black</url>
+<price>25</price>
+<vendorprice>19</vendorprice>
+<vendorpricedoll>0.41</vendorpricedoll>
+<rrcdoll>0.56</rrcdoll>
+<currencyId>UAH</currencyId>
+<categoryId>17777900</categoryId>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNTIvYTQv0KYtMDAwMDQzMDM3XzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNDUvY2Yv0KYtMDAwMDQzMDM3XzI1LmpwZzoxMDAwOjEwMDA=.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYmEvNGYv0KYtMDAwMDQzMDM3XzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<vendor>Все</vendor>
+<vendorCode>Ц-000043037</vendorCode>
+<code>734966</code>
+<name>Ремінець Silicone Sport Band, силіконовий,  Xiaomi Mi Band 2 — Black</name>
+<description><![CDATA[Ремінець Silicone Sport Band призначений для Xiaomi Mi Band 2. Основні характеристики: • Тип: ремінець для смарт-годинника • Сумісність: Xiaomi Mi Band 2 • Матеріал: силікон • Призначення: заміна штатного ремінця та повсякденне носіння]]></description>
+<quantity_in_stock>2</quantity_in_stock>
+<param name="Марка">Xiaomi</param>
+<param name="Модель девайса">Xiaomi Mi Band 2</param>
+<param name="Бренд">Различные</param>
+<param name="Матеріал">Силікон</param>
+<param name="Опт від 3 шт">$0.38</param>
+<param name="Опт від 5 шт">$0.38</param>
+<param name="Опт від 7 шт">$0.37</param>
+<param name="Drop">$0.44</param>
+</offer>
 <offer id="ts000058989000013125" available="true">
 <url>https://kmt5.com.ua/original-design-bracelet-xiaomi-mi-band-3-4-dark-blue</url>
 <price>100</price>
@@ -161553,7 +161781,7 @@
 <code>735071</code>
 <name>Ремінець Silicone Sport Band, силіконовий,  Xiaomi Mi Band 3/4 — White</name>
 <description><![CDATA[Ремінець Silicone Sport Band призначений для Xiaomi Mi Band 3/4. Основні характеристики: • Тип: ремінець для смарт-годинника • Сумісність: Xiaomi Mi Band 3/4 • Матеріал: силікон • Призначення: заміна штатного ремінця та повсякденне носіння]]></description>
-<quantity_in_stock>5</quantity_in_stock>
+<quantity_in_stock>4</quantity_in_stock>
 <param name="Марка">Xiaomi</param>
 <param name="Модель девайса">Xiaomi Mi Band 3, Xiaomi Mi Band 4</param>
 <param name="Бренд">Различные</param>
@@ -165640,7 +165868,7 @@
 <code>787416</code>
 <name>Смарт-годинник Hoco Y31, Дзвінки — Black</name>
 <description><![CDATA[Смарт-годинник Hoco Y31, Дзвінки використовується для сповіщень, контролю активності та роботи з функціями підключеного смартфона. Основні характеристики: • Тип: смарт-годинник • Дисплей: 1,46″ • Роздільна здатність: 360 × 360 • Підключення: Bluetooth 5,3 • Акумулятор: 250 мА·год • Автономність: 3–5 дні • Захист: IP67 • Функції: Bluetooth-дзвінки, сповіщення зі смартфона, моніторинг сну, спортивні режими]]></description>
-<quantity_in_stock>8</quantity_in_stock>
+<quantity_in_stock>6</quantity_in_stock>
 <param name="Бренд">Hoco</param>
 <param name="Опт від 3 шт">$14.4</param>
 <param name="Опт від 5 шт">$14.1</param>
@@ -165899,7 +166127,7 @@
 <code>786953</code>
 <name>Смарт-годинник WiWU SW05 — Black</name>
 <description><![CDATA[Смарт-годинник WiWU SW05 використовується для сповіщень, контролю активності та роботи з функціями підключеного смартфона. Основні характеристики: • Тип: смарт-годинник • Функції: сповіщення зі смартфона]]></description>
-<quantity_in_stock>25</quantity_in_stock>
+<quantity_in_stock>24</quantity_in_stock>
 <param name="Бренд">Wiwu</param>
 <param name="Опт від 3 шт">$16.13</param>
 <param name="Опт від 5 шт">$15.79</param>
@@ -166556,6 +166784,30 @@
 <param name="Опт від 5 шт">$2.59</param>
 <param name="Опт від 7 шт">$2.53</param>
 <param name="Drop">$3.03</param>
+</offer>
+<offer id="ts000084068000032021" available="true">
+<url>https://kmt5.com.ua/remnets-armor-magnetic-band-unversalniy-22-mm-shades-of-navy-blue</url>
+<price>246</price>
+<vendorprice>129</vendorprice>
+<vendorpricedoll>2.83</vendorpricedoll>
+<rrcdoll>5.41</rrcdoll>
+<currencyId>UAH</currencyId>
+<categoryId>66318281</categoryId>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvOTIvYWMv0KYtMDAwMDg0MDY4XzcuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNmEvOTYv0KYtMDAwMDg0MDY4XzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<vendor>Все</vendor>
+<vendorCode>Ц-000084068</vendorCode>
+<code>791742</code>
+<name>Універсальний ремінець Armor Magnetic Band, магнітна застібка, універсальне кріплення 22 мм — Shades of Navy blue</name>
+<description><![CDATA[Ремінець Armor Magnetic Band призначений для годинників із відповідним типом кріплення. Основні характеристики: • Тип: універсальний ремінець • Ширина кріплення: 22 мм • Конструкція: магнітна застібка • Призначення: заміна штатного ремінця та повсякденне носіння]]></description>
+<quantity_in_stock>2</quantity_in_stock>
+<param name="Марка">Universal</param>
+<param name="Бренд">Различные</param>
+<param name="Матеріал">Силікон</param>
+<param name="Опт від 3 шт">$2.64</param>
+<param name="Опт від 5 шт">$2.59</param>
+<param name="Опт від 7 шт">$2.53</param>
+<param name="Drop">$3.19</param>
 </offer>
 <offer id="ts000084068000032018" available="true">
 <url>https://kmt5.com.ua/remnets-armor-magnetic-band-unversalniy-22-mm-star-lightorange</url>
@@ -170410,6 +170662,31 @@
 <param name="Опт від 7 шт">$0.78</param>
 <param name="Drop">$0.94</param>
 </offer>
+<offer id="ts000067229000013468" available="true">
+<url>https://kmt5.com.ua/remnets-sport-nike-unversalniy-20-mm-black</url>
+<price>150</price>
+<vendorprice>52</vendorprice>
+<vendorpricedoll>1.13</vendorpricedoll>
+<rrcdoll>3.3</rrcdoll>
+<currencyId>UAH</currencyId>
+<categoryId>78104130</categoryId>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNjAvOGUv0KYtMDAwMDY3MjI5XzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNGMvZGIv0KYtMDAwMDY3MjI5XzcuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNjkvNzEv0KYtMDAwMDY3MjI5XzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<vendor>Все</vendor>
+<vendorCode>Ц-000067229</vendorCode>
+<code>721931</code>
+<name>Універсальний ремінець Sport Nike, універсальне кріплення 20 мм — Black</name>
+<description><![CDATA[Ремінець Sport Nike призначений для годинників із відповідним типом кріплення. Основні характеристики: • Тип: універсальний ремінець • Ширина кріплення: 20 мм • Конструкція: перфорована конструкція • Призначення: заміна штатного ремінця та повсякденне носіння]]></description>
+<quantity_in_stock>2</quantity_in_stock>
+<param name="Марка">Universal</param>
+<param name="Бренд">Различные</param>
+<param name="Матеріал">Силікон</param>
+<param name="Опт від 3 шт">$1.06</param>
+<param name="Опт від 5 шт">$1.03</param>
+<param name="Опт від 7 шт">$1.01</param>
+<param name="Drop">$1.21</param>
+</offer>
 <offer id="ts000067229000019127" available="true">
 <url>https://kmt5.com.ua/remnets-sport-nike-unversalniy-20-mm-black-gray</url>
 <price>150</price>
@@ -171286,7 +171563,7 @@
 <code>751370</code>
 <name>FM-модулятор Hoco E62, MP3, автомобільний зарядний пристрій, 3,0 А, PD 20 Вт, 2×USB-A — Black</name>
 <description><![CDATA[FM-модулятор Hoco E62, MP3, автомобільний зарядний пристрій, 3,0 А, PD 20 Вт, 2×USB-A передає аудіо зі смартфона на автомобільну аудіосистему через FM-частоту. Основні характеристики: • Тип: FM-модулятор з MP3-відтворенням • Підключення: Bluetooth 5,0 • Потужність заряджання: 20 Вт • Вихідний струм: 3,0 А • Порти: 2×USB-A • Протоколи заряджання: PD, QC, FCP, AFC • Відтворення: USB-накопичувач]]></description>
-<quantity_in_stock>1</quantity_in_stock>
+<quantity_in_stock>2</quantity_in_stock>
 <param name="Бренд">Hoco</param>
 <param name="Автоаксесуари">Fm Модулятор MP3</param>
 <param name="Опт від 3 шт">$8.16</param>
@@ -172134,7 +172411,7 @@
 <code>774150</code>
 <name>Автомобільний пилосос Hoco ZP1 — black gray</name>
 <description><![CDATA[Автомобільний пилосос Hoco ZP1 призначений для сухого прибирання салону автомобіля. Основні характеристики: • Тип: автомобільний пилосос]]></description>
-<quantity_in_stock>3</quantity_in_stock>
+<quantity_in_stock>2</quantity_in_stock>
 <param name="Бренд">Hoco</param>
 <param name="Опт від 3 шт">$15.36</param>
 <param name="Опт від 7 шт">$15.04</param>
@@ -176341,6 +176618,30 @@
 <param name="Опт від 5 шт">$27.83</param>
 <param name="Drop">$33.28</param>
 </offer>
+<offer id="ts000078774000028010" available="true">
+<url>https://kmt5.com.ua/fotoapparat-detskiy-childrens-fun-camera-x14-grey</url>
+<price>476</price>
+<vendorprice>352</vendorprice>
+<vendorpricedoll>7.73</vendorpricedoll>
+<rrcdoll>10.47</rrcdoll>
+<currencyId>UAH</currencyId>
+<categoryId>13357477</categoryId>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvOWEvNzgv0KYtMDAwMDc4Nzc0XzMuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYjcvMTkv0KYtMDAwMDc4Nzc0XzQuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYjcvYWIv0KYtMDAwMDc4Nzc0XzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZTcvNTMv0KYtMDAwMDc4Nzc0XzUuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZTUvZjYv0KYtMDAwMDc4Nzc0XzYuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<vendor>Различные</vendor>
+<vendorCode>Ц-000078774</vendorCode>
+<code>781329</code>
+<name>Дитячий фотоапарат Children’s Fun Camera X14 — Grey</name>
+<description><![CDATA[Children’s Fun Camera X14 — дитячий фотоапарат для простого знімання фото та відео. Модель підходить для творчих ігор і знайомства дитини з фотографією.]]></description>
+<quantity_in_stock>1</quantity_in_stock>
+<param name="Опт від 2 шт">$7.2</param>
+<param name="Опт від 3 шт">$7.05</param>
+<param name="Опт від 5 шт">$6.9</param>
+<param name="Drop">$8.25</param>
+</offer>
 <offer id="ts000078774000028011" available="true">
 <url>https://kmt5.com.ua/fotoapparat-detskiy-childrens-fun-camera-x14-1</url>
 <price>475</price>
@@ -176409,7 +176710,7 @@
 <code>781318</code>
 <name>Дитячий фотоапарат Disney Kids Camera K62, 2,4″, Full HD, USB-C, карта пам’яті 16 ГБ — Mickey Blue</name>
 <description><![CDATA[Disney Kids Camera K62 оснащений 2,4-дюймовим екраном і записує відео Full HD. Камера заряджається через USB-C, підтримує карти пам’яті до 32 ГБ, а в комплекті передбачена карта на 16 ГБ.]]></description>
-<quantity_in_stock>7</quantity_in_stock>
+<quantity_in_stock>4</quantity_in_stock>
 <param name="Опт від 2 шт">$14.4</param>
 <param name="Опт від 3 шт">$14.1</param>
 <param name="Опт від 5 шт">$13.8</param>
@@ -176435,7 +176736,7 @@
 <code>781317</code>
 <name>Дитячий фотоапарат Disney Kids Camera K62, 2,4″, Full HD, USB-C, карта пам’яті 16 ГБ — Minnie Pink</name>
 <description><![CDATA[Disney Kids Camera K62 оснащений 2,4-дюймовим екраном і записує відео Full HD. Камера заряджається через USB-C, підтримує карти пам’яті до 32 ГБ, а в комплекті передбачена карта на 16 ГБ.]]></description>
-<quantity_in_stock>4</quantity_in_stock>
+<quantity_in_stock>1</quantity_in_stock>
 <param name="Опт від 2 шт">$14.4</param>
 <param name="Опт від 3 шт">$14.1</param>
 <param name="Опт від 5 шт">$13.8</param>
@@ -181465,7 +181766,7 @@
 <code>792880</code>
 <name>Гнучка підставка для телефона — Orange</name>
 <description><![CDATA[Гнучка підставка для телефона фіксує смартфон у зручному положенні для перегляду відео, дзвінків, навігації або знімання.]]></description>
-<quantity_in_stock>19</quantity_in_stock>
+<quantity_in_stock>18</quantity_in_stock>
 <param name="Опт від 3 шт">$1.7</param>
 <param name="Опт від 5 шт">$1.66</param>
 <param name="Опт від 7 шт">$1.63</param>
@@ -182090,7 +182391,7 @@
 <code>771096</code>
 <name>Магнітний тримач-кільце для телефона, MagSafe, декоративний «Colorful» — Purple</name>
 <description><![CDATA[Магнітний тримач-кільце для телефона, MagSafe, декоративний «Colorful» фіксує смартфон у зручному положенні для перегляду відео, дзвінків, навігації або знімання. Магнітне кріплення спрощує встановлення сумісного смартфона.]]></description>
-<quantity_in_stock>2</quantity_in_stock>
+<quantity_in_stock>3</quantity_in_stock>
 <param name="Опт від 3 шт">$1.34</param>
 <param name="Опт від 5 шт">$1.32</param>
 <param name="Опт від 7 шт">$1.29</param>
@@ -182284,7 +182585,7 @@
 <code>788426</code>
 <name>Магнітний тримач-кільце для телефона, MagSafe, дизайн «Line» — White</name>
 <description><![CDATA[Магнітний тримач-кільце для телефона, MagSafe, дизайн «Line» фіксує смартфон у зручному положенні для перегляду відео, дзвінків, навігації або знімання. Магнітне кріплення спрощує встановлення сумісного смартфона.]]></description>
-<quantity_in_stock>2</quantity_in_stock>
+<quantity_in_stock>1</quantity_in_stock>
 <param name="Опт від 3 шт">$3.72</param>
 <param name="Опт від 5 шт">$3.65</param>
 <param name="Опт від 7 шт">$3.57</param>
@@ -182427,7 +182728,7 @@
 <code>788421</code>
 <name>Магнітний тримач-кільце для телефона, MagSafe, металевий — Black</name>
 <description><![CDATA[Магнітний тримач-кільце для телефона, MagSafe, металевий фіксує смартфон у зручному положенні для перегляду відео, дзвінків, навігації або знімання. Магнітне кріплення спрощує встановлення сумісного смартфона, а металева конструкція розрахована на стабільне встановлення.]]></description>
-<quantity_in_stock>11</quantity_in_stock>
+<quantity_in_stock>6</quantity_in_stock>
 <param name="Опт від 3 шт">$3.63</param>
 <param name="Опт від 5 шт">$3.55</param>
 <param name="Опт від 7 шт">$3.48</param>
