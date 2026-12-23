@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-22 16:30">
+<yml_catalog date="2026-12-23 10:06">
 <shop>
 <name>KMT5</name><company>KMT5</company><url>https://kmt5.com.ua/</url>
 <currencies><currency id="UAH" rate="1"/></currencies>
@@ -32,7 +32,6 @@
 <category id="96719490" parentId="57669289">Пластины</category>
 <category id="29376332" parentId="57669289">Розсувний автотримач</category>
 <category id="87943739" parentId="17384480">Аксесуари для велосипедів</category>
-<category id="71383016" parentId="17384480">Відеореєстратори</category>
 <category id="63897823" parentId="17384480">Пістолети для мийок</category>
 <category id="35311695" parentId="17384480">Розгалужувач прикурювача</category>
 <category id="50652989">Аудіо</category>
@@ -314,7 +313,7 @@
 <vendorCode>Ц-000084893</vendorCode>
 <code>793766</code>
 <name>TPU-чохол Fruct Clear Mag — Phone 17 Pro Max/iPhone 18 Pro Max</name>
-<quantity_in_stock>12</quantity_in_stock>
+<quantity_in_stock>11</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 17 Pro Max, Apple iPhone 18 Pro Max</param>
@@ -338,7 +337,7 @@
 <vendorCode>Ц-000084892</vendorCode>
 <code>793765</code>
 <name>TPU-чохол Fruct Clear Mag— iPhone 17 Pro/iPhone 18 Pro</name>
-<quantity_in_stock>20</quantity_in_stock>
+<quantity_in_stock>16</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 17 Pro, Apple iPhone 18 Pro</param>
@@ -407,7 +406,7 @@
 <vendorCode>Ц-000084901</vendorCode>
 <code>793774</code>
 <name>TPU-чохол Fruct Guard Mag — Phone 17 Pro Max/iPhone 18 Pro Max</name>
-<quantity_in_stock>9</quantity_in_stock>
+<quantity_in_stock>5</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 17 Pro Max, Apple iPhone 18 Pro Max</param>
@@ -2125,7 +2124,7 @@
 <vendorCode>Ц-000084676</vendorCode>
 <code>793376</code>
 <name>Benks ArmorAir 600D kevlar case — iPhone 17 Pro Max/iPhone 18 Pro Max</name>
-<quantity_in_stock>4</quantity_in_stock>
+<quantity_in_stock>1</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 17 Pro Max, Apple iPhone 18 Pro Max</param>
@@ -2816,7 +2815,7 @@
 <code>788483</code>
 <name>Чохол Clin Mag з MagSafe — iPhone 17 Pro Max/iPhone 18 Pro Max</name>
 <description><![CDATA[Чохол для iPhone 17 Pro Max/iPhone 18 Pro Max для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe.]]></description>
-<quantity_in_stock>20</quantity_in_stock>
+<quantity_in_stock>19</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 17 Pro Max, Apple iPhone 18 Pro Max</param>
@@ -2847,7 +2846,7 @@
 <code>788482</code>
 <name>Чохол Clin Mag з MagSafe — iPhone 17 Pro/iPhone 18 Pro</name>
 <description><![CDATA[Чохол для iPhone 17 Pro/iPhone 18 Pro для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe.]]></description>
-<quantity_in_stock>20</quantity_in_stock>
+<quantity_in_stock>19</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 17 Pro, Apple iPhone 18 Pro</param>
@@ -3003,7 +3002,7 @@
 <code>788484</code>
 <name>Чохол Clin — iPhone 17</name>
 <description><![CDATA[Чохол для iPhone 17 для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень.]]></description>
-<quantity_in_stock>5</quantity_in_stock>
+<quantity_in_stock>4</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 17</param>
@@ -3090,7 +3089,7 @@
 <code>793103</code>
 <name>Чохол Clin — Samsung A08 4G / A07 (4G / 5G)</name>
 <description><![CDATA[Чохол для Samsung A08 4G для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe.]]></description>
-<quantity_in_stock>10</quantity_in_stock>
+<quantity_in_stock>9</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Samsung</param>
 <param name="Модель девайса">Samsung A07, Samsung A08</param>
@@ -29581,7 +29580,7 @@
 <code>787946</code>
 <name>TPU-чохол Rock Crystal Shield Series з MagSafe — iPhone 17 Pro Max/iPhone 18 Pro Max</name>
 <description><![CDATA[Чохол для iPhone 17 Pro Max/iPhone 18 Pro Max для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe. TPU-матеріал поєднує гнучкість і зносостійкість.]]></description>
-<quantity_in_stock>7</quantity_in_stock>
+<quantity_in_stock>6</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 17 Pro Max, Apple iPhone 18 Pro Max</param>
@@ -33922,7 +33921,7 @@
 <code>769051</code>
 <name>TPU-чохол прозорий Pocket — iPhone 14 Pro</name>
 <description><![CDATA[Чохол для iPhone 14 Pro для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. TPU-матеріал поєднує гнучкість і зносостійкість. Прозорий дизайн залишає видимим оригінальний колір пристрою.]]></description>
-<quantity_in_stock>5</quantity_in_stock>
+<quantity_in_stock>4</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 14 Pro 6.1&quot;</param>
@@ -34426,7 +34425,7 @@
 <code>717862</code>
 <name>TPU-чохол — iPhone 7 / 8</name>
 <description><![CDATA[Чохол для iPhone 7 для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. TPU-матеріал поєднує гнучкість і зносостійкість.]]></description>
-<quantity_in_stock>2</quantity_in_stock>
+<quantity_in_stock>1</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 7, Apple iPhone 8</param>
@@ -41714,7 +41713,7 @@
 <code>786612</code>
 <name>Захисний чохол із кільцем — Xiaomi Redmi Note 14 4G — Green</name>
 <description><![CDATA[Чохол для Xiaomi Redmi Note 14 4G для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Кільце полегшує утримання смартфона та може використовуватися як підставка.]]></description>
-<quantity_in_stock>3</quantity_in_stock>
+<quantity_in_stock>4</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Xiaomi</param>
 <param name="Модель девайса">Xiaomi Redmi Note 14 4G</param>
@@ -42447,7 +42446,7 @@
 <param name="Опт від 10 шт">$1.29</param>
 <param name="Drop">$1.54</param>
 </offer>
-<offer id="ts000075813000024639" available="true">
+<offer id="ts000075813" available="true">
 <url>https://kmt5.com.ua/protective-stand-case-samsung-s23-plus-black</url>
 <price>114</price>
 <vendorprice>66</vendorprice>
@@ -44305,31 +44304,6 @@
 <param name="Опт від 10 шт">$3.22</param>
 <param name="Drop">$3.85</param>
 </offer>
-<offer id="ts000082299" available="true">
-<url>https://kmt5.com.ua/carbon-case-with-magsafe-iphone-14-pro</url>
-<price>297</price>
-<vendorprice>172</vendorprice>
-<vendorpricedoll>3.78</vendorpricedoll>
-<rrcdoll>6.56</rrcdoll>
-<currencyId>UAH</currencyId>
-<categoryId>65522936</categoryId>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNTQvOTIv0KYtMDAwMDgyMjk5XzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvOTEvYzEv0KYtMDAwMDgyMjk5XzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<vendor>Apple</vendor>
-<vendorCode>Ц-000082299</vendorCode>
-<code>788350</code>
-<name>Карбоновий чохол з MagSafe — iPhone 14 Pro</name>
-<description><![CDATA[Чохол для iPhone 14 Pro для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe.]]></description>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Форм-фактор">Накладка</param>
-<param name="Марка">Apple</param>
-<param name="Модель девайса">Apple iPhone 14 Pro 6.1&quot;</param>
-<param name="Бренд">Apple</param>
-<param name="Опт від 5 шт">$3.52</param>
-<param name="Опт від 7 шт">$3.45</param>
-<param name="Опт від 10 шт">$3.38</param>
-<param name="Drop">$4.04</param>
-</offer>
 <offer id="ts000082307" available="true">
 <url>https://kmt5.com.ua/carbon-case-with-magsafe-iphone-17</url>
 <price>289</price>
@@ -44829,7 +44803,7 @@
 <code>779582</code>
 <name>Матовий TPU-чохол — Oppo A76 / A96</name>
 <description><![CDATA[Чохол для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. TPU-матеріал поєднує гнучкість і зносостійкість. Матова поверхня має стриманий вигляд і менш помітні сліди дотиків.]]></description>
-<quantity_in_stock>2</quantity_in_stock>
+<quantity_in_stock>1</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Oppo</param>
 <param name="Модель девайса">Oppo A76, Oppo A96</param>
@@ -48645,7 +48619,7 @@
 <code>754156</code>
 <name>Прозорий чохол з MagSafe — iPhone 14 Pro</name>
 <description><![CDATA[Чохол для iPhone 14 Pro для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe. Прозорий дизайн залишає видимим оригінальний колір пристрою.]]></description>
-<quantity_in_stock>33</quantity_in_stock>
+<quantity_in_stock>34</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 14 Pro 6.1&quot;</param>
@@ -49982,7 +49956,7 @@
 <price>819</price>
 <vendorprice>490</vendorprice>
 <vendorpricedoll>10.82</vendorpricedoll>
-<rrcdoll>18.07</rrcdoll>
+<rrcdoll>18.09</rrcdoll>
 <currencyId>UAH</currencyId>
 <categoryId>54622491</categoryId>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZDEvZDMv0KYtMDAwMDgzMDE5XzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
@@ -50906,7 +50880,7 @@
 <code>785773</code>
 <name>Силіконовий чохол Stucco — Samsung A35 5G — Grey</name>
 <description><![CDATA[Чохол для Samsung A35 5G для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Силіконовий матеріал забезпечує гнучкість і комфортне використання.]]></description>
-<quantity_in_stock>8</quantity_in_stock>
+<quantity_in_stock>7</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Samsung</param>
 <param name="Модель девайса">Samsung A35 5G</param>
@@ -51335,31 +51309,6 @@
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 16 Plus</param>
-<param name="Бренд">Различные</param>
-<param name="Опт від 5 шт">$0.43</param>
-<param name="Опт від 7 шт">$0.42</param>
-<param name="Опт від 10 шт">$0.41</param>
-<param name="Drop">$0.5</param>
-</offer>
-<offer id="ts000080412" available="true">
-<url>https://kmt5.com.ua/beige-heart-silicon-case-iphone-16-pro</url>
-<price>37</price>
-<vendorprice>21</vendorprice>
-<vendorpricedoll>0.46</vendorpricedoll>
-<rrcdoll>0.81</rrcdoll>
-<currencyId>UAH</currencyId>
-<categoryId>60652165</categoryId>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMmEvNTIv0KYtMDAwMDgwNDEyXzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNWUvNmMv0KYtMDAwMDgwNDEyXzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<vendor>Apple</vendor>
-<vendorCode>Ц-000080412</vendorCode>
-<code>783054</code>
-<name>Силіконовий чохол бежевий heart — iPhone 16 Pro</name>
-<description><![CDATA[Чохол для iPhone 16 Pro для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Силіконовий матеріал забезпечує гнучкість і комфортне використання.]]></description>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Форм-фактор">Накладка</param>
-<param name="Марка">Apple</param>
-<param name="Модель девайса">Apple iPhone 16 Pro</param>
 <param name="Бренд">Различные</param>
 <param name="Опт від 5 шт">$0.43</param>
 <param name="Опт від 7 шт">$0.42</param>
@@ -52672,7 +52621,7 @@
 <code>792642</code>
 <name>Силіконовий чохол з магнітом та ремінцем (захист камери) — iPhone 13 Pro Max — Brown</name>
 <description><![CDATA[Чохол для iPhone 13 Pro Max для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Силіконовий матеріал забезпечує гнучкість і комфортне використання. Шнурок дозволяє зручно носити смартфон.]]></description>
-<quantity_in_stock>4</quantity_in_stock>
+<quantity_in_stock>3</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 13 Pro Max 6.7&quot;</param>
@@ -57611,7 +57560,7 @@
 <price>188</price>
 <vendorprice>117</vendorprice>
 <vendorpricedoll>2.58</vendorpricedoll>
-<rrcdoll>4.14</rrcdoll>
+<rrcdoll>4.16</rrcdoll>
 <currencyId>UAH</currencyId>
 <categoryId>65522936</categoryId>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZDAvYTQv0KYtMDAwMDgxNDMyXzEyLmpwZzoxMDAwOjEwMDA=.jpg</picture>
@@ -58754,7 +58703,7 @@
 <price>190</price>
 <vendorprice>117</vendorprice>
 <vendorpricedoll>2.58</vendorpricedoll>
-<rrcdoll>4.19</rrcdoll>
+<rrcdoll>4.2</rrcdoll>
 <currencyId>UAH</currencyId>
 <categoryId>54622491</categoryId>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNTYvOGYv0KYtMDAwMDgyNTAyXzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
@@ -58783,10 +58732,10 @@
 </offer>
 <offer id="ts000082502000030498" available="true">
 <url>https://kmt5.com.ua/silicone-case-hc-with-magsafe-iphone-17-pro-max-pink-sand</url>
-<price>191</price>
+<price>190</price>
 <vendorprice>117</vendorprice>
 <vendorpricedoll>2.58</vendorpricedoll>
-<rrcdoll>4.21</rrcdoll>
+<rrcdoll>4.2</rrcdoll>
 <currencyId>UAH</currencyId>
 <categoryId>54622491</categoryId>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMmQvM2Qv0KYtMDAwMDgyNTAyXzUuanBnOjEwMDA6MTAwMA==.jpg</picture>
@@ -61032,10 +60981,10 @@
 </offer>
 <offer id="ts000068663000016657" available="true">
 <url>https://kmt5.com.ua/original-silicone-case-full-size-iphone-11-light-pink-6</url>
-<price>153</price>
+<price>154</price>
 <vendorprice>91</vendorprice>
 <vendorpricedoll>2.01</vendorpricedoll>
-<rrcdoll>3.37</rrcdoll>
+<rrcdoll>3.41</rrcdoll>
 <currencyId>UAH</currencyId>
 <categoryId>32288668</categoryId>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZmIvYTUv0KYtMDAwMDY4NjYzXzIwLmpwZzoxMDAwOjEwMDA=.jpg</picture>
@@ -61391,7 +61340,7 @@
 <code>742392</code>
 <name>Силіконовий чохол оригінальний повнорозмірний — iPhone 12 Pro Max 6.7&quot; — Black (18)</name>
 <description><![CDATA[Чохол для iPhone 12 Pro Max для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Силіконовий матеріал забезпечує гнучкість і комфортне використання.]]></description>
-<quantity_in_stock>9</quantity_in_stock>
+<quantity_in_stock>8</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 12 Pro Max 6.7&quot;</param>
@@ -61936,7 +61885,7 @@
 <price>154</price>
 <vendorprice>91</vendorprice>
 <vendorpricedoll>2.01</vendorpricedoll>
-<rrcdoll>3.39</rrcdoll>
+<rrcdoll>3.41</rrcdoll>
 <currencyId>UAH</currencyId>
 <categoryId>65522936</categoryId>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNWUvYzAv0KYtMDAwMDcyOTMwXzguanBnOjEwMDA6MTAwMA==.jpg</picture>
@@ -64742,7 +64691,7 @@
 <price>154</price>
 <vendorprice>91</vendorprice>
 <vendorpricedoll>2.01</vendorpricedoll>
-<rrcdoll>3.39</rrcdoll>
+<rrcdoll>3.41</rrcdoll>
 <currencyId>UAH</currencyId>
 <categoryId>60652165</categoryId>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvM2YvMTEv0KYtMDAwMDgwMzIzXzkuanBnOjEwMDA6MTAwMA==.jpg</picture>
@@ -67524,7 +67473,7 @@
 <code>785217</code>
 <name>Чорний Hybrid чохол з MagSafe — iPhone 14 Pro</name>
 <description><![CDATA[Чохол для iPhone 14 Pro для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe.]]></description>
-<quantity_in_stock>2</quantity_in_stock>
+<quantity_in_stock>1</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 14 Pro 6.1&quot;</param>
@@ -69063,10 +69012,10 @@
 </offer>
 <offer id="ts000082487" available="true">
 <url>https://kmt5.com.ua/armor-pro-case-with-magsafe-fgg012-iphone-17-pro-max-black</url>
-<price>432</price>
+<price>434</price>
 <vendorprice>266</vendorprice>
 <vendorpricedoll>5.87</vendorpricedoll>
-<rrcdoll>9.53</rrcdoll>
+<rrcdoll>9.57</rrcdoll>
 <currencyId>UAH</currencyId>
 <categoryId>16060343</categoryId>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNzIvMzgv0KYtMDAwMDgyNDg3XzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
@@ -71563,7 +71512,7 @@
 <code>786052</code>
 <name>Чохол Clin Mag з MagSafe — iPhone 15 Pro</name>
 <description><![CDATA[Чохол для iPhone 15 Pro для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe.]]></description>
-<quantity_in_stock>2</quantity_in_stock>
+<quantity_in_stock>4</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 15 Pro</param>
@@ -76178,7 +76127,7 @@
 <code>788070</code>
 <name>Чохол Ipaky Comely з MagSafe — iPhone 17 Pro/iPhone 18 Pro</name>
 <description><![CDATA[Чохол для iPhone 17 Pro/iPhone 18 Pro для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe.]]></description>
-<quantity_in_stock>2</quantity_in_stock>
+<quantity_in_stock>4</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 17 Pro, Apple iPhone 18 Pro</param>
@@ -76254,7 +76203,7 @@
 <code>788754</code>
 <name>Чохол iShield One ZCC-108 — iPhone 17</name>
 <description><![CDATA[Чохол для iPhone 17 для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень.]]></description>
-<quantity_in_stock>1</quantity_in_stock>
+<quantity_in_stock>3</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 17</param>
@@ -79099,7 +79048,7 @@
 <code>789836</code>
 <name>Чохол Rainbow з MagSafe — iPhone 17</name>
 <description><![CDATA[Чохол для iPhone 17 для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe.]]></description>
-<quantity_in_stock>6</quantity_in_stock>
+<quantity_in_stock>5</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 17</param>
@@ -83036,7 +82985,7 @@
 <code>756153</code>
 <name>Чохол Space з MagSafe — iPhone 14</name>
 <description><![CDATA[Чохол для iPhone 14 для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe.]]></description>
-<quantity_in_stock>9</quantity_in_stock>
+<quantity_in_stock>6</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 14 6.1&quot;</param>
@@ -88610,8 +88559,8 @@
 <currencyId>UAH</currencyId>
 <categoryId>60652165</categoryId>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvOWQvNGQv0KYtMDAwMDgwNzM5XzcuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNTEvZjAv0KYtMDAwMDgwNzM5XzQuanBnOjEwMDA6MTAwMA==.jpg</picture>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNzkvODIv0KYtMDAwMDgwNzM5XzYuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNTEvZjAv0KYtMDAwMDgwNzM5XzQuanBnOjEwMDA6MTAwMA==.jpg</picture>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZjgvYWUv0KYtMDAwMDgwNzM5XzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMWEvY2Qv0KYtMDAwMDgwNzM5XzMuanBnOjEwMDA6MTAwMA==.jpg</picture>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvOTkvNzMv0KYtMDAwMDgwNzM5XzkuanBnOjEwMDA6MTAwMA==.jpg</picture>
@@ -88835,10 +88784,10 @@
 </offer>
 <offer id="ts000082181000030260" available="true">
 <url>https://kmt5.com.ua/polo-knight-leather-case-iphone-17-pro-max-black</url>
-<price>776</price>
+<price>780</price>
 <vendorprice>458</vendorprice>
 <vendorpricedoll>10.09</vendorpricedoll>
-<rrcdoll>17.14</rrcdoll>
+<rrcdoll>17.21</rrcdoll>
 <currencyId>UAH</currencyId>
 <categoryId>54622491</categoryId>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvY2UvMjEv0KYtMDAwMDgyMTgxXzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
@@ -88865,10 +88814,10 @@
 </offer>
 <offer id="ts000082180000030258" available="true">
 <url>https://kmt5.com.ua/polo-knight-leather-case-iphone-17-pro-black</url>
-<price>776</price>
+<price>780</price>
 <vendorprice>458</vendorprice>
 <vendorpricedoll>10.09</vendorpricedoll>
-<rrcdoll>17.14</rrcdoll>
+<rrcdoll>17.21</rrcdoll>
 <currencyId>UAH</currencyId>
 <categoryId>54622491</categoryId>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZjgvNDAv0KYtMDAwMDgyMTgwXzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
@@ -92318,7 +92267,7 @@
 <code>788536</code>
 <name>WiWU Defender захисний чохол — iPad 11''A16 (2025) / 10&quot; (2022) JD105 — Blue</name>
 <description><![CDATA[Чохол для iPad 11 для захисту корпусу планшета від подряпин і потертостей під час щоденного використання.]]></description>
-<quantity_in_stock>4</quantity_in_stock>
+<quantity_in_stock>3</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPad Air 11&quot; (2025), Apple iPad Air 10.9&quot; (2022)</param>
@@ -92505,7 +92454,7 @@
 <code>786537</code>
 <name>WiWU Defender захисний чохол — iPad Pro 11'' (2024) JD105 — Pink</name>
 <description><![CDATA[Чохол для iPad Pro 11 для захисту корпусу планшета від подряпин і потертостей під час щоденного використання.]]></description>
-<quantity_in_stock>10</quantity_in_stock>
+<quantity_in_stock>9</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPad Air 11&quot; (2024)</param>
@@ -92517,10 +92466,10 @@
 </offer>
 <offer id="ts000075771000024551" available="true">
 <url>https://kmt5.com.ua/wiwu-protective-case-apple-ipad-102105-black</url>
-<price>633</price>
+<price>632</price>
 <vendorprice>392</vendorprice>
 <vendorpricedoll>8.65</vendorpricedoll>
-<rrcdoll>13.98</rrcdoll>
+<rrcdoll>13.95</rrcdoll>
 <currencyId>UAH</currencyId>
 <categoryId>63071308</categoryId>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMzkvNjIv0KYtMDAwMDc1NzcxXzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
@@ -92795,10 +92744,10 @@
 </offer>
 <offer id="ts000079523000027298" available="true">
 <url>https://kmt5.com.ua/domio-book-case-ipad-pro-11-universal-pink</url>
-<price>518</price>
+<price>521</price>
 <vendorprice>327</vendorprice>
 <vendorpricedoll>7.21</vendorpricedoll>
-<rrcdoll>11.44</rrcdoll>
+<rrcdoll>11.5</rrcdoll>
 <currencyId>UAH</currencyId>
 <categoryId>63071308</categoryId>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMjcvOGUv0KYtMDAwMDc5NTIzXzQuanBnOjEwMDA6MTAwMA==.jpg</picture>
@@ -93567,10 +93516,10 @@
 </offer>
 <offer id="ts000080933000029543" available="true">
 <url>https://kmt5.com.ua/wiwu-smart-folio-ipad-case-ipad-air-13-2024-pro-129-pink</url>
-<price>934</price>
+<price>963</price>
 <vendorprice>598</vendorprice>
 <vendorpricedoll>13.18</vendorpricedoll>
-<rrcdoll>20.62</rrcdoll>
+<rrcdoll>21.26</rrcdoll>
 <currencyId>UAH</currencyId>
 <categoryId>63071308</categoryId>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNWYvMTEv0KYtMDAwMDgwOTMzXzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
@@ -94245,7 +94194,7 @@
 <price>87</price>
 <vendorprice>46</vendorprice>
 <vendorpricedoll>1.01</vendorpricedoll>
-<rrcdoll>1.91</rrcdoll>
+<rrcdoll>1.92</rrcdoll>
 <currencyId>UAH</currencyId>
 <categoryId>5274189</categoryId>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNzcvYTEv0KYtMDAwMDgyNzM0XzYuanBnOjEwMDA6MTAwMA==.jpg</picture>
@@ -99520,7 +99469,7 @@
 <code>785324</code>
 <name>Чохол для AirPods Pro — пластик Lock — Pink</name>
 <description><![CDATA[Чохол для AirPods Pro для захисту зарядного кейса від подряпин, потертостей і щоденних пошкоджень.]]></description>
-<quantity_in_stock>16</quantity_in_stock>
+<quantity_in_stock>15</quantity_in_stock>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple Airpods Pro</param>
 <param name="Бренд">Различные</param>
@@ -99576,6 +99525,30 @@
 <param name="Опт від 7 шт">$2.35</param>
 <param name="Опт від 10 шт">$2.3</param>
 <param name="Drop">$2.75</param>
+</offer>
+<offer id="ts000078640" available="true">
+<url>https://kmt5.com.ua/airpods-pro-case-clear-tpu</url>
+<price>58</price>
+<vendorprice>33</vendorprice>
+<vendorpricedoll>0.72</vendorpricedoll>
+<rrcdoll>1.29</rrcdoll>
+<currencyId>UAH</currencyId>
+<categoryId>50850111</categoryId>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMDgvYTUv0KYtMDAwMDc4NjQwXzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMTEvZjEv0KYtMDAwMDc4NjQwXzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<vendor>Apple</vendor>
+<vendorCode>Ц-000078640</vendorCode>
+<code>778028</code>
+<name>Чохол для AirPods Pro — прозорий TPU</name>
+<description><![CDATA[Чохол для AirPods Pro для захисту зарядного кейса від подряпин, потертостей і щоденних пошкоджень.]]></description>
+<quantity_in_stock>20</quantity_in_stock>
+<param name="Марка">Apple</param>
+<param name="Модель девайса">Apple Airpods Pro</param>
+<param name="Бренд">Различные</param>
+<param name="Опт від 5 шт">$0.67</param>
+<param name="Опт від 7 шт">$0.66</param>
+<param name="Опт від 10 шт">$0.64</param>
+<param name="Drop">$0.77</param>
 </offer>
 <offer id="ts000077341000025478" available="true">
 <url>https://kmt5.com.ua/airpods-pro-case-clear-hello-kitty</url>
@@ -101864,7 +101837,7 @@
 <code>781012</code>
 <name>Захисне скло Remax HD GL-27 для iPhone 15 Pro, чорне</name>
 <description><![CDATA[Захисне скло для iPhone 15 Pro допомагає захистити дисплей від подряпин, потертостей і дрібних ударів під час щоденного використання.]]></description>
-<quantity_in_stock>51</quantity_in_stock>
+<quantity_in_stock>50</quantity_in_stock>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 15 Pro</param>
 <param name="Бренд">Remax</param>
@@ -101891,7 +101864,7 @@
 <code>781371</code>
 <name>Захисне скло Remax HD GL-27 для iPhone 15/16, чорне</name>
 <description><![CDATA[Захисне скло для iPhone 15/16 допомагає захистити дисплей від подряпин, потертостей і дрібних ударів під час щоденного використання.]]></description>
-<quantity_in_stock>9</quantity_in_stock>
+<quantity_in_stock>2</quantity_in_stock>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 16, Apple iPhone 15</param>
 <param name="Бренд">Remax</param>
@@ -101918,7 +101891,7 @@
 <code>781374</code>
 <name>Захисне скло Remax HD GL-27 для iPhone 16 Pro Max, чорне</name>
 <description><![CDATA[Захисне скло для iPhone 16 Pro Max допомагає захистити дисплей від подряпин, потертостей і дрібних ударів під час щоденного використання.]]></description>
-<quantity_in_stock>62</quantity_in_stock>
+<quantity_in_stock>61</quantity_in_stock>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 16 Pro Max</param>
 <param name="Бренд">Remax</param>
@@ -101945,7 +101918,7 @@
 <code>788038</code>
 <name>Захисне скло Remax HD GL-27 для iPhone 17 Pro Max/iPhone 18 Pro Max чорне</name>
 <description><![CDATA[Захисне скло для iPhone 17 Pro Max/iPhone 18 Pro Max допомагає захистити дисплей від подряпин, потертостей і дрібних ударів під час щоденного використання.]]></description>
-<quantity_in_stock>47</quantity_in_stock>
+<quantity_in_stock>39</quantity_in_stock>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 17 Pro Max, Apple iPhone 18 Pro Max</param>
 <param name="Бренд">Remax</param>
@@ -101972,7 +101945,7 @@
 <code>788039</code>
 <name>Захисне скло Remax HD GL-27 для iPhone 17 Pro/iPhone 18 Pro, чорне</name>
 <description><![CDATA[Захисне скло для iPhone 17 Pro/iPhone 18 Pro допомагає захистити дисплей від подряпин, потертостей і дрібних ударів під час щоденного використання.]]></description>
-<quantity_in_stock>91</quantity_in_stock>
+<quantity_in_stock>82</quantity_in_stock>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 17 Pro, Apple iPhone 18 Pro</param>
 <param name="Бренд">Remax</param>
@@ -102152,7 +102125,7 @@
 <code>759634</code>
 <name>Захисна плівка PMMA для Apple Watch 49 мм, прозора</name>
 <description><![CDATA[Захисна плівка PMMA для Apple Watch 49 мм допомагає захистити дисплей від подряпин і потертостей під час щоденного використання.]]></description>
-<quantity_in_stock>11</quantity_in_stock>
+<quantity_in_stock>13</quantity_in_stock>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple Watch Series 8 49 mm</param>
 <param name="Бренд">Различные</param>
@@ -102350,7 +102323,7 @@
 <code>707467</code>
 <name>Захисне скло 0.3 мм для iPad 9.7&quot;</name>
 <description><![CDATA[Тонке захисне скло 0.3 мм для iPad 9.7" допомагає захистити дисплей від подряпин, потертостей і дрібних ударів.]]></description>
-<quantity_in_stock>7</quantity_in_stock>
+<quantity_in_stock>6</quantity_in_stock>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPad 9.7&quot;(2018)</param>
 <param name="Бренд">Различные</param>
@@ -102377,7 +102350,7 @@
 <code>781886</code>
 <name>Захисне скло 0.3 мм для iPad Air 11&quot; 2024</name>
 <description><![CDATA[Тонке захисне скло 0.3 мм для iPad Air 11" 2024 допомагає захистити дисплей від подряпин, потертостей і дрібних ударів.]]></description>
-<quantity_in_stock>7</quantity_in_stock>
+<quantity_in_stock>6</quantity_in_stock>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPad Air 11&quot; (2024)</param>
 <param name="Бренд">Различные</param>
@@ -103892,32 +103865,6 @@
 <param name="Опт від 10 шт">$1.47</param>
 <param name="Drop">$1.76</param>
 </offer>
-<offer id="ts000077826" available="true">
-<url>https://kmt5.com.ua/zahisne-sklo-privacy-antistatic-iphone-14-pro-15-black</url>
-<price>124</price>
-<vendorprice>77</vendorprice>
-<vendorpricedoll>1.7</vendorpricedoll>
-<rrcdoll>2.74</rrcdoll>
-<currencyId>UAH</currencyId>
-<categoryId>73633730</categoryId>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMzkvNTMv0KYtMDAwMDc3ODI2XzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZmUvMjIv0KYtMDAwMDc3ODI2XzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<vendor>Apple</vendor>
-<vendorCode>Ц-000077826</vendorCode>
-<code>776576</code>
-<name>Захисне скло Privacy Antistatic для iPhone 14 Pro / 15, чорне</name>
-<description><![CDATA[Захисне скло Privacy Antistatic для iPhone 14 Pro / 15 обмежує огляд екрана збоку, зменшує накопичення пилу під час поклейки та захищає дисплей від подряпин.]]></description>
-<quantity_in_stock>2</quantity_in_stock>
-<param name="Марка">Apple</param>
-<param name="Модель девайса">Apple iPhone 14 Pro 6.1&quot;, Apple iPhone 15</param>
-<param name="Бренд">Различные</param>
-<param name="Види захисту екрану">Захисне скло</param>
-<param name="Вид покриття">Full Screen</param>
-<param name="Опт від 5 шт">$1.54</param>
-<param name="Опт від 7 шт">$1.5</param>
-<param name="Опт від 10 шт">$1.47</param>
-<param name="Drop">$1.76</param>
-</offer>
 <offer id="ts000077829" available="true">
 <url>https://kmt5.com.ua/zahisne-sklo-privacy-antistatic-iphone-14-pro-15-plus-max-black</url>
 <price>124</price>
@@ -104327,7 +104274,7 @@
 <code>781020</code>
 <name>Захисне скло Remax HD GL-27 для iPhone 14 Pro Max, чорне</name>
 <description><![CDATA[Захисне скло для iPhone 14 Pro Max допомагає захистити дисплей від подряпин, потертостей і дрібних ударів під час щоденного використання.]]></description>
-<quantity_in_stock>11</quantity_in_stock>
+<quantity_in_stock>26</quantity_in_stock>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 14 Pro Max 6.7&quot;</param>
 <param name="Бренд">Remax</param>
@@ -104408,7 +104355,7 @@
 <code>781373</code>
 <name>Захисне скло Remax HD GL-27 для iPhone 16 Pro/17, чорне</name>
 <description><![CDATA[Захисне скло для iPhone 16 Pro/17 допомагає захистити дисплей від подряпин, потертостей і дрібних ударів під час щоденного використання.]]></description>
-<quantity_in_stock>55</quantity_in_stock>
+<quantity_in_stock>49</quantity_in_stock>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 16 Pro, Apple iPhone 17</param>
 <param name="Бренд">Remax</param>
@@ -104480,6 +104427,37 @@
 <param name="Опт від 10 шт">$3.17</param>
 <param name="Drop">$3.8</param>
 </offer>
+<offer id="ts000083826" available="true">
+<url>https://kmt5.com.ua/zahisne-sklo-remax-privacy-tempered-glass-es02-iphone-16-pro-max</url>
+<price>339</price>
+<vendorprice>176</vendorprice>
+<vendorpricedoll>3.88</vendorpricedoll>
+<rrcdoll>7.49</rrcdoll>
+<currencyId>UAH</currencyId>
+<categoryId>37720726</categoryId>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNWIvNWEv0KYtMDAwMDgzODI2XzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMjUvNGUv0KYtMDAwMDgzODI2XzMuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMjAvMzUv0KYtMDAwMDgzODI2XzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYzcvMjkv0KYtMDAwMDgzODI2XzQuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvOTcvNGEv0KYtMDAwMDgzODI2XzUuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNjMvNDYv0KYtMDAwMDgzODI2XzYuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<vendor>Apple</vendor>
+<vendorCode>Ц-000083826</vendorCode>
+<code>791167</code>
+<name>Захисне скло Remax Privacy ES-02 для iPhone 16 Pro Max</name>
+<description><![CDATA[Захисне скло Privacy для iPhone 16 Pro Max обмежує огляд екрана збоку та допомагає захистити дисплей від подряпин і потертостей.]]></description>
+<quantity_in_stock>2</quantity_in_stock>
+<param name="Марка">Apple</param>
+<param name="Модель девайса">Apple iPhone 16 Pro Max</param>
+<param name="Бренд">Remax</param>
+<param name="Види захисту екрану">Захисне скло</param>
+<param name="Вид покриття">Прозоре скло</param>
+<param name="Товщина">0.3 mm</param>
+<param name="Опт від 5 шт">$3.62</param>
+<param name="Опт від 7 шт">$3.54</param>
+<param name="Опт від 10 шт">$3.47</param>
+<param name="Drop">$4.15</param>
+</offer>
 <offer id="ts000083822" available="true">
 <url>https://kmt5.com.ua/zahisne-sklo-remax-privacy-tempered-glass-es02-iphone-17-pro-max</url>
 <price>339</price>
@@ -104498,7 +104476,7 @@
 <code>791163</code>
 <name>Захисне скло Remax Privacy ES-02 для iPhone 17 Pro Max</name>
 <description><![CDATA[Захисне скло Privacy для iPhone 17 Pro Max обмежує огляд екрана збоку та допомагає захистити дисплей від подряпин і потертостей.]]></description>
-<quantity_in_stock>3</quantity_in_stock>
+<quantity_in_stock>2</quantity_in_stock>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 17 Pro Max</param>
 <param name="Бренд">Remax</param>
@@ -104509,33 +104487,6 @@
 <param name="Опт від 7 шт">$3.54</param>
 <param name="Опт від 10 шт">$3.47</param>
 <param name="Drop">$4.15</param>
-</offer>
-<offer id="ts000079877" available="true">
-<url>https://kmt5.com.ua/zahisne-sklo-remax-privacy-tempered-glass-gl27-iphone-14-pro-max-67</url>
-<price>220</price>
-<vendorprice>122</vendorprice>
-<vendorpricedoll>2.68</vendorpricedoll>
-<rrcdoll>4.85</rrcdoll>
-<currencyId>UAH</currencyId>
-<categoryId>78688272</categoryId>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvN2UvMmUv0KYtMDAwMDc5ODc3XzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvY2IvMDEv0KYtMDAwMDc5ODc3XzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<vendor>Apple</vendor>
-<vendorCode>Ц-000079877</vendorCode>
-<code>781010</code>
-<name>Захисне скло Remax Privacy GL-27 для iPhone 14 Pro Max, чорне</name>
-<description><![CDATA[Захисне скло Privacy для iPhone 14 Pro Max обмежує огляд екрана збоку та допомагає захистити дисплей від подряпин і потертостей.]]></description>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Марка">Apple</param>
-<param name="Модель девайса">Apple iPhone 14 Pro Max 6.7&quot;</param>
-<param name="Бренд">Remax</param>
-<param name="Види захисту екрану">Захисне скло</param>
-<param name="Вид покриття">Прозоре скло</param>
-<param name="Товщина">0.3 mm</param>
-<param name="Опт від 5 шт">$2.5</param>
-<param name="Опт від 7 шт">$2.44</param>
-<param name="Опт від 10 шт">$2.39</param>
-<param name="Drop">$2.86</param>
 </offer>
 <offer id="ts000082414" available="true">
 <url>https://kmt5.com.ua/zahisne-sklo-roga-series-25d-tempered-glass-iphone-16-pro</url>
@@ -106294,7 +106245,7 @@
 <code>742395</code>
 <name>Захисне скло Veron ESD Big ARC Edge для iPhone 12 / 12 Pro 6.1&quot;, чорне</name>
 <description><![CDATA[Захисне скло для iPhone 12 / 12 Pro 6.1" допомагає захистити дисплей від подряпин, потертостей і дрібних ударів під час щоденного використання.]]></description>
-<quantity_in_stock>92</quantity_in_stock>
+<quantity_in_stock>91</quantity_in_stock>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 12 Pro 6.1&quot;, Apple iPhone 12 6.1&quot;</param>
 <param name="Бренд">VERON</param>
@@ -106321,7 +106272,7 @@
 <code>742396</code>
 <name>Захисне скло Veron ESD Big ARC Edge для iPhone 12 Pro Max 6.7&quot;, чорне</name>
 <description><![CDATA[Захисне скло для iPhone 12 Pro Max 6.7" допомагає захистити дисплей від подряпин, потертостей і дрібних ударів під час щоденного використання.]]></description>
-<quantity_in_stock>128</quantity_in_stock>
+<quantity_in_stock>127</quantity_in_stock>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 12 Pro Max 6.7&quot;</param>
 <param name="Бренд">VERON</param>
@@ -106400,7 +106351,7 @@
 <code>787688</code>
 <name>Захисне скло Veron ESD Big ARC Edge для iPhone 14 Pro Max / 15 Plus, чорне</name>
 <description><![CDATA[Захисне скло для iPhone 14 Pro Max / 15 Plus допомагає захистити дисплей від подряпин, потертостей і дрібних ударів під час щоденного використання.]]></description>
-<quantity_in_stock>65</quantity_in_stock>
+<quantity_in_stock>64</quantity_in_stock>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 14 Pro Max 6.7&quot;, Apple iPhone 15 Plus</param>
 <param name="Бренд">VERON</param>
@@ -106454,7 +106405,7 @@
 <code>779809</code>
 <name>Захисне скло Veron ESD Big ARC Edge для iPhone 15 Pro Max 6.7&quot;, чорне</name>
 <description><![CDATA[Захисне скло для iPhone 15 Pro Max 6.7" допомагає захистити дисплей від подряпин, потертостей і дрібних ударів під час щоденного використання.]]></description>
-<quantity_in_stock>64</quantity_in_stock>
+<quantity_in_stock>63</quantity_in_stock>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 15 Pro Max</param>
 <param name="Бренд">VERON</param>
@@ -106533,7 +106484,7 @@
 <code>782903</code>
 <name>Захисне скло Veron ESD Big ARC Edge для iPhone 16, чорне</name>
 <description><![CDATA[Захисне скло для iPhone 16 допомагає захистити дисплей від подряпин, потертостей і дрібних ударів під час щоденного використання.]]></description>
-<quantity_in_stock>12</quantity_in_stock>
+<quantity_in_stock>10</quantity_in_stock>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 16</param>
 <param name="Бренд">VERON</param>
@@ -107677,32 +107628,6 @@
 <param name="Опт від 7 шт">$0.64</param>
 <param name="Drop">$0.77</param>
 </offer>
-<offer id="ts000077594000025729" available="true">
-<url>https://kmt5.com.ua/chehol-s-zaschitnyim-steklom-smart-apple-watch-49-mm-black</url>
-<price>57</price>
-<vendorprice>42</vendorprice>
-<vendorpricedoll>0.93</vendorpricedoll>
-<rrcdoll>1.25</rrcdoll>
-<currencyId>UAH</currencyId>
-<categoryId>4904779</categoryId>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYTEvMTIv0KYtMDAwMDc3NTk0XzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvM2UvYTYv0KYtMDAwMDc3NTk0XzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<vendor>Apple</vendor>
-<vendorCode>Ц-000077594</vendorCode>
-<code>775134</code>
-<name>Захисний чохол Smart,  Apple Watch 49 мм, із захисним склом — Black</name>
-<description><![CDATA[Захисний чохол Smart розрахований на Apple Watch 49 мм. Основні характеристики: • Тип: чохол із захисним склом • Сумісність: Apple Watch 49 мм • Захист: корпус і дисплей від подряпин та побутових пошкоджень]]></description>
-<quantity_in_stock>2</quantity_in_stock>
-<param name="Марка">Apple</param>
-<param name="Модель девайса">Apple Watch Series 8 49 mm</param>
-<param name="Бренд">Различные</param>
-<param name="Матеріал">Силікон</param>
-<param name="Аксесуари до смарт-годинників">Чохол</param>
-<param name="Опт від 3 шт">$0.86</param>
-<param name="Опт від 5 шт">$0.85</param>
-<param name="Опт від 7 шт">$0.83</param>
-<param name="Drop">$0.99</param>
-</offer>
 <offer id="ts000077594000025730" available="true">
 <url>https://kmt5.com.ua/chehol-s-zaschitnyim-steklom-smart-apple-watch-49-mm-gray</url>
 <price>57</price>
@@ -107796,7 +107721,7 @@
 <code>776615</code>
 <name>Керамічне захисне скло для iPhone 12</name>
 <description><![CDATA[Керамічне захисне скло для iPhone 12 призначене для щоденного захисту екрана від подряпин, потертостей і дрібних пошкоджень.]]></description>
-<quantity_in_stock>2</quantity_in_stock>
+<quantity_in_stock>1</quantity_in_stock>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 12 6.1&quot;</param>
 <param name="Бренд">Различные</param>
@@ -110178,10 +110103,10 @@
 </offer>
 <offer id="ts000081384000029824" available="true">
 <url>https://kmt5.com.ua/sumka-14-wiwu-cozy-classic-case-black</url>
-<price>1110</price>
+<price>1113</price>
 <vendorprice>691</vendorprice>
 <vendorpricedoll>15.24</vendorpricedoll>
-<rrcdoll>24.5</rrcdoll>
+<rrcdoll>24.58</rrcdoll>
 <currencyId>UAH</currencyId>
 <categoryId>71284098</categoryId>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZGYvYjMv0KYtMDAwMDgxMzg0XzcuanBnOjEwMDA6MTAwMA==.jpg</picture>
@@ -110205,10 +110130,10 @@
 </offer>
 <offer id="ts000084090000032080" available="true">
 <url>https://kmt5.com.ua/sumka-14-wiwu-terrace-laptop-sleeve-light-grey</url>
-<price>1340</price>
+<price>1335</price>
 <vendorprice>770</vendorprice>
 <vendorpricedoll>17.0</vendorpricedoll>
-<rrcdoll>29.58</rrcdoll>
+<rrcdoll>29.48</rrcdoll>
 <currencyId>UAH</currencyId>
 <categoryId>71284098</categoryId>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNWUvNjkv0KYtMDAwMDg0MDkwXzMuanBnOjEwMDA6MTAwMA==.jpg</picture>
@@ -110220,6 +110145,30 @@
 <name>Сумка 14'' — WiWU Terrace Laptop Sleeve — Light Grey</name>
 <description><![CDATA[Сумка для ноутбука для зручного зберігання та перенесення пристрою й аксесуарів.]]></description>
 <quantity_in_stock>1</quantity_in_stock>
+<param name="Форм-фактор">Сумка</param>
+<param name="Бренд">Wiwu</param>
+<param name="Опт від 5 шт">$15.84</param>
+<param name="Опт від 7 шт">$15.51</param>
+<param name="Опт від 10 шт">$15.18</param>
+<param name="Drop">$18.15</param>
+</offer>
+<offer id="ts000084090000032082" available="true">
+<url>https://kmt5.com.ua/sumka-14-wiwu-terrace-laptop-sleeve-white</url>
+<price>1335</price>
+<vendorprice>770</vendorprice>
+<vendorpricedoll>17.0</vendorpricedoll>
+<rrcdoll>29.48</rrcdoll>
+<currencyId>UAH</currencyId>
+<categoryId>71284098</categoryId>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvODYvYTcv0KYtMDAwMDg0MDkwXzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNTkvZGUv0KYtMDAwMDg0MDkwXzYuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMmIvMGMv0KYtMDAwMDg0MDkwXzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<vendor>Wiwu</vendor>
+<vendorCode>Ц-000084090</vendorCode>
+<code>791825</code>
+<name>Сумка 14'' — WiWU Terrace Laptop Sleeve — White</name>
+<description><![CDATA[Сумка для ноутбука для зручного зберігання та перенесення пристрою й аксесуарів.]]></description>
+<quantity_in_stock>5</quantity_in_stock>
 <param name="Форм-фактор">Сумка</param>
 <param name="Бренд">Wiwu</param>
 <param name="Опт від 5 шт">$15.84</param>
@@ -111534,7 +111483,7 @@
 <code>788913</code>
 <name>LED-стрічка RGB Neon Rope, 3 м, 5 В, з пультом</name>
 <description><![CDATA[LED-стрічка RGB Neon Rope, 3 м, 5 В, з пультом — гнучке джерело світла для декоративного контурного підсвічування. Основні характеристики: • Тип: RGB LED-стрічка • Колірна температура: 6000 К • Світловий потік: 80 лм • Індекс передачі кольору: CRI 80+ • Захист: IP65 • Живлення / заряджання: 5В • Особливості: дистанційне керування, Bluetooth, RGB-підсвічування]]></description>
-<quantity_in_stock>7</quantity_in_stock>
+<quantity_in_stock>6</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Опт від 3 шт">$6.05</param>
 <param name="Опт від 5 шт">$5.92</param>
@@ -111674,31 +111623,6 @@
 <param name="Опт від 7 шт">$7.36</param>
 <param name="Drop">$8.8</param>
 </offer>
-<offer id="ts000082116" available="true">
-<url>https://kmt5.com.ua/lhtarik-hoco-hx13</url>
-<price>559</price>
-<vendorprice>383</vendorprice>
-<vendorpricedoll>8.45</vendorpricedoll>
-<rrcdoll>12.35</rrcdoll>
-<currencyId>UAH</currencyId>
-<categoryId>82273695</categoryId>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvM2UvNDQv0KYtMDAwMDgyMTE2XzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZjIvOGMv0KYtMDAwMDgyMTE2XzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvOTkvODcv0KYtMDAwMDgyMTE2XzMuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvOTMvZTMv0KYtMDAwMDgyMTE2XzQuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZTQvNDMv0KYtMDAwMDgyMTE2XzUuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNDIvY2Iv0KYtMDAwMDgyMTE2XzYuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<vendor>Другие</vendor>
-<vendorCode>Ц-000082116</vendorCode>
-<code>788022</code>
-<name>Акумуляторний кемпінговий LED-ліхтар Hoco HX13, 3 Вт, 1200 мА·год</name>
-<description><![CDATA[Акумуляторний кемпінговий LED-ліхтар Hoco HX13, 3 Вт, 1200 мА·год — переносне джерело світла для побутових, автомобільних і виїзних завдань. Основні характеристики: • Тип: портативний LED-ліхтар • Потужність: 3 Вт • Акумулятор: 1200 мА·год • Час заряджання: 2 год • Розміри: 236 × 38 × 39 мм • Вага: 151 г • Матеріали: ABS-пластик]]></description>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Опт від 3 шт">$7.87</param>
-<param name="Опт від 5 шт">$7.71</param>
-<param name="Опт від 7 шт">$7.54</param>
-<param name="Drop">$9.02</param>
-</offer>
 <offer id="ts000073493" available="true">
 <url>https://kmt5.com.ua/fonarik-104</url>
 <price>180</price>
@@ -111717,37 +111641,11 @@
 <code>755761</code>
 <name>Акумуляторний ручний LED-ліхтар LL-104, XPE/COB, склобій</name>
 <description><![CDATA[Акумуляторний ручний LED-ліхтар LL-104, XPE/COB, склобій — переносне джерело світла для побутових, автомобільних і виїзних завдань. Основні характеристики: • Тип: портативний LED-ліхтар • Живлення / заряджання: USB-C • Режими: 3 режими • Особливості: склобій]]></description>
-<quantity_in_stock>9</quantity_in_stock>
+<quantity_in_stock>8</quantity_in_stock>
 <param name="Опт від 3 шт">$2.02</param>
 <param name="Опт від 5 шт">$1.97</param>
 <param name="Опт від 7 шт">$1.93</param>
 <param name="Drop">$2.31</param>
-</offer>
-<offer id="ts000080925" available="true">
-<url>https://kmt5.com.ua/lhtarik-sy2405</url>
-<price>650</price>
-<vendorprice>462</vendorprice>
-<vendorpricedoll>10.2</vendorpricedoll>
-<rrcdoll>14.35</rrcdoll>
-<currencyId>UAH</currencyId>
-<categoryId>82273695</categoryId>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYmYvNmMv0KYtMDAwMDgwOTI1XzMuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYTMvOWQv0KYtMDAwMDgwOTI1XzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNDYvM2Mv0KYtMDAwMDgwOTI1XzQuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMDYvYTgv0KYtMDAwMDgwOTI1XzUuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvOGYvYTEv0KYtMDAwMDgwOTI1XzYuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZjMvOWQv0KYtMDAwMDgwOTI1XzcuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYjIvYWQv0KYtMDAwMDgwOTI1XzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<vendor>Другие</vendor>
-<vendorCode>Ц-000080925</vendorCode>
-<code>786196</code>
-<name>Акумуляторний ручний ліхтар L-2405-TG, USB-C, ZOOM, індикатор заряду, Power Bank, акумулятор 26650</name>
-<description><![CDATA[Акумуляторний ручний ліхтар L-2405-TG, USB-C, ZOOM, індикатор заряду, Power Bank, акумулятор 26650 — переносне джерело світла для побутових, автомобільних і виїзних завдань. Основні характеристики: • Тип: портативний LED-ліхтар • Живлення / заряджання: USB-C • Особливості: функція Power Bank, регулювання фокуса ZOOM • Призначення: дім, автомобіль, ремонт, подорожі та аварійний комплект]]></description>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Опт від 3 шт">$9.5</param>
-<param name="Опт від 5 шт">$9.31</param>
-<param name="Опт від 7 шт">$9.11</param>
-<param name="Drop">$10.89</param>
 </offer>
 <offer id="ts000083581" available="true">
 <url>https://kmt5.com.ua/bestenevaya-led-lampa-cst19k</url>
@@ -111770,6 +111668,32 @@
 <param name="Опт від 3 шт">$31.49</param>
 <param name="Опт від 5 шт">$30.82</param>
 <param name="Drop">$36.85</param>
+</offer>
+<offer id="ts000081359" available="true">
+<url>https://kmt5.com.ua/zerkalo-s-led-podsvetkoy-dc0074</url>
+<price>1065</price>
+<vendorprice>784</vendorprice>
+<vendorpricedoll>17.3</vendorpricedoll>
+<rrcdoll>23.52</rrcdoll>
+<currencyId>UAH</currencyId>
+<categoryId>36525104</categoryId>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMDQvMmIv0KYtMDAwMDgxMzU5XzMuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZTMvNzYv0KYtMDAwMDgxMzU5XzUuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZDMvNjUv0KYtMDAwMDgxMzU5XzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvY2QvMTIv0KYtMDAwMDgxMzU5XzQuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNjUvZGMv0KYtMDAwMDgxMzU5XzYuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMzMvYmYv0KYtMDAwMDgxMzU5XzcuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYTQvYWIv0KYtMDAwMDgxMzU5XzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<vendor>Другие</vendor>
+<vendorCode>Ц-000081359</vendorCode>
+<code>786896</code>
+<name>Дзеркало з LED-підсвічуванням DC007-4</name>
+<description><![CDATA[Дзеркало з LED-підсвічуванням для макіяжу та щоденного догляду. Зручне для використання вдома або в дорозі.]]></description>
+<quantity_in_stock>24</quantity_in_stock>
+<param name="Опт від 2 шт">$17.09</param>
+<param name="Опт від 3 шт">$16.73</param>
+<param name="Опт від 5 шт">$16.38</param>
+<param name="Drop">$18.48</param>
 </offer>
 <offer id="ts000084378" available="true">
 <url>https://kmt5.com.ua/dzerkalo-z-ledpdsvchuvannyam-mdhl-mdnz101</url>
@@ -112253,30 +112177,6 @@
 <param name="Опт від 7 шт">$2.48</param>
 <param name="Drop">$2.97</param>
 </offer>
-<offer id="ts000078999" available="true">
-<url>https://kmt5.com.ua/portativna-kolonka-tdk27</url>
-<price>570</price>
-<vendorprice>411</vendorprice>
-<vendorpricedoll>9.06</vendorpricedoll>
-<rrcdoll>12.58</rrcdoll>
-<currencyId>UAH</currencyId>
-<categoryId>36525104</categoryId>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvN2QvZjgv0KYtMDAwMDc4OTk5XzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMzgvMWYv0KYtMDAwMDc4OTk5XzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvN2UvZTUv0KYtMDAwMDc4OTk5XzMuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<vendor>Другие</vendor>
-<vendorCode>Ц-000078999</vendorCode>
-<code>778511</code>
-<name>Нічник-проєктор Astronaut Star Light TDK-27, 230 × 120 мм</name>
-<description><![CDATA[Нічник-проєктор Astronaut Star Light TDK-27, 230 × 120 мм — проєктор для декоративного підсвічування та створення світлових ефектів у приміщенні. Основні характеристики: • Тип: LED-нічник-проєктор • Розміри: 230 × 120 мм • Вага: 0 г • Матеріали: ABS-пластик • Режими: 8 режимів • Особливості: дистанційне керування, Bluetooth]]></description>
-<quantity_in_stock>8</quantity_in_stock>
-<param name="Бренд">Различные</param>
-<param name="Аудіо товари">Портативні колонки</param>
-<param name="Опт від 3 шт">$8.45</param>
-<param name="Опт від 5 шт">$8.27</param>
-<param name="Опт від 7 шт">$8.1</param>
-<param name="Drop">$9.68</param>
-</offer>
 <offer id="ts000080706" available="true">
 <url>https://kmt5.com.ua/nastolnyiy-svetilnik-hoco-hx10</url>
 <price>400</price>
@@ -112474,7 +112374,7 @@
 <code>792238</code>
 <name>Ручний LED-ліхтар Ultra Bright</name>
 <description><![CDATA[Ручний LED-ліхтар Ultra Bright — переносне джерело світла для побутових, автомобільних і виїзних завдань. Основні характеристики: • Тип: портативний LED-ліхтар • Призначення: дім, автомобіль, ремонт, подорожі та аварійний комплект]]></description>
-<quantity_in_stock>27</quantity_in_stock>
+<quantity_in_stock>26</quantity_in_stock>
 <param name="Опт від 3 шт">$9.31</param>
 <param name="Опт від 5 шт">$9.12</param>
 <param name="Опт від 7 шт">$8.92</param>
@@ -112967,7 +112867,7 @@
 <code>786906</code>
 <name>Брелок «BC7»</name>
 <description><![CDATA[Брелок «BC7» — компактний декоративний аксесуар для ключів, сумки, рюкзака або чохла смартфона. Допомагає персоналізувати речі та швидше знаходити їх серед інших.]]></description>
-<quantity_in_stock>84</quantity_in_stock>
+<quantity_in_stock>82</quantity_in_stock>
 <param name="Опт від 3 шт">$0.88</param>
 <param name="Опт від 5 шт">$0.86</param>
 <param name="Опт від 7 шт">$0.85</param>
@@ -112988,7 +112888,7 @@
 <code>786907</code>
 <name>Брелок «BC8»</name>
 <description><![CDATA[Брелок «BC8» — компактний декоративний аксесуар для ключів, сумки, рюкзака або чохла смартфона. Допомагає персоналізувати речі та швидше знаходити їх серед інших.]]></description>
-<quantity_in_stock>90</quantity_in_stock>
+<quantity_in_stock>89</quantity_in_stock>
 <param name="Опт від 3 шт">$0.88</param>
 <param name="Опт від 5 шт">$0.86</param>
 <param name="Опт від 7 шт">$0.85</param>
@@ -113009,7 +112909,7 @@
 <code>786908</code>
 <name>Брелок «BC9»</name>
 <description><![CDATA[Брелок «BC9» — компактний декоративний аксесуар для ключів, сумки, рюкзака або чохла смартфона. Допомагає персоналізувати речі та швидше знаходити їх серед інших.]]></description>
-<quantity_in_stock>79</quantity_in_stock>
+<quantity_in_stock>78</quantity_in_stock>
 <param name="Опт від 3 шт">$0.88</param>
 <param name="Опт від 5 шт">$0.86</param>
 <param name="Опт від 7 шт">$0.85</param>
@@ -114107,7 +114007,7 @@
 <code>790751</code>
 <name>Двосторонній тримач-присоска для телефона Double Side Silicone, силіконовий — Dark Grey 6.5*10</name>
 <description><![CDATA[Двосторонній тримач-присоска для телефона Double Side Silicone, силіконовий фіксує смартфон у зручному положенні для перегляду відео, дзвінків, навігації або знімання. Силіконові елементи допомагають зменшити ковзання та появу подряпин.]]></description>
-<quantity_in_stock>15</quantity_in_stock>
+<quantity_in_stock>5</quantity_in_stock>
 <param name="Опт від 3 шт">$0.38</param>
 <param name="Опт від 5 шт">$0.38</param>
 <param name="Опт від 7 шт">$0.37</param>
@@ -114381,7 +114281,7 @@
 <code>771020</code>
 <name>Магнітне кільце MagSafe</name>
 <description><![CDATA[Магнітне кільце MagSafe використовується разом із магнітним тримачем для фіксації смартфона. Основні характеристики: • Тип: магнітне кільце MagSafe • Матеріал: метал]]></description>
-<quantity_in_stock>122</quantity_in_stock>
+<quantity_in_stock>118</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Опт від 3 шт">$0.14</param>
 <param name="Опт від 7 шт">$0.14</param>
@@ -114593,7 +114493,7 @@
 <code>751597</code>
 <name>Попсокет для смартфона «Brilliance Stone» — Pink gold</name>
 <description><![CDATA[Попсокет для смартфона «Brilliance Stone» покращує хват смартфона та зменшує ризик випадкового вислизання з руки. Аксесуар також можна використовувати як компактну підставку для перегляду контенту.]]></description>
-<quantity_in_stock>15</quantity_in_stock>
+<quantity_in_stock>13</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Опт від 3 шт">$0.48</param>
 <param name="Опт від 5 шт">$0.47</param>
@@ -120415,7 +120315,7 @@
 <code>707096</code>
 <name>Адаптер Lightning — Micro-USB — Apple білий</name>
 <description><![CDATA[Компактний перехідник для з’єднання пристроїв та аксесуарів із зазначеними в назві інтерфейсами.]]></description>
-<quantity_in_stock>9</quantity_in_stock>
+<quantity_in_stock>7</quantity_in_stock>
 <param name="Бренд">Apple</param>
 <param name="Адаптери">Адаптер Lightning To Micro</param>
 <param name="Опт від 5 шт">$0.91</param>
@@ -120846,7 +120746,7 @@
 <code>716119</code>
 <name>Адаптер USB-C — USB-A — Hoco UA9 Pearl Nickel</name>
 <description><![CDATA[Компактний перехідник для з’єднання пристроїв та аксесуарів із зазначеними в назві інтерфейсами.]]></description>
-<quantity_in_stock>9</quantity_in_stock>
+<quantity_in_stock>7</quantity_in_stock>
 <param name="Бренд">Hoco</param>
 <param name="Опт від 5 шт">$1.54</param>
 <param name="Опт від 7 шт">$1.5</param>
@@ -120911,7 +120811,7 @@
 <code>785980</code>
 <name>Адаптер USB-C, 65 Вт, 3011 1.5 м</name>
 <description><![CDATA[Перехідник USB-C на 3011, 65 Вт, 1,5 м призначений для з’єднання сумісних пристроїв через зазначені типи роз’ємів.]]></description>
-<quantity_in_stock>15</quantity_in_stock>
+<quantity_in_stock>10</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Опт від 5 шт">$1.49</param>
 <param name="Опт від 7 шт">$1.46</param>
@@ -120981,7 +120881,7 @@
 <code>771885</code>
 <name>Адаптер USB3.0 А — USB-C — Earldom ET-OT61</name>
 <description><![CDATA[Компактний перехідник для з’єднання пристроїв та аксесуарів із зазначеними в назві інтерфейсами.]]></description>
-<quantity_in_stock>28</quantity_in_stock>
+<quantity_in_stock>27</quantity_in_stock>
 <param name="Бренд">Earldom</param>
 <param name="Опт від 5 шт">$1.15</param>
 <param name="Опт від 7 шт">$1.13</param>
@@ -121303,7 +121203,7 @@
 <code>787973</code>
 <name>Кабель 3-в-1 (Lightning + Micro-USB + USB-C) 2 А (1 м) — Hoco X123</name>
 <description><![CDATA[Універсальний кабель із кількома конекторами для заряджання різних типів мобільних пристроїв. Довжина — 1 м; струм — до 2 А.]]></description>
-<quantity_in_stock>12</quantity_in_stock>
+<quantity_in_stock>8</quantity_in_stock>
 <param name="Бренд">Hoco</param>
 <param name="Роз'єм підключення">Cable 3 in 1</param>
 <param name="Довжина кабелю">1m</param>
@@ -121488,7 +121388,7 @@
 <code>721859</code>
 <name>Кабель Lightning 2 А (0,5 м) — Joyroom S-M340 — Red</name>
 <description><![CDATA[Кабель Lightning для заряджання та підключення сумісних пристроїв. Довжина — 0,5 м; струм — до 2 А.]]></description>
-<quantity_in_stock>5</quantity_in_stock>
+<quantity_in_stock>4</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Роз'єм підключення">Cable USB to Lightning</param>
 <param name="Довжина кабелю">0.5m</param>
@@ -122651,7 +122551,7 @@
 <code>716450</code>
 <name>Кабель Micro-USB 2,4 А (2 м) — iMax білий</name>
 <description><![CDATA[Кабель Micro-USB для заряджання та підключення сумісних пристроїв. Довжина — 2 м; струм — до 2,4 А.]]></description>
-<quantity_in_stock>21</quantity_in_stock>
+<quantity_in_stock>19</quantity_in_stock>
 <param name="Бренд">iMax</param>
 <param name="Роз'єм підключення">Cable USB to Micro</param>
 <param name="Опт від 5 шт">$0.94</param>
@@ -122725,7 +122625,7 @@
 <code>791715</code>
 <name>Кабель USB-C 100 Вт (1 м) — Hoco U154</name>
 <description><![CDATA[Кабель USB-C для заряджання та підключення сумісних пристроїв. Довжина — 1 м; потужність — до 100 Вт.]]></description>
-<quantity_in_stock>43</quantity_in_stock>
+<quantity_in_stock>41</quantity_in_stock>
 <param name="Бренд">Hoco</param>
 <param name="Роз'єм підключення">Cable USB to C</param>
 <param name="Опт від 5 шт">$3.74</param>
@@ -122817,7 +122717,7 @@
 <code>785177</code>
 <name>Кабель USB-C 2,4 А (1 м) — Hoco U112</name>
 <description><![CDATA[Кабель USB-C для заряджання та підключення сумісних пристроїв. Довжина — 1 м; струм — до 2,4 А.]]></description>
-<quantity_in_stock>10</quantity_in_stock>
+<quantity_in_stock>9</quantity_in_stock>
 <param name="Бренд">Hoco</param>
 <param name="Роз'єм підключення">Cable USB to C</param>
 <param name="Опт від 5 шт">$2.3</param>
@@ -122840,7 +122740,7 @@
 <code>789017</code>
 <name>Кабель USB-C 2,4 А (1 м) — Hoco U146</name>
 <description><![CDATA[Кабель USB-C для заряджання та підключення сумісних пристроїв. Довжина — 1 м; струм — до 2,4 А.]]></description>
-<quantity_in_stock>12</quantity_in_stock>
+<quantity_in_stock>10</quantity_in_stock>
 <param name="Бренд">Hoco</param>
 <param name="Роз'єм підключення">Cable USB to C</param>
 <param name="Опт від 5 шт">$1.58</param>
@@ -122932,7 +122832,7 @@
 <code>787977</code>
 <name>Кабель USB-C 2,4 А (1 м) — Hoco X121</name>
 <description><![CDATA[Кабель USB-C для заряджання та підключення сумісних пристроїв. Довжина — 1 м; струм — до 2,4 А.]]></description>
-<quantity_in_stock>48</quantity_in_stock>
+<quantity_in_stock>46</quantity_in_stock>
 <param name="Бренд">Hoco</param>
 <param name="Роз'єм підключення">Cable USB to C</param>
 <param name="Опт від 5 шт">$1.54</param>
@@ -122979,7 +122879,7 @@
 <code>785168</code>
 <name>Кабель USB-C 2,4 А (1,2 м) — Hoco U129</name>
 <description><![CDATA[Кабель USB-C для заряджання та підключення сумісних пристроїв. Довжина — 1,2 м; струм — до 2,4 А.]]></description>
-<quantity_in_stock>18</quantity_in_stock>
+<quantity_in_stock>13</quantity_in_stock>
 <param name="Бренд">Hoco</param>
 <param name="Роз'єм підключення">Cable USB to C</param>
 <param name="Опт від 5 шт">$1.39</param>
@@ -123636,7 +123536,7 @@
 <code>793008</code>
 <name>Кабель USB-C — USB-C 60 Вт (1 м) — Borofone BX126</name>
 <description><![CDATA[Кабель USB-C — USB-C для заряджання та підключення сумісних пристроїв. Довжина — 1 м; потужність — до 60 Вт.]]></description>
-<quantity_in_stock>19</quantity_in_stock>
+<quantity_in_stock>18</quantity_in_stock>
 <param name="Бренд">Borofone</param>
 <param name="Роз'єм підключення">Cable USB C to C</param>
 <param name="Опт від 5 шт">$1.58</param>
@@ -123711,7 +123611,7 @@
 <code>785171</code>
 <name>Кабель USB-C — USB-C 60 Вт (1 м) — Hoco U119</name>
 <description><![CDATA[Кабель USB-C — USB-C для заряджання та підключення сумісних пристроїв. Довжина — 1 м; потужність — до 60 Вт.]]></description>
-<quantity_in_stock>15</quantity_in_stock>
+<quantity_in_stock>10</quantity_in_stock>
 <param name="Бренд">Hoco</param>
 <param name="Роз'єм підключення">Cable USB C to C</param>
 <param name="Опт від 5 шт">$1.58</param>
@@ -124523,7 +124423,7 @@
 <code>782461</code>
 <name>Силіконовий кабель USB-C 3 А (1 м) — Veron SC-X82 — Black</name>
 <description><![CDATA[Кабель USB-C для заряджання та підключення сумісних пристроїв. Довжина — 1 м; струм — до 3 А. Підтримує передавання даних. Силіконова оболонка підвищує зносостійкість.]]></description>
-<quantity_in_stock>892</quantity_in_stock>
+<quantity_in_stock>891</quantity_in_stock>
 <param name="Бренд">VERON</param>
 <param name="Роз'єм підключення">Cable USB to C</param>
 <param name="Опт від 5 шт">$0.92</param>
@@ -124570,7 +124470,7 @@
 <code>777678</code>
 <name>Силіконовий кабель USB-C 3 А (2 м) — Veron SC062 жовтий</name>
 <description><![CDATA[Кабель USB-C для заряджання та підключення сумісних пристроїв. Довжина — 2 м; струм — до 3 А. Підтримує передавання даних. Силіконова оболонка підвищує зносостійкість.]]></description>
-<quantity_in_stock>124</quantity_in_stock>
+<quantity_in_stock>123</quantity_in_stock>
 <param name="Бренд">VERON</param>
 <param name="Роз'єм підключення">Cable USB to C</param>
 <param name="Опт від 5 шт">$1.8</param>
@@ -124593,7 +124493,7 @@
 <code>786357</code>
 <name>Силіконовий кабель USB-C 3 А (2 м) — Veron X2</name>
 <description><![CDATA[Кабель USB-C для заряджання та підключення сумісних пристроїв. Довжина — 2 м; струм — до 3 А. Підтримує передавання даних. Силіконова оболонка підвищує зносостійкість.]]></description>
-<quantity_in_stock>234</quantity_in_stock>
+<quantity_in_stock>232</quantity_in_stock>
 <param name="Бренд">VERON</param>
 <param name="Роз'єм підключення">Cable USB to C</param>
 <param name="Опт від 5 шт">$1.34</param>
@@ -124645,7 +124545,7 @@
 <code>770943</code>
 <name>Силіконовий кабель USB-C — Lightning 27 Вт PD (1,2 м) — Veron CL07</name>
 <description><![CDATA[Кабель USB-C — Lightning для заряджання та підключення сумісних пристроїв. Довжина — 1,2 м; потужність — до 27 Вт. Підтримує передавання даних. Силіконова оболонка підвищує зносостійкість.]]></description>
-<quantity_in_stock>57</quantity_in_stock>
+<quantity_in_stock>55</quantity_in_stock>
 <param name="Бренд">VERON</param>
 <param name="Роз'єм підключення">Cable USB C To Lightning</param>
 <param name="Опт від 5 шт">$2.69</param>
@@ -124716,7 +124616,7 @@
 <code>786356</code>
 <name>Силіконовий кабель USB-C — Lightning 27 Вт PD (2 м) — Veron X2</name>
 <description><![CDATA[Кабель USB-C — Lightning для заряджання та підключення сумісних пристроїв. Довжина — 2 м; потужність — до 27 Вт. Підтримує передавання даних. Силіконова оболонка підвищує зносостійкість.]]></description>
-<quantity_in_stock>52</quantity_in_stock>
+<quantity_in_stock>51</quantity_in_stock>
 <param name="Бренд">VERON</param>
 <param name="Роз'єм підключення">Cable USB C To Lightning</param>
 <param name="Опт від 5 шт">$1.39</param>
@@ -124741,7 +124641,7 @@
 <code>775052</code>
 <name>Силіконовий кабель USB-C — USB-C 100 Вт PD (2 м) — Veron CC07</name>
 <description><![CDATA[Кабель USB-C — USB-C для заряджання та підключення сумісних пристроїв. Довжина — 2 м; потужність — до 100 Вт. Силіконова оболонка підвищує зносостійкість.]]></description>
-<quantity_in_stock>175</quantity_in_stock>
+<quantity_in_stock>173</quantity_in_stock>
 <param name="Бренд">VERON</param>
 <param name="Роз'єм підключення">Cable USB C to C</param>
 <param name="Опт від 5 шт">$3.02</param>
@@ -124790,7 +124690,7 @@
 <code>782455</code>
 <name>Силіконовий кабель USB-C — USB-C 60 Вт PD (1 м) — Veron CC- X82 — Black</name>
 <description><![CDATA[Кабель USB-C — USB-C для заряджання та підключення сумісних пристроїв. Довжина — 1 м; потужність — до 60 Вт. Силіконова оболонка підвищує зносостійкість.]]></description>
-<quantity_in_stock>19</quantity_in_stock>
+<quantity_in_stock>18</quantity_in_stock>
 <param name="Бренд">VERON</param>
 <param name="Роз'єм підключення">Cable USB C to C</param>
 <param name="Опт від 5 шт">$0.92</param>
@@ -124931,7 +124831,7 @@
 <code>793835</code>
 <name>ДБЖ для роутера та модема, 20000 мА·год</name>
 <description><![CDATA[Ємність: 20000 мА·год.]]></description>
-<quantity_in_stock>25</quantity_in_stock>
+<quantity_in_stock>35</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Опт від 2 шт">$39.66</param>
 <param name="Опт від 3 шт">$39.62</param>
@@ -125303,7 +125203,7 @@
 <code>790931</code>
 <name>ДБЖ для роутера та модема, 10400 мА·год DC UPS</name>
 <description><![CDATA[Ємність: 10400 мА·год; Потужність: 18 Вт; Інтерфейси: AC 220 В, USB; Вихід: 12 В.]]></description>
-<quantity_in_stock>30</quantity_in_stock>
+<quantity_in_stock>29</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Drop">$31.77</param>
 </offer>
@@ -125327,7 +125227,7 @@
 <code>793456</code>
 <name>ДБЖ для роутера та модема, 13500 мА·год  (27 Watt) WGP OPTIMA DC UPS</name>
 <description><![CDATA[Ємність: 13500 мА·год; Потужність: 27 Вт; Інтерфейси: AC 220 В, USB; Вихід: 12 В.]]></description>
-<quantity_in_stock>44</quantity_in_stock>
+<quantity_in_stock>43</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Опт від 2 шт">$36.86</param>
 <param name="Опт від 3 шт">$36.83</param>
@@ -125678,7 +125578,7 @@
 <code>770952</code>
 <name>Зарядний пристрій Veron TC-099, 20 Вт, PD</name>
 <description><![CDATA[Мережевий зарядний пристрій Veron TC-099 для заряджання сумісних смартфонів та інших гаджетів від розетки. Потужність — 20 Вт. Роз’єми: USB-C. Підтримує швидке заряджання Power Delivery.]]></description>
-<quantity_in_stock>104</quantity_in_stock>
+<quantity_in_stock>103</quantity_in_stock>
 <param name="Бренд">VERON</param>
 <param name="Кількість USB портів">1 USB-C</param>
 <param name="Зарядні пристрої">Home Chargers</param>
@@ -125730,7 +125630,7 @@
 <code>783008</code>
 <name>Зарядний пристрій Veron VR-C15Q, 18 Вт, USB-A, кабель Lightning (1 м)</name>
 <description><![CDATA[Мережевий зарядний пристрій Veron VR-C15Q для заряджання сумісних смартфонів та інших гаджетів від розетки. Потужність — 18 Вт. Роз’єми: USB-A. У комплекті зазначено кабель Lightning 1 м.]]></description>
-<quantity_in_stock>115</quantity_in_stock>
+<quantity_in_stock>114</quantity_in_stock>
 <param name="Бренд">VERON</param>
 <param name="Кількість USB портів">1 USB</param>
 <param name="Зарядні пристрої">СЗУ &amp; Кабель Lightning</param>
@@ -125756,7 +125656,7 @@
 <code>783009</code>
 <name>Зарядний пристрій Veron VR-C15Q, 18 Вт, USB-A, кабель Micro-USB (1 м)</name>
 <description><![CDATA[Мережевий зарядний пристрій Veron VR-C15Q для заряджання сумісних смартфонів та інших гаджетів від розетки. Потужність — 18 Вт. Роз’єми: USB-A. У комплекті зазначено кабель micro-USB 1 м.]]></description>
-<quantity_in_stock>252</quantity_in_stock>
+<quantity_in_stock>249</quantity_in_stock>
 <param name="Бренд">VERON</param>
 <param name="Кількість USB портів">1 USB</param>
 <param name="Зарядні пристрої">СЗУ &amp; Кабель Micro</param>
@@ -125969,7 +125869,7 @@
 <code>789292</code>
 <name>Автомобільний зарядний пристрій Borofone BZ20A, 83 Вт, USB-A, USB-C</name>
 <description><![CDATA[Автомобільний зарядний пристрій Borofone BZ20A для заряджання сумісних гаджетів у автомобілі. Потужність — 65 Вт. Роз’єми: USB-C + USB-A.]]></description>
-<quantity_in_stock>3</quantity_in_stock>
+<quantity_in_stock>2</quantity_in_stock>
 <param name="Бренд">Borofone</param>
 <param name="Кількість USB портів">1 U | 1 C</param>
 <param name="Зарядні пристрої">Автомобільні</param>
@@ -125996,7 +125896,7 @@
 <code>789291</code>
 <name>Автомобільний зарядний пристрій Borofone BZ25, 38 Вт, PD, QC3.0 кабель USB-C – USB-C (1 м)</name>
 <description><![CDATA[Автомобільний зарядний пристрій Borofone BZ25 для заряджання сумісних гаджетів у автомобілі. Потужність — 38 Вт. Роз’єми: USB-C + USB-A. Підтримує Power Delivery. Підтримує QC 3.0. У комплекті зазначено кабель USB-C—USB-C 1 м.]]></description>
-<quantity_in_stock>72</quantity_in_stock>
+<quantity_in_stock>71</quantity_in_stock>
 <param name="Бренд">Borofone</param>
 <param name="Кількість USB портів">1 U | 1 C</param>
 <param name="Зарядні пристрої">АЗУ &amp; Кабель C to C</param>
@@ -126928,7 +126828,7 @@
 <code>778659</code>
 <name>Бездротовий зарядний пристрій MD-WX003, 3 in 1</name>
 <description><![CDATA[Бездротовий зарядний пристрій для бездротового заряджання сумісних пристроїв. Формат — 3 в 1.]]></description>
-<quantity_in_stock>30</quantity_in_stock>
+<quantity_in_stock>29</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Зарядні пристрої">Бездротові</param>
 <param name="Опт від 5 шт">$4.03</param>
@@ -127380,7 +127280,7 @@
 <code>790074</code>
 <name>Зарядний пристрій Borofone BAS16A, 45 Вт, PD, QC3.0, кабель USB-C – USB-C (1 м)</name>
 <description><![CDATA[Мережевий зарядний пристрій Borofone BAS16A для заряджання сумісних смартфонів та інших гаджетів від розетки. Потужність — 45 Вт. Роз’єми: USB-C + USB-A. Підтримує швидке заряджання Power Delivery. Підтримує QC 3.0. У комплекті зазначено кабель USB-C—USB-C 1 м.]]></description>
-<quantity_in_stock>14</quantity_in_stock>
+<quantity_in_stock>13</quantity_in_stock>
 <param name="Бренд">Borofone</param>
 <param name="Кількість USB портів">1 U | 1 C</param>
 <param name="Зарядні пристрої">СЗУ &amp; Кабель Type C</param>
@@ -127534,7 +127434,7 @@
 <code>791702</code>
 <name>Зарядний пристрій Earldom ES-EU65, 65 Вт, GaN, 2PD, QC 3.0</name>
 <description><![CDATA[Мережевий зарядний пристрій Earldom ES-EU65 для заряджання сумісних смартфонів та інших гаджетів від розетки. Потужність — 65 Вт. Роз’єми: 2×USB-C + USB-A. Підтримує швидке заряджання Power Delivery. Підтримує QC 3.0. Використовує технологію GaN.]]></description>
-<quantity_in_stock>7</quantity_in_stock>
+<quantity_in_stock>4</quantity_in_stock>
 <param name="Бренд">Earldom</param>
 <param name="Кількість USB портів">1 USB | 2 Type - C</param>
 <param name="Зарядні пристрої">Home Chargers</param>
@@ -127939,34 +127839,6 @@
 <param name="Опт від 10 шт">$6.07</param>
 <param name="Drop">$7.26</param>
 </offer>
-<offer id="ts000084023" available="true">
-<url>https://kmt5.com.ua/zaryadniy-pristry-hoco-n84-45-vt-pd-kabel-usbc-usbc-1-m</url>
-<price>501</price>
-<vendorprice>322</vendorprice>
-<vendorpricedoll>7.09</vendorpricedoll>
-<rrcdoll>11.06</rrcdoll>
-<currencyId>UAH</currencyId>
-<categoryId>1099827</categoryId>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNTcvNjYv0KYtMDAwMDg0MDIzXzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYTcvOWUv0KYtMDAwMDg0MDIzXzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZGYvMTgv0KYtMDAwMDg0MDIzXzMuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNzAvZDQv0KYtMDAwMDg0MDIzXzQuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYTEvMTkv0KYtMDAwMDg0MDIzXzUuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZWQvNWYv0KYtMDAwMDg0MDIzXzYuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<vendor>Все</vendor>
-<vendorCode>Ц-000084023</vendorCode>
-<code>791540</code>
-<name>Зарядний пристрій Hoco N84, 45 Вт, PD, кабель USB-C – USB-C (1 м)</name>
-<description><![CDATA[Мережевий зарядний пристрій Hoco N84 для заряджання сумісних смартфонів та інших гаджетів від розетки. Потужність — 45 Вт. Роз’єми: USB-C. Підтримує швидке заряджання Power Delivery. У комплекті зазначено кабель USB-C—USB-C 1 м.]]></description>
-<quantity_in_stock>3</quantity_in_stock>
-<param name="Бренд">Hoco</param>
-<param name="Кількість USB портів">1 Type - C</param>
-<param name="Зарядні пристрої">СЗУ &amp; Кабель Type C</param>
-<param name="Опт від 5 шт">$6.6</param>
-<param name="Опт від 7 шт">$6.47</param>
-<param name="Опт від 10 шт">$6.33</param>
-<param name="Drop">$7.57</param>
-</offer>
 <offer id="ts000071402000020451" available="true">
 <url>https://kmt5.com.ua/n9-especial-single-port-charger-set-micro-eu-white</url>
 <price>250</price>
@@ -128169,7 +128041,7 @@
 <code>701605</code>
 <name>Зарядний пристрій Veron AD-19, 2.0A, QC2.0</name>
 <description><![CDATA[Мережевий зарядний пристрій Veron AD-19 для заряджання сумісних смартфонів та інших гаджетів від розетки. Зазначений вихідний струм — 2,0 А. Роз’єми: USB-A. Підтримує QC 2.0.]]></description>
-<quantity_in_stock>86</quantity_in_stock>
+<quantity_in_stock>56</quantity_in_stock>
 <param name="Бренд">VERON</param>
 <param name="Кількість USB портів">1 U</param>
 <param name="Зарядні пристрої">Home Chargers</param>
@@ -128223,7 +128095,7 @@
 <code>791074</code>
 <name>Зарядний пристрій Veron TC-45, 45 Вт, GaN, Digital Display PD+QC</name>
 <description><![CDATA[Мережевий зарядний пристрій Veron TC-45 для заряджання сумісних смартфонів та інших гаджетів від розетки. Потужність — 45 Вт. Роз’єми: USB-C + USB-A. Підтримує швидке заряджання Power Delivery. Підтримує QC. Використовує технологію GaN. Оснащений дисплеєм.]]></description>
-<quantity_in_stock>81</quantity_in_stock>
+<quantity_in_stock>79</quantity_in_stock>
 <param name="Бренд">VERON</param>
 <param name="Кількість USB портів">1 U | 1 C</param>
 <param name="Опт від 5 шт">$8.83</param>
@@ -128248,7 +128120,7 @@
 <code>791075</code>
 <name>Зарядний пристрій Veron TC-65, 65 Вт, GaN, PPS, 2 PD, QC3.0 Digital display</name>
 <description><![CDATA[Мережевий зарядний пристрій Veron TC-65 для заряджання сумісних смартфонів та інших гаджетів від розетки. Потужність — 65 Вт. Роз’єми: 2×USB-C + USB-A. Підтримує швидке заряджання Power Delivery. Підтримує QC 3.0. Підтримує PPS. Використовує технологію GaN. Оснащений дисплеєм.]]></description>
-<quantity_in_stock>96</quantity_in_stock>
+<quantity_in_stock>95</quantity_in_stock>
 <param name="Бренд">VERON</param>
 <param name="Кількість USB портів">1 USB | 2 Type - C</param>
 <param name="Зарядні пристрої">Home Chargers</param>
@@ -128308,7 +128180,7 @@
 <code>778542</code>
 <name>Зарядний пристрій Veron TC20, 20 Вт, QC3.0, кабель USB-C – Lightning (1 м)</name>
 <description><![CDATA[Мережевий зарядний пристрій Veron TC20 для заряджання сумісних смартфонів та інших гаджетів від розетки. Потужність — 20 Вт. Роз’єми: USB-A. Підтримує QC 3.0. У комплекті зазначено кабель USB-C—Lightning 1 м.]]></description>
-<quantity_in_stock>85</quantity_in_stock>
+<quantity_in_stock>84</quantity_in_stock>
 <param name="Опт від 5 шт">$3.12</param>
 <param name="Опт від 7 шт">$3.06</param>
 <param name="Опт від 10 шт">$2.99</param>
@@ -128358,7 +128230,7 @@
 <code>778857</code>
 <name>Зарядний пристрій Veron VR-C15Q, 18 Вт, USB-A</name>
 <description><![CDATA[Мережевий зарядний пристрій Veron VR-C15Q для заряджання сумісних смартфонів та інших гаджетів від розетки. Потужність — 18 Вт. Роз’єми: USB-A.]]></description>
-<quantity_in_stock>176</quantity_in_stock>
+<quantity_in_stock>172</quantity_in_stock>
 <param name="Бренд">VERON</param>
 <param name="Кількість USB портів">2 USB</param>
 <param name="Зарядні пристрої">Home Chargers</param>
@@ -128666,7 +128538,7 @@
 <code>786389</code>
 <name>Магнітний зарядний пристрій Hoco CW59, для Apple Watch</name>
 <description><![CDATA[Магнітний зарядний пристрій Hoco CW59, для Apple Watch призначений для заряджання Apple Watch. Основні характеристики: • Тип: магнітний зарядний пристрій • Сумісність: Apple Watch • Потужність: 2,5 Вт • Підключення: магнітне / USB-C • Довжина кабелю: 1,2 м • Матеріал: алюмінієвий сплав]]></description>
-<quantity_in_stock>8</quantity_in_stock>
+<quantity_in_stock>18</quantity_in_stock>
 <param name="Марка">Apple</param>
 <param name="Бренд">Hoco</param>
 <param name="Зарядні пристрої">Бездротові</param>
@@ -129005,6 +128877,34 @@
 <param name="Опт від 10 шт">$3.68</param>
 <param name="Drop">$4.4</param>
 </offer>
+<offer id="ts000067120" available="true">
+<url>https://kmt5.com.ua/yusb-kabel-razem-55</url>
+<price>54</price>
+<vendorprice>35</vendorprice>
+<vendorpricedoll>0.77</vendorpricedoll>
+<rrcdoll>1.2</rrcdoll>
+<currencyId>UAH</currencyId>
+<categoryId>30757861</categoryId>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNWIvN2Mv0KYtMDAwMDY3MTIwXzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNmQvZWEv0KYtMDAwMDY3MTIwXzMuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvM2QvOWQv0KYtMDAwMDY3MTIwXzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYzkvOTUv0KYtMDAwMDY3MTIwXzQuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZmQvNjcv0KYtMDAwMDY3MTIwXzUuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZTYvOTYv0KYtMDAwMDY3MTIwXzYuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<vendor>Различные</vendor>
+<vendorCode>Ц-000067120</vendorCode>
+<code>707389</code>
+<name>Кабель живлення для роутера USB — DC 5.8mm — 5V — 12V</name>
+<description><![CDATA[Кабель живлення USB — DC для підключення сумісного роутера або мережевого обладнання до USB-джерела.]]></description>
+<quantity_in_stock>2999</quantity_in_stock>
+<param name="Бренд">Различные</param>
+<param name="Роз'єм підключення">Кабель живлення DC</param>
+<param name="Довжина кабелю">1m</param>
+<param name="Опт від 5 шт">$1.44</param>
+<param name="Опт від 7 шт">$1.41</param>
+<param name="Опт від 10 шт">$1.38</param>
+<param name="Drop">$0.83</param>
+</offer>
 <offer id="ts000073710" available="true">
 <url>https://kmt5.com.ua/router-power-cable-usb-to-dc-58mm-5v-to-9v</url>
 <price>54</price>
@@ -129020,11 +128920,32 @@
 <code>756272</code>
 <name>Кабель живлення для роутера USB — DC 5.8mm — 5V — 9V</name>
 <description><![CDATA[Кабель живлення USB — DC для підключення сумісного роутера або мережевого обладнання до USB-джерела.]]></description>
-<quantity_in_stock>11</quantity_in_stock>
+<quantity_in_stock>1011</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Роз'єм підключення">Кабель живлення DC</param>
 <param name="Довжина кабелю">1m</param>
 <param name="Drop">$0.83</param>
+</offer>
+<offer id="ts000083667" available="true">
+<url>https://kmt5.com.ua/male-to-male-21mm-x-55mm-plug-dc-power-adapter-cable</url>
+<price>25</price>
+<vendorprice>17</vendorprice>
+<vendorpricedoll>0.36</vendorpricedoll>
+<rrcdoll>0.56</rrcdoll>
+<currencyId>UAH</currencyId>
+<categoryId>30757861</categoryId>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvOGEvMjAv0KYtMDAwMDgzNjY3XzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvN2YvZmEv0KYtMDAwMDgzNjY3XzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<vendor>Различные</vendor>
+<vendorCode>Ц-000083667</vendorCode>
+<code>790973</code>
+<name>Перехідник штекер — штекер 2.1mm x 5.5mm Plug DC Power</name>
+<description><![CDATA[Компактний перехідник для з’єднання пристроїв та аксесуарів із зазначеними в назві інтерфейсами.]]></description>
+<quantity_in_stock>146</quantity_in_stock>
+<param name="Бренд">Различные</param>
+<param name="Роз'єм підключення">Кабель живлення DC</param>
+<param name="Довжина кабелю">0.2m</param>
+<param name="Drop">$0.39</param>
 </offer>
 <offer id="ts000079771" available="true">
 <url>https://kmt5.com.ua/usb-flash-drive-16gb-veron-usb-vega-seies-121</url>
@@ -129096,30 +129017,6 @@
 <param name="Опт від 7 шт">$19.45</param>
 <param name="Опт від 10 шт">$19.25</param>
 <param name="Drop">$21.84</param>
-</offer>
-<offer id="ts000079769" available="true">
-<url>https://kmt5.com.ua/usb-flash-drive-64gb-veron-30-usb-type-c-metal-seies-104</url>
-<price>750</price>
-<vendorprice>607</vendorprice>
-<vendorpricedoll>13.39</vendorpricedoll>
-<rrcdoll>16.56</rrcdoll>
-<currencyId>UAH</currencyId>
-<categoryId>41340662</categoryId>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZDQvODEv0KYtMDAwMDc5NzY5XzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMDMvZWMv0KYtMDAwMDc5NzY5XzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYzYvYjgv0KYtMDAwMDc5NzY5XzMuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<vendor>VERON</vendor>
-<vendorCode>Ц-000079769</vendorCode>
-<code>780055</code>
-<name>USB-флешнакопичувач Veron Metal Series 104, 64 ГБ, USB 3.0 + USB-C, металевий</name>
-<description><![CDATA[USB-флешнакопичувач Veron Metal Series 104 місткістю 64 ГБ призначений для зберігання та перенесення файлів. Підключення здійснюється через USB 3.0 + USB-C. Металевий корпус підвищує стійкість накопичувача до щоденного використання.]]></description>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Бренд">VERON</param>
-<param name="Накопичувачі інформації">USB-флеш-накопичувач</param>
-<param name="Опт від 5 шт">$12.87</param>
-<param name="Опт від 7 шт">$12.74</param>
-<param name="Опт від 10 шт">$12.61</param>
-<param name="Drop">$14.3</param>
 </offer>
 <offer id="ts000078862" available="true">
 <url>https://kmt5.com.ua/usb-flash-drive-16gb-veron-usb-metal-seies-105</url>
@@ -129631,7 +129528,7 @@
 <code>786890</code>
 <name>USB-хаб CUBE, USB-A → 4 × USB 3.0</name>
 <description><![CDATA[USB-хаб CUBE, USB-A → 4 × USB 3.0 розширює кількість доступних портів для підключення периферії та накопичувачів. Перед використанням варто перевірити сумісність роз’ємів із пристроєм.]]></description>
-<quantity_in_stock>12</quantity_in_stock>
+<quantity_in_stock>11</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Кількість USB портів">4 USB</param>
 <param name="Опт від 3 шт">$1.63</param>
@@ -129855,7 +129752,7 @@
 <code>791050</code>
 <name>USB-хаб Veron H4A, USB-A → 4 × USB-A</name>
 <description><![CDATA[1. Матеріал: Алюмінієвий сплав + плетений дріт 2. Розмір: 94,6 * 15 * 7,5 мм ± 0,5 мм; Вага: 44 г 3. Інтерфейс: USB до USB 2.0 * 4 4. Теоретична швидкість передачі: до 480 Мбіт/с 5. Розширте 4 USB-порти, які можна використовувати одночасно]]></description>
-<quantity_in_stock>144</quantity_in_stock>
+<quantity_in_stock>141</quantity_in_stock>
 <param name="Бренд">VERON</param>
 <param name="Кількість USB портів">4 USB</param>
 <param name="Опт від 3 шт">$3.28</param>
@@ -130303,7 +130200,7 @@
 <code>789039</code>
 <name>Ігрові напальчники для смартфона Hoco GA21</name>
 <description><![CDATA[Ігрові напальчники для смартфона Hoco GA21 допомагають точніше керувати грою на смартфоні та зменшують ковзання пальців під час тривалих сесій.]]></description>
-<quantity_in_stock>16</quantity_in_stock>
+<quantity_in_stock>15</quantity_in_stock>
 <param name="Опт від 3 шт">$0.74</param>
 <param name="Опт від 5 шт">$0.72</param>
 <param name="Опт від 7 шт">$0.71</param>
@@ -131119,7 +131016,7 @@
 <code>775069</code>
 <name>Адаптер HDMI → AV</name>
 <description><![CDATA[Адаптер HDMI → AV призначений для з’єднання пристроїв із відповідними інтерфейсами. Перед покупкою слід звірити типи штекерів і гнізд, зазначені в назві.]]></description>
-<quantity_in_stock>26</quantity_in_stock>
+<quantity_in_stock>25</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Комп'ютерні аксесуари">Перехідники</param>
 <param name="Опт від 3 шт">$3.12</param>
@@ -131233,7 +131130,7 @@
 <code>787795</code>
 <name>Адаптер USB-A (M) → USB-A (M)</name>
 <description><![CDATA[Адаптер USB-A (M) → USB-A (M) призначений для з’єднання пристроїв із відповідними інтерфейсами. Перед покупкою слід звірити типи штекерів і гнізд, зазначені в назві.]]></description>
-<quantity_in_stock>29</quantity_in_stock>
+<quantity_in_stock>28</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Комп'ютерні аксесуари">Перехідники</param>
 <param name="Опт від 3 шт">$0.31</param>
@@ -131408,7 +131305,7 @@
 <code>785841</code>
 <name>Адаптер USB-C — RJ45 — Hoco UA35</name>
 <description><![CDATA[Компактний перехідник для з’єднання пристроїв та аксесуарів із зазначеними в назві інтерфейсами.]]></description>
-<quantity_in_stock>81</quantity_in_stock>
+<quantity_in_stock>78</quantity_in_stock>
 <param name="Бренд">Hoco</param>
 <param name="Опт від 5 шт">$3.36</param>
 <param name="Опт від 7 шт">$3.29</param>
@@ -131483,7 +131380,7 @@
 <code>782955</code>
 <name>Адаптер USB-C, 100 Вт, DC with 10 adapters</name>
 <description><![CDATA[Перехідник USB-C на DC with 10 adapters, 100 Вт призначений для з’єднання сумісних пристроїв через зазначені типи роз’ємів.]]></description>
-<quantity_in_stock>66</quantity_in_stock>
+<quantity_in_stock>62</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Опт від 5 шт">$4.03</param>
 <param name="Опт від 7 шт">$3.95</param>
@@ -131569,7 +131466,7 @@
 <code>785996</code>
 <name>Адаптер USB-C, DC7450DELL(7406)</name>
 <description><![CDATA[Перехідник USB-C на DC7450DELL(7406) призначений для з’єднання сумісних пристроїв через зазначені типи роз’ємів.]]></description>
-<quantity_in_stock>19</quantity_in_stock>
+<quantity_in_stock>3</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Опт від 5 шт">$1.82</param>
 <param name="Опт від 7 шт">$1.79</param>
@@ -131965,7 +131862,7 @@
 <code>710408</code>
 <name>Блок живлення для Wi-Fi-роутера, 9 В / 2 А</name>
 <description><![CDATA[Блок живлення для Wi-Fi-роутера, 9 В / 2 А призначений для створення бездротової мережі та підключення сумісних пристроїв до інтернету. Основні стандарти й діапазони наведені в назві.]]></description>
-<quantity_in_stock>7</quantity_in_stock>
+<quantity_in_stock>6</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Мережеве обладнання">Зарядні пристрої для роутерів</param>
 <param name="Опт від 3 шт">$1.7</param>
@@ -132093,7 +131990,7 @@
 <code>749433</code>
 <name>Дротові навушники Hoco W21, повнорозмірні, 3.5 мм, з мікрофоном — Black</name>
 <description><![CDATA[Дротові навушники Hoco W21, повнорозмірні, 3.5 мм, з мікрофоном призначені для прослуховування музики та телефонних розмов. Дротове підключення забезпечує стабільну передачу звуку без потреби заряджати навушники. Вбудований у кабель мікрофон дає змогу відповідати на дзвінки. Основні характеристики: тип навушників — накладні; мікрофон — вбудований; роз’єм — AUX; діапазон частот — 20 – 20000; матеріал — пластик soft touch; опір — 32; динамік — 40 мм; довжина кабелю — 1.2.]]></description>
-<quantity_in_stock>10</quantity_in_stock>
+<quantity_in_stock>9</quantity_in_stock>
 <param name="Бренд">Hoco</param>
 <param name="Опт від 2 шт">$5.28</param>
 <param name="Опт від 3 шт">$5.17</param>
@@ -132526,7 +132423,7 @@
 <code>788847</code>
 <name>Захисна накладка на клавіатуру Silicon Air M1 EU, українська, російська та англійська розкладки</name>
 <description><![CDATA[Захисна накладка на клавіатуру Silicon Air M1 EU, українська, російська та англійська розкладки захищає клавіші від пилу, вологи та повсякденних забруднень. Перед покупкою потрібно звірити модель і діагональ пристрою.]]></description>
-<quantity_in_stock>17</quantity_in_stock>
+<quantity_in_stock>16</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Опт від 3 шт">$1.06</param>
 <param name="Опт від 5 шт">$1.03</param>
@@ -132568,7 +132465,7 @@
 <code>788848</code>
 <name>Захисна накладка на клавіатуру Silicon Air M2 EU, українська, російська та англійська розкладки</name>
 <description><![CDATA[Захисна накладка на клавіатуру Silicon Air M2 EU, українська, російська та англійська розкладки захищає клавіші від пилу, вологи та повсякденних забруднень. Перед покупкою потрібно звірити модель і діагональ пристрою.]]></description>
-<quantity_in_stock>23</quantity_in_stock>
+<quantity_in_stock>20</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Опт від 3 шт">$0.95</param>
 <param name="Опт від 5 шт">$0.93</param>
@@ -132786,7 +132683,7 @@
 <code>790977</code>
 <name>Кабель 1 м гніздо — штекер 5,5×2,1 мм DC</name>
 <description><![CDATA[Кабель для заряджання та підключення сумісних пристроїв.]]></description>
-<quantity_in_stock>121</quantity_in_stock>
+<quantity_in_stock>106</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Роз'єм підключення">Кабель живлення DC</param>
 <param name="Довжина кабелю">1m</param>
@@ -132810,7 +132707,7 @@
 <code>790978</code>
 <name>Кабель 2 м гніздо — штекер 5,5×2,1 мм DC</name>
 <description><![CDATA[Кабель для заряджання та підключення сумісних пристроїв.]]></description>
-<quantity_in_stock>141</quantity_in_stock>
+<quantity_in_stock>129</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Роз'єм підключення">Кабель живлення DC</param>
 <param name="Довжина кабелю">1m</param>
@@ -132834,7 +132731,7 @@
 <code>790979</code>
 <name>Кабель 3 м гніздо — штекер 5,5×2,1 мм DC</name>
 <description><![CDATA[Кабель для заряджання та підключення сумісних пристроїв.]]></description>
-<quantity_in_stock>49</quantity_in_stock>
+<quantity_in_stock>44</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Роз'єм підключення">Кабель живлення DC</param>
 <param name="Довжина кабелю">1m</param>
@@ -132929,7 +132826,7 @@
 <code>755838</code>
 <name>Кабель живлення для роутера USB — DC 5.8mm — 5V — 5V</name>
 <description><![CDATA[Кабель живлення USB — DC для підключення сумісного роутера або мережевого обладнання до USB-джерела.]]></description>
-<quantity_in_stock>56</quantity_in_stock>
+<quantity_in_stock>51</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Роз'єм підключення">Кабель живлення DC</param>
 <param name="Довжина кабелю">1m</param>
@@ -132953,7 +132850,7 @@
 <code>790974</code>
 <name>Кабель питания DC — 2xDC штекер-штекер 5,5x2,1 мм</name>
 <description><![CDATA[Кабель для заряджання та підключення сумісних пристроїв.]]></description>
-<quantity_in_stock>294</quantity_in_stock>
+<quantity_in_stock>293</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Роз'єм підключення">Кабель живлення DC</param>
 <param name="Довжина кабелю">1m</param>
@@ -133001,7 +132898,7 @@
 <code>790975</code>
 <name>Кабель-розгалужувач живлення 1 гніздо — 2 штекер 5,5×2,1 мм DC</name>
 <description><![CDATA[Кабель-розгалужувач DC для підключення кількох сумісних пристроїв до одного джерела живлення.]]></description>
-<quantity_in_stock>134</quantity_in_stock>
+<quantity_in_stock>126</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Роз'єм підключення">Кабель живлення DC</param>
 <param name="Довжина кабелю">1m</param>
@@ -133155,7 +133052,7 @@
 <code>786381</code>
 <name>Кардридер Hoco HB45 Spirit, USB-A + USB-C, USB 2.0, 2 в 1</name>
 <description><![CDATA[Кардридер Hoco HB45 Spirit, USB-A + USB-C, USB 2.0, 2 в 1 призначений для читання та передавання даних із сумісних карт пам’яті. Компактний формат зручний для роботи з файлами на комп’ютері, планшеті або смартфоні.]]></description>
-<quantity_in_stock>30</quantity_in_stock>
+<quantity_in_stock>10</quantity_in_stock>
 <param name="Бренд">Hoco</param>
 <param name="Опт від 3 шт">$1.42</param>
 <param name="Опт від 5 шт">$1.39</param>
@@ -133246,7 +133143,7 @@
 <code>778361</code>
 <name>Карта пам’яті Veron microSDHC, 32 ГБ, UHS-I, клас 10, з адаптером</name>
 <description><![CDATA[Карта пам’яті Veron microSDHC місткістю 32 ГБ призначена для зберігання фото, відео та інших файлів у сумісних пристроях. Комплектний адаптер дає змогу використовувати карту в повнорозмірному SD-слоті.]]></description>
-<quantity_in_stock>56</quantity_in_stock>
+<quantity_in_stock>55</quantity_in_stock>
 <param name="Бренд">VERON</param>
 <param name="Накопичувачі інформації">Карта пам'яті</param>
 <param name="Опт від 5 шт">$7.13</param>
@@ -133837,7 +133734,7 @@
 <code>778651</code>
 <name>Мікрофон для ПК Mico</name>
 <description><![CDATA[Мікрофон для ПК Mico призначений для голосового спілкування, онлайн-навчання, запису та трансляцій на комп’ютері.]]></description>
-<quantity_in_stock>76</quantity_in_stock>
+<quantity_in_stock>75</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Аудіо товари">Мікрофон для ПК</param>
 <param name="Опт від 2 шт">$0.53</param>
@@ -133907,7 +133804,7 @@
 <code>700307</code>
 <name>Мережевий кабель живлення для ноутбука, 3-pin</name>
 <description><![CDATA[Мережевий кабель живлення для ноутбука, 3-pin призначений для підключення сумісної техніки до електромережі. Має щільну ізоляцію та відповідний роз’єм живлення.]]></description>
-<quantity_in_stock>47</quantity_in_stock>
+<quantity_in_stock>42</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Комп'ютерні аксесуари">Кабелі</param>
 <param name="Опт від 3 шт">$0.72</param>
@@ -133930,7 +133827,7 @@
 <code>716793</code>
 <name>Мережевий конектор RJ45</name>
 <description><![CDATA[Мережевий конектор RJ45 використовується для підключення або організації дротової локальної мережі. Конфігурація роз’ємів зазначена в назві товару.]]></description>
-<quantity_in_stock>331</quantity_in_stock>
+<quantity_in_stock>332</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Опт від 3 шт">$0.07</param>
 <param name="Опт від 5 шт">$0.07</param>
@@ -134520,12 +134417,41 @@
 <code>788381</code>
 <name>Портативна Bluetooth-колонка Earldom ET-A37</name>
 <description><![CDATA[Портативна Bluetooth-колонка Earldom ET-A37 призначена для бездротового відтворення музики зі смартфона, планшета або іншого Bluetooth-пристрою. Портативне виконання зручне для використання вдома, у поїздках і на відпочинку.]]></description>
-<quantity_in_stock>4</quantity_in_stock>
+<quantity_in_stock>6</quantity_in_stock>
 <param name="Бренд">Earldom</param>
 <param name="Опт від 2 шт">$15.84</param>
 <param name="Опт від 3 шт">$15.51</param>
 <param name="Опт від 5 шт">$15.18</param>
 <param name="Drop">$18.15</param>
+</offer>
+<offer id="ts000083409" available="true">
+<url>https://kmt5.com.ua/portativna-kolonka-earldom-eta40</url>
+<price>2500</price>
+<vendorprice>2193</vendorprice>
+<vendorpricedoll>48.41</vendorpricedoll>
+<rrcdoll>55.19</rrcdoll>
+<currencyId>UAH</currencyId>
+<categoryId>31204796</categoryId>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYzMvMzcv0KYtMDAwMDgzNDA5XzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZTIvNDAv0KYtMDAwMDgzNDA5XzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZWQvMDIv0KYtMDAwMDgzNDA5XzMuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvODIvYTMv0KYtMDAwMDgzNDA5XzQuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvN2EvNDEv0KYtMDAwMDgzNDA5XzUuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvM2UvOTQv0KYtMDAwMDgzNDA5XzYuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYTkvNGYv0KYtMDAwMDgzNDA5XzcuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYWEvZTkv0KYtMDAwMDgzNDA5XzguanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNjMvMjkv0KYtMDAwMDgzNDA5XzkuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<vendor>Все</vendor>
+<vendorCode>Ц-000083409</vendorCode>
+<code>790625</code>
+<name>Портативна Bluetooth-колонка Earldom ET-A40</name>
+<description><![CDATA[Портативна Bluetooth-колонка Earldom ET-A40 призначена для бездротового відтворення музики зі смартфона, планшета або іншого Bluetooth-пристрою. Портативне виконання зручне для використання вдома, у поїздках і на відпочинку.]]></description>
+<quantity_in_stock>1</quantity_in_stock>
+<param name="Бренд">Earldom</param>
+<param name="Опт від 2 шт">$45.12</param>
+<param name="Опт від 3 шт">$44.18</param>
+<param name="Опт від 5 шт">$43.24</param>
+<param name="Drop">$51.7</param>
 </offer>
 <offer id="ts000082329" available="true">
 <url>https://kmt5.com.ua/portativna-kolonka-earldom-eta41</url>
@@ -134739,7 +134665,7 @@
 <code>756395</code>
 <name>Портативна Bluetooth-колонка Hoco HC16 Vocal sports — Black</name>
 <description><![CDATA[Портативна Bluetooth-колонка Hoco HC16 Vocal sports призначена для бездротового відтворення музики зі смартфона, планшета або іншого Bluetooth-пристрою. Портативне виконання зручне для використання вдома, у поїздках і на відпочинку.]]></description>
-<quantity_in_stock>2</quantity_in_stock>
+<quantity_in_stock>1</quantity_in_stock>
 <param name="Бренд">Hoco</param>
 <param name="Опт від 2 шт">$8.54</param>
 <param name="Опт від 3 шт">$8.37</param>
@@ -135123,7 +135049,7 @@
 <code>787552</code>
 <name>Стилус Hoco GM114 Smart, для iPad 2018+, Type-C, магнітне кріплення, активний</name>
 <description><![CDATA[1. Матеріал: алюмінієвий сплав + POM + електронні компоненти 2. Процес: фарба для запікання 3. Розмір: 165 * 9 мм; Вага: 14 г 4. Ємність акумулятора: 130 мАг; Час заряджання: 30 хвилин; Час використання: 11-14 годин 5. Спеціально для iPad, підходить для версій після 2018 року]]></description>
-<quantity_in_stock>40</quantity_in_stock>
+<quantity_in_stock>39</quantity_in_stock>
 <param name="Опт від 3 шт">$4.7</param>
 <param name="Опт від 5 шт">$4.61</param>
 <param name="Опт від 7 шт">$4.51</param>
@@ -135153,30 +135079,6 @@
 <param name="Опт від 5 шт">$10.81</param>
 <param name="Опт від 7 шт">$10.58</param>
 <param name="Drop">$12.65</param>
-</offer>
-<offer id="ts000081383" available="true">
-<url>https://kmt5.com.ua/stylus-pen-wiwu-e-a02</url>
-<price>680</price>
-<vendorprice>392</vendorprice>
-<vendorpricedoll>8.65</vendorpricedoll>
-<rrcdoll>15.01</rrcdoll>
-<currencyId>UAH</currencyId>
-<categoryId>8698087</categoryId>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNGQvNTYv0KYtMDAwMDgxMzgzXzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNDgvZTQv0KYtMDAwMDgxMzgzXzQuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMDAvZTUv0KYtMDAwMDgxMzgzXzMuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMzIvNGYv0KYtMDAwMDgxMzgzXzUuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNWIvOTMv0KYtMDAwMDgxMzgzXzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<vendor>Все</vendor>
-<vendorCode>Ц-000081383</vendorCode>
-<code>786934</code>
-<name>Стилус WiWU Pencil E A02, для iPad 2018+, USB-C, Palm Rejection, магнітне кріплення, активний</name>
-<description><![CDATA[Активний стилус WiWU Pencil E A02 сумісний з моделями iPad 2018 року та новішими. Підходить для письма, нотаток і малювання, підтримує Palm Rejection для захисту від випадкових дотиків долоні та має магнітне кріплення до корпусу планшета. Корпус виготовлений з алюмінієвого сплаву, у комплекті передбачений змінний наконечник. Акумулятор місткістю 130 мА·год заряджається через USB Type-C приблизно за 2 години та забезпечує до 8–10 годин роботи.]]></description>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Опт від 3 шт">$8.06</param>
-<param name="Опт від 5 шт">$7.9</param>
-<param name="Опт від 7 шт">$7.73</param>
-<param name="Drop">$9.24</param>
 </offer>
 <offer id="ts000075960" available="true">
 <url>https://kmt5.com.ua/stylus-pen-wiwu-l</url>
@@ -135234,7 +135136,7 @@
 <code>775036</code>
 <name>Термопаста Halnziye HY410</name>
 <description><![CDATA[Термопаста Halnziye HY410 використовується для покращення теплопередачі між процесором або іншим компонентом і системою охолодження. Формат та маса вказані в назві товару.]]></description>
-<quantity_in_stock>23</quantity_in_stock>
+<quantity_in_stock>22</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Опт від 3 шт">$0.5</param>
 <param name="Опт від 5 шт">$0.49</param>
@@ -135920,7 +135822,7 @@
 <code>790232</code>
 <name>LED-відеосвітло Jmary MJ-25, ручна світлова панель RGB, 37 см</name>
 <description><![CDATA[LED-відеосвітло для фото- й відеозйомки, стримів та предметного контенту; підходить як основне або заповнювальне джерело світла. Ключові характеристики: потужність 25 Вт, RGB, розмір 37 см, пульт ДК.]]></description>
-<quantity_in_stock>16</quantity_in_stock>
+<quantity_in_stock>15</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Опт від 2 шт">$6.24</param>
 <param name="Опт від 3 шт">$6.11</param>
@@ -136172,7 +136074,7 @@
 <code>786421</code>
 <name>LED-відеосвітло Pro 600, панельне світло, 2 акумулятор(4400 мА·год), зарядний пристрій, сумка I</name>
 <description><![CDATA[LED-відеосвітло для фото- й відеозйомки, стримів та предметного контенту; підходить як основне або заповнювальне джерело світла. Ключові характеристики: акумулятор 4400 мА·год.]]></description>
-<quantity_in_stock>8</quantity_in_stock>
+<quantity_in_stock>7</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Опт від 2 шт">$28.61</param>
 <param name="Опт від 3 шт">$28.01</param>
@@ -136227,7 +136129,7 @@
 <code>786423</code>
 <name>LED-відеосвітло Pro 800, панельне світло, 2 акумулятор(4400 мА·год), зарядний пристрій, сумка I</name>
 <description><![CDATA[LED-відеосвітло для фото- й відеозйомки, стримів та предметного контенту; підходить як основне або заповнювальне джерело світла. Ключові характеристики: акумулятор 4400 мА·год.]]></description>
-<quantity_in_stock>3</quantity_in_stock>
+<quantity_in_stock>2</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Опт від 2 шт">$36.48</param>
 <param name="Опт від 3 шт">$35.72</param>
@@ -137595,7 +137497,7 @@
 <code>779394</code>
 <name>Бездротовий мікрофон для телефона BOYA BY-V2</name>
 <description><![CDATA[Бездротовий мікрофон для телефона BOYA BY-V2 призначений для запису голосу на сумісний смартфон без довгих кабелів. Приймач підключається через відповідний роз’єм; формат зручний для відео, інтерв’ю та мобільних трансляцій.]]></description>
-<quantity_in_stock>13</quantity_in_stock>
+<quantity_in_stock>12</quantity_in_stock>
 <param name="Бренд">BOYA</param>
 <param name="Опт від 2 шт">$32.16</param>
 <param name="Опт від 3 шт">$31.49</param>
@@ -137620,7 +137522,7 @@
 <code>779396</code>
 <name>Бездротовий мікрофон для телефона BOYA BY-V20</name>
 <description><![CDATA[Бездротовий мікрофон для телефона BOYA BY-V20 призначений для запису та передавання голосу.]]></description>
-<quantity_in_stock>20</quantity_in_stock>
+<quantity_in_stock>19</quantity_in_stock>
 <param name="Бренд">BOYA</param>
 <param name="Опт від 2 шт">$31.87</param>
 <param name="Опт від 3 шт">$31.21</param>
@@ -138589,7 +138491,7 @@
 <code>788108</code>
 <name>Журавль + шарнирное кріплення + тримач для телефона</name>
 <description><![CDATA[Тримач або кріплення для фото- та відеообладнання, яке допомагає надійно зафіксувати смартфон, камеру, лампу чи аксесуар. Модель/виконання: Журавель + Шарнірне кріплення + тримач для смартфона.]]></description>
-<quantity_in_stock>51</quantity_in_stock>
+<quantity_in_stock>49</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Опт від 2 шт">$2.59</param>
 <param name="Опт від 3 шт">$2.54</param>
@@ -138795,7 +138697,7 @@
 <code>771012</code>
 <name>Кільцева LED-лампа Earldom ET-ZP22, 16 см, 6″ + штатив Tripod (0,9 м) з тримачем + пульт ДК</name>
 <description><![CDATA[Кільцева LED-лампа для фото, відео, б’юті-процедур і створення контенту; дає рівномірне фронтальне освітлення та допомагає зменшити різкі тіні. Ключові характеристики: висота/довжина до 0,9 м, діаметр 16 см, пульт ДК.]]></description>
-<quantity_in_stock>3</quantity_in_stock>
+<quantity_in_stock>2</quantity_in_stock>
 <param name="Бренд">Earldom</param>
 <param name="Кнопки керування">Дистанційний пульт</param>
 <param name="Особливості">З пультом</param>
@@ -138855,7 +138757,7 @@
 <code>770488</code>
 <name>Кільцева LED-лампа F-539A, 26 см, 10″, 96 шт., 3300 K-6000 K + штатив  з тримачем</name>
 <description><![CDATA[Кільцева LED-лампа для фото, відео, б’юті-процедур і створення контенту; дає рівномірне фронтальне освітлення та допомагає зменшити різкі тіні. Ключові характеристики: колірна температура 3300–6000 K, 96 LED, діаметр 26 см, сенсорне керування.]]></description>
-<quantity_in_stock>3</quantity_in_stock>
+<quantity_in_stock>2</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Кнопки керування">Дистанційний пульт</param>
 <param name="Опт від 2 шт">$14.3</param>
@@ -139610,7 +139512,7 @@
 <code>778453</code>
 <name>Лампа RGB LED CS-2600, з можливістю зміни кольорів, з дистанційним керуванням, кругла</name>
 <description><![CDATA[Кільцева LED-лампа для фото, відео, б’юті-процедур і створення контенту; дає рівномірне фронтальне освітлення та допомагає зменшити різкі тіні. Ключові характеристики: RGB.]]></description>
-<quantity_in_stock>41</quantity_in_stock>
+<quantity_in_stock>40</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Особливості">RGB Color</param>
 <param name="Опт від 2 шт">$9.12</param>
@@ -141034,7 +140936,7 @@
 <code>791151</code>
 <name>Монопод Tripod P61Q, Bluetooth-кнопка, Ring світло, 2,05 м</name>
 <description><![CDATA[Кільцева LED-лампа для фото, відео, б’юті-процедур і створення контенту; дає рівномірне фронтальне освітлення та допомагає зменшити різкі тіні. Ключові характеристики: LED-підсвічування, висота/довжина до 2,05 м, Bluetooth, металева конструкція.]]></description>
-<quantity_in_stock>7</quantity_in_stock>
+<quantity_in_stock>6</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Особливості">З пультом</param>
 <param name="Студійне обладнання">Монопод Трипод</param>
@@ -141149,7 +141051,7 @@
 <code>778482</code>
 <name>Монопод Tripod Q03, 1,03 м</name>
 <description><![CDATA[Монопод-трипод для смартфона, зручний для селфі, відео, стримів і групових кадрів; може використовуватися як ручний монопод або підставка. Ключові характеристики: висота/довжина до 1,03 м.]]></description>
-<quantity_in_stock>13</quantity_in_stock>
+<quantity_in_stock>12</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Студійне обладнання">Монопод Трипод</param>
 <param name="Опт від 2 шт">$3.98</param>
@@ -141832,7 +141734,7 @@
 <code>786353</code>
 <name>Накамерне LED-відеосвітло D12S</name>
 <description><![CDATA[Компактне селфі/накамерне LED-світло для підсвічування обличчя та об’єктів під час фото, відео, стримів і мобільної зйомки. Ключові характеристики: колірна температура 2500–9000 K, RGB, акумулятор 2000 мА·год.]]></description>
-<quantity_in_stock>11</quantity_in_stock>
+<quantity_in_stock>9</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Матеріал">N/A</param>
 <param name="Вихідна потужність (W)">6W</param>
@@ -142705,7 +142607,7 @@
 <code>789462</code>
 <name>Рефлектор 5в1, відбивач світла для фото відеозйомки, 80 см</name>
 <description><![CDATA[Фото-рефлектор для керування природним або студійним світлом: допомагає підсвітити тіні, вирівняти контраст і сформувати потрібний світловий малюнок. Ключові характеристики: розмір 80 см, 5 в 1.]]></description>
-<quantity_in_stock>9</quantity_in_stock>
+<quantity_in_stock>8</quantity_in_stock>
 <param name="Опт від 2 шт">$9.31</param>
 <param name="Опт від 3 шт">$9.12</param>
 <param name="Опт від 5 шт">$8.92</param>
@@ -144464,7 +144366,7 @@
 <code>771379</code>
 <name>Універсальний тримач-затискач PH-16</name>
 <description><![CDATA[Тримач або кріплення для фото- та відеообладнання, яке допомагає надійно зафіксувати смартфон, камеру, лампу чи аксесуар. Модель/виконання: PH-16.]]></description>
-<quantity_in_stock>48</quantity_in_stock>
+<quantity_in_stock>47</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Опт від 2 шт">$1.06</param>
 <param name="Опт від 3 шт">$1.03</param>
@@ -144846,7 +144748,7 @@
 <code>700926</code>
 <name>Штатив Tripod 3110, багатофункціональний, 1,02 м</name>
 <description><![CDATA[Штатив для встановлення фото- та відеообладнання, ламп або аксесуарів; дає змогу зручно виставити потрібну висоту та положення. Ключові характеристики: висота/довжина до 1,02 м.]]></description>
-<quantity_in_stock>110</quantity_in_stock>
+<quantity_in_stock>105</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Студійне обладнання">Трипод штатив</param>
 <param name="Максимальна висота">1.02m</param>
@@ -144925,7 +144827,7 @@
 <code>786850</code>
 <name>Штатив Tripod A1588, багатофункціональний, 2,10 м, ¼</name>
 <description><![CDATA[Штатив для встановлення фото- та відеообладнання, ламп або аксесуарів; дає змогу зручно виставити потрібну висоту та положення. Ключові характеристики: висота/довжина до 2,1 м, пульт ДК, Bluetooth, різьба 1/4″.]]></description>
-<quantity_in_stock>20</quantity_in_stock>
+<quantity_in_stock>19</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Студійне обладнання">Трипод штатив</param>
 <param name="Максимальна висота">2.10m</param>
@@ -144950,7 +144852,7 @@
 <code>748057</code>
 <name>Штатив Tripod BS42, багатофункціональний, 2,10 м, ¼</name>
 <description><![CDATA[Штатив для встановлення фото- та відеообладнання, ламп або аксесуарів; дає змогу зручно виставити потрібну висоту та положення. Ключові характеристики: висота/довжина до 2,1 м, різьба 1/4″.]]></description>
-<quantity_in_stock>132</quantity_in_stock>
+<quantity_in_stock>130</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Студійне обладнання">Трипод штатив</param>
 <param name="Максимальна висота">2.10m</param>
@@ -145352,34 +145254,6 @@
 <param name="Опт від 3 шт">$2.07</param>
 <param name="Опт від 5 шт">$2.02</param>
 <param name="Drop">$2.42</param>
-</offer>
-<offer id="ts000077510" available="true">
-<url>https://kmt5.com.ua/shtativ-210-sm-veron-st2100-s-krepleniem-14-dlya-led-lampyikameryifotoapparatagopro</url>
-<price>391</price>
-<vendorprice>290</vendorprice>
-<vendorpricedoll>6.39</vendorpricedoll>
-<rrcdoll>8.63</rrcdoll>
-<currencyId>UAH</currencyId>
-<categoryId>29251914</categoryId>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZDQvNjMv0KYtMDAwMDc3NTEwXzQuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZjYvMDMv0KYtMDAwMDc3NTEwXzcuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMjEvOGQv0KYtMDAwMDc3NTEwXzguanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvODkvZDkv0KYtMDAwMDc3NTEwXzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNjkvZGYv0KYtMDAwMDc3NTEwXzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNWYvODEv0KYtMDAwMDc3NTEwXzMuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<vendor>Все</vendor>
-<vendorCode>Ц-000077510</vendorCode>
-<code>775025</code>
-<name>Штатив Tripod Veron CT2100, посилений 1000 g., багатофункціональний, 2,10 м, ¼</name>
-<description><![CDATA[Штатив для встановлення фото- та відеообладнання, ламп або аксесуарів; дає змогу зручно виставити потрібну висоту та положення. Ключові характеристики: висота/довжина до 2,1 м, розмір 210 см, різьба 1/4″.]]></description>
-<quantity_in_stock>40</quantity_in_stock>
-<param name="Бренд">VERON</param>
-<param name="Студійне обладнання">Трипод штатив</param>
-<param name="Максимальна висота">2.10m</param>
-<param name="Опт від 2 шт">$5.95</param>
-<param name="Опт від 3 шт">$5.83</param>
-<param name="Опт від 5 шт">$5.7</param>
-<param name="Drop">$6.82</param>
 </offer>
 <offer id="ts000075875" available="true">
 <url>https://kmt5.com.ua/shtativ-tripod-21m-veron-ts04-pro</url>
@@ -146094,7 +145968,7 @@
 <code>747271</code>
 <name>Бездротові Bluetooth-навушники Celebrat A19 — Red</name>
 <description><![CDATA[Бездротові Bluetooth-навушники Celebrat A19 призначені для прослуховування музики та дзвінків без дротів. Підключення через Bluetooth забезпечує сумісність зі смартфонами, планшетами та іншими аудіопристроями. Основні характеристики: чутливість — 100 дБ ±3 дБ; діапазон частот — 9 Гц - 23 кГц; опір — 10 Ом.]]></description>
-<quantity_in_stock>5</quantity_in_stock>
+<quantity_in_stock>4</quantity_in_stock>
 <param name="Бренд">Celebrat</param>
 <param name="Аудіо товари">Навушники Bluetooth</param>
 <param name="Опт від 2 шт">$4.99</param>
@@ -146868,7 +146742,7 @@
 <code>781925</code>
 <name>Бездротові Bluetooth-навушники Hoco W55, накладні — Green</name>
 <description><![CDATA[Бездротові Bluetooth-навушники Hoco W55, накладні призначені для прослуховування музики та дзвінків без дротів. Підключення через Bluetooth забезпечує сумісність зі смартфонами, планшетами та іншими аудіопристроями. Основні характеристики: Bluetooth — JL JL7006F4; акумулятор — 800 мА·год.]]></description>
-<quantity_in_stock>3</quantity_in_stock>
+<quantity_in_stock>2</quantity_in_stock>
 <param name="Бренд">Hoco</param>
 <param name="Аудіо товари">Навушники Bluetooth</param>
 <param name="Опт від 2 шт">$11.04</param>
@@ -147537,7 +147411,7 @@
 <code>771791</code>
 <name>Бездротові Bluetooth-навушники Yison E19 — Black</name>
 <description><![CDATA[Бездротові Bluetooth-навушники Yison E19 призначені для прослуховування музики та дзвінків без дротів. Підключення через Bluetooth забезпечує сумісність зі смартфонами, планшетами та іншими аудіопристроями.]]></description>
-<quantity_in_stock>8</quantity_in_stock>
+<quantity_in_stock>7</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Аудіо товари">Навушники Bluetooth</param>
 <param name="Опт від 2 шт">$4.32</param>
@@ -148065,30 +147939,6 @@
 <param name="Опт від 5 шт">$10.58</param>
 <param name="Drop">$12.43</param>
 </offer>
-<offer id="ts000080731" available="true">
-<url>https://kmt5.com.ua/bluetooth-garntura-tws-hoco-ew81</url>
-<price>780</price>
-<vendorprice>476</vendorprice>
-<vendorpricedoll>10.51</vendorpricedoll>
-<rrcdoll>17.22</rrcdoll>
-<currencyId>UAH</currencyId>
-<categoryId>54581499</categoryId>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvM2UvMTkv0KYtMDAwMDgwNzMxXzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNjYvZDYv0KYtMDAwMDgwNzMxXzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvN2QvNjYv0KYtMDAwMDgwNzMxXzMuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYTkvYWIv0KYtMDAwMDgwNzMxXzQuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<vendor>Все</vendor>
-<vendorCode>Ц-000080731</vendorCode>
-<code>785853</code>
-<name>Бездротові TWS-навушники Hoco EW81</name>
-<description><![CDATA[Особливості та переваги Інтелектуальний сенсорний екран Навушники оснащені LED сенсорним екраном, який відображає точну інформацію про поточний заряд і дозволяє зручно керувати багатьма функціями прямо із зарядного кейсу. Тривала автономність Вбудований акумулятор із ємністю 30 mAh забезпечує до 4 годин роботи без підзарядки, а зарядний кейс може збільшити цей час. Легкість та компактність Вага всього 50 г і компактні розміри (54.5×46.5×23 мм) роблять ці навушники зручними для повсякденного використання та комфортного носіння у будь-якому місці. Технічні характеристики Bluetooth версія: 5.4 Чіп: JL AC6983D4 Ємність акумулятора зарядного кейсу: 300 mAh Ємність акумулятора навушників: 30 mAh Час роботи без підзарядки: до 4 годин Матеріал: ABS-пластик Розмір навушників: 54.5×46.5×23 мм Вага навушників: 50 г Комплектація Бездротові навушники HOCO EW81 Зарядний кейс Кабель для заряджання Інструкція Упаковка]]></description>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Бренд">Hoco</param>
-<param name="Опт від 2 шт">$9.79</param>
-<param name="Опт від 3 шт">$9.59</param>
-<param name="Опт від 5 шт">$9.38</param>
-<param name="Drop">$11.22</param>
-</offer>
 <offer id="ts000080730" available="true">
 <url>https://kmt5.com.ua/bluetooth-garntura-tws-hoco-ew82</url>
 <price>700</price>
@@ -148419,7 +148269,7 @@
 <code>788526</code>
 <name>Бездротові TWS-навушники WiWU T33 — Black</name>
 <description><![CDATA[Модель: T33 ANC Pro Колір: Чорний Рівень водонепроникності: IPX4 Версія Bluetooth: V5.4 Bluetooth-рішення: Zhuhai JL Чіп Bluetooth: JL7016G8 Ефективна відстань Bluetooth ≥10 метрів Час відтворення музики: 8 годин (гучність за замовчуванням) Час розмови: 57,5 годин (гучність за замовчуванням) Час відтворення музики з ANC: 4,5 години (гучність за замовчуванням) Акумулятор зарядного пристрою: акумулятор зарядного пристрою Розмір: 701535, полімерний акумулятор 3,7 В, ємність 400 мАг Розмір: 501012, полімерний акумулятор швидкої зарядки 3,7 В /3C, ємність 40 мАг]]></description>
-<quantity_in_stock>4</quantity_in_stock>
+<quantity_in_stock>3</quantity_in_stock>
 <param name="Бренд">Wiwu</param>
 <param name="Опт від 2 шт">$14.98</param>
 <param name="Опт від 3 шт">$14.66</param>
@@ -148479,35 +148329,6 @@
 <param name="Опт від 3 шт">$79.9</param>
 <param name="Опт від 5 шт">$78.2</param>
 <param name="Drop">$93.5</param>
-</offer>
-<offer id="ts000082666" available="true">
-<url>https://kmt5.com.ua/besprovodnoy-mikrofon-dlya-telefona-boya-mini15</url>
-<price>2450</price>
-<vendorprice>1960</vendorprice>
-<vendorpricedoll>43.26</vendorpricedoll>
-<rrcdoll>54.08</rrcdoll>
-<currencyId>UAH</currencyId>
-<categoryId>89410283</categoryId>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZTIvMzcv0KYtMDAwMDgyNjY2XzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYjMvZTMv0KYtMDAwMDgyNjY2XzMuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNzcvOTQv0KYtMDAwMDgyNjY2XzQuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNjgvZmEv0KYtMDAwMDgyNjY2XzUuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvOTYvZDQv0KYtMDAwMDgyNjY2XzYuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMWEvMmYv0KYtMDAwMDgyNjY2XzcuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMjgvYzcv0KYtMDAwMDgyNjY2XzguanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNzIvNTUv0KYtMDAwMDgyNjY2XzkuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNjkvZDkv0KYtMDAwMDgyNjY2XzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<vendor>Все</vendor>
-<vendorCode>Ц-000082666</vendorCode>
-<code>789004</code>
-<name>Бездротовий мікрофон для телефона BOYA Mini-15</name>
-<description><![CDATA[Бездротовий мікрофон для телефона BOYA Mini-15 призначений для запису та передавання голосу.]]></description>
-<quantity_in_stock>3</quantity_in_stock>
-<param name="Бренд">BOYA</param>
-<param name="Опт від 2 шт">$40.32</param>
-<param name="Опт від 3 шт">$39.48</param>
-<param name="Опт від 5 шт">$38.64</param>
-<param name="Drop">$46.2</param>
 </offer>
 <offer id="ts000082665" available="true">
 <url>https://kmt5.com.ua/besprovodnoy-mikrofon-dlya-telefona-boya-mini18</url>
@@ -148768,7 +148589,7 @@
 <code>791323</code>
 <name>Дротові навушники Hoco M119A, Type-C, з мікрофоном</name>
 <description><![CDATA[Дротові навушники Hoco M119A для прослуховування аудіо на сумісних пристроях. Підключаються через Type-C. Вбудований мікрофон підходить для голосового спілкування та дзвінків.]]></description>
-<quantity_in_stock>50</quantity_in_stock>
+<quantity_in_stock>48</quantity_in_stock>
 <param name="Бренд">Hoco</param>
 <param name="Аудіо товари">Навушники USB C</param>
 <param name="Опт від 2 шт">$2.4</param>
@@ -148868,7 +148689,7 @@
 <code>755046</code>
 <name>Дротові навушники Veron V16L, Lightning, з мікрофоном</name>
 <description><![CDATA[Дротові навушники Veron V16L, Lightning, з мікрофоном призначені для прослуховування музики та телефонних розмов. Дротове підключення забезпечує стабільну передачу звуку без потреби заряджати навушники. Вбудований у кабель мікрофон дає змогу відповідати на дзвінки.]]></description>
-<quantity_in_stock>106</quantity_in_stock>
+<quantity_in_stock>105</quantity_in_stock>
 <param name="Бренд">VERON</param>
 <param name="Аудіо товари">Навушники Lightning</param>
 <param name="Опт від 2 шт">$3.07</param>
@@ -149112,35 +148933,12 @@
 <code>791871</code>
 <name>Портативна Bluetooth-колонка Hoco HT3</name>
 <description><![CDATA[Портативна Bluetooth-колонка Hoco HT3 призначена для бездротового відтворення музики зі смартфона, планшета або іншого Bluetooth-пристрою. Портативне виконання зручне для використання вдома, у поїздках і на відпочинку.]]></description>
-<quantity_in_stock>15</quantity_in_stock>
+<quantity_in_stock>13</quantity_in_stock>
 <param name="Бренд">Hoco</param>
 <param name="Опт від 2 шт">$20.16</param>
 <param name="Опт від 3 шт">$19.74</param>
 <param name="Опт від 5 шт">$19.32</param>
 <param name="Drop">$21.89</param>
-</offer>
-<offer id="ts000084121" available="true">
-<url>https://kmt5.com.ua/bluetooth-speaker-hoco-ht3-pro</url>
-<price>2250</price>
-<vendorprice>1820</vendorprice>
-<vendorpricedoll>40.17</vendorpricedoll>
-<rrcdoll>49.67</rrcdoll>
-<currencyId>UAH</currencyId>
-<categoryId>31204796</categoryId>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZWEvODgv0KYtMDAwMDg0MTIxXzMuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYTkvYTYv0KYtMDAwMDg0MTIxXzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNWYvZmIv0KYtMDAwMDg0MTIxXzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<vendor>Все</vendor>
-<vendorCode>Ц-000084121</vendorCode>
-<code>791872</code>
-<name>Портативна Bluetooth-колонка Hoco HT3 Pro</name>
-<description><![CDATA[Портативна Bluetooth-колонка Hoco HT3 Pro призначена для бездротового відтворення музики зі смартфона, планшета або іншого Bluetooth-пристрою. Портативне виконання зручне для використання вдома, у поїздках і на відпочинку.]]></description>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Бренд">Hoco</param>
-<param name="Опт від 2 шт">$37.44</param>
-<param name="Опт від 3 шт">$36.66</param>
-<param name="Опт від 5 шт">$35.88</param>
-<param name="Drop">$42.9</param>
 </offer>
 <offer id="ts000083119" available="true">
 <url>https://kmt5.com.ua/bluetooth-speaker-hoco-l23</url>
@@ -149230,7 +149028,7 @@
 <code>778488</code>
 <name>Портативна Bluetooth-колонка K19</name>
 <description><![CDATA[Портативна Bluetooth-колонка K19 призначена для бездротового відтворення музики зі смартфона, планшета або іншого Bluetooth-пристрою. Портативне виконання зручне для використання вдома, у поїздках і на відпочинку.]]></description>
-<quantity_in_stock>9</quantity_in_stock>
+<quantity_in_stock>14</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Аудіо товари">Портативні колонки</param>
 <param name="Опт від 2 шт">$10.08</param>
@@ -149282,7 +149080,7 @@
 <code>778038</code>
 <name>Портативна Bluetooth-колонка SAM02, LED, бездротове заряджання</name>
 <description><![CDATA[Портативна Bluetooth-колонка SAM02, LED, бездротове заряджання призначена для відтворення музики зі смартфона та інших сумісних пристроїв. Автономне живлення дає змогу використовувати акустику вдома, у дорозі або на відпочинку. Основні характеристики: динамік — 40 мм; діапазон частот — 100 Гц - 20 кГц; потужність — 3 Вт; Bluetooth — 5.0; матеріал — ABS+PC; акумулятор — 1000-1200 мА·год.]]></description>
-<quantity_in_stock>3</quantity_in_stock>
+<quantity_in_stock>8</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Опт від 2 шт">$14.11</param>
 <param name="Опт від 3 шт">$13.82</param>
@@ -149334,7 +149132,7 @@
 <code>778032</code>
 <name>Портативна Bluetooth-колонка Snail L39</name>
 <description><![CDATA[Портативна Bluetooth-колонка Snail L39 призначена для бездротового відтворення музики зі смартфона, планшета або іншого Bluetooth-пристрою. Портативне виконання зручне для використання вдома, у поїздках і на відпочинку.]]></description>
-<quantity_in_stock>5</quantity_in_stock>
+<quantity_in_stock>10</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Аудіо товари">Портативні колонки</param>
 <param name="Опт від 2 шт">$7.78</param>
@@ -149358,7 +149156,7 @@
 <code>778033</code>
 <name>Портативна Bluetooth-колонка Snail L39 mini</name>
 <description><![CDATA[Портативна Bluetooth-колонка Snail L39 mini призначена для бездротового відтворення музики зі смартфона, планшета або іншого Bluetooth-пристрою. Портативне виконання зручне для використання вдома, у поїздках і на відпочинку.]]></description>
-<quantity_in_stock>3</quantity_in_stock>
+<quantity_in_stock>8</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Аудіо товари">Портативні колонки</param>
 <param name="Опт від 2 шт">$4.61</param>
@@ -149787,7 +149585,7 @@
 <code>776835</code>
 <name>Зарядний кабель для смарт-годинника 2 pin із затискачем</name>
 <description><![CDATA[Зарядний кабель для смарт-годинника 2 pin із затискачем призначений для заряджання годинників із відповідним зарядним контактом. Основні характеристики: • Тип: зарядний кабель • Сумісність: годинники із зарядним контактом 2 pin із затискачем • Конектор: 2 pin із затискачем • Особливості: конструкція для відповідного зарядного роз’єму]]></description>
-<quantity_in_stock>42</quantity_in_stock>
+<quantity_in_stock>40</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Аксесуари до смарт-годинників">Зарядний пристрій</param>
 <param name="Опт від 3 шт">$0.77</param>
@@ -150029,7 +149827,7 @@
 <code>776832</code>
 <name>Зарядний пристрій для смарт-годинника W26+ 4.0 мм</name>
 <description><![CDATA[Зарядний пристрій для смарт-годинника W26+ 4.0 мм призначений для заряджання W26+. Основні характеристики: • Тип: зарядний пристрій • Сумісність: W26+ • Конектор: 4.0 мм • Особливості: конструкція для відповідного зарядного роз’єму]]></description>
-<quantity_in_stock>26</quantity_in_stock>
+<quantity_in_stock>25</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Аксесуари до смарт-годинників">Зарядний пристрій</param>
 <param name="Опт від 3 шт">$1.15</param>
@@ -151180,10 +150978,10 @@
 </offer>
 <offer id="ts000084070000032051" available="true">
 <url>https://kmt5.com.ua/remnets-armor-magnetic-bracelet-apple-watch-42-mm-44-mm-45-mm-49-mm-carbon-blackblack</url>
-<price>171</price>
+<price>172</price>
 <vendorprice>125</vendorprice>
 <vendorpricedoll>2.74</vendorpricedoll>
-<rrcdoll>3.78</rrcdoll>
+<rrcdoll>3.8</rrcdoll>
 <currencyId>UAH</currencyId>
 <categoryId>59885727</categoryId>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYWEvOTUv0KYtMDAwMDg0MDcwXzEyLmpwZzoxMDAwOjEwMDA=.jpg</picture>
@@ -156650,7 +156448,7 @@
 <code>789674</code>
 <name>Ремінець Milanese Loop, міланська петля,  Samsung Galaxy Watch8 — Grey</name>
 <description><![CDATA[Ремінець Milanese Loop призначений для Samsung Galaxy Watch8. Основні характеристики: • Тип: ремінець для смарт-годинника • Сумісність: Samsung Galaxy Watch8 • Конструкція: міланське плетіння • Колір: сірий]]></description>
-<quantity_in_stock>17</quantity_in_stock>
+<quantity_in_stock>15</quantity_in_stock>
 <param name="Марка">Samsung</param>
 <param name="Модель девайса">Watch 8</param>
 <param name="Бренд">Различные</param>
@@ -156833,7 +156631,7 @@
 <code>737826</code>
 <name>Ремінець Milanese Loop, міланська петля,  Xiaomi Mi Band 5/6 — Red</name>
 <description><![CDATA[Ремінець Milanese Loop призначений для Xiaomi Mi Band 5/6. Основні характеристики: • Тип: ремінець для смарт-годинника • Сумісність: Xiaomi Mi Band 5/6 • Конструкція: міланське плетіння • Призначення: заміна штатного ремінця та повсякденне носіння]]></description>
-<quantity_in_stock>4</quantity_in_stock>
+<quantity_in_stock>3</quantity_in_stock>
 <param name="Марка">Xiaomi</param>
 <param name="Модель девайса">Xiaomi Mi Band 5, Xiaomi Mi Band 6</param>
 <param name="Бренд">Различные</param>
@@ -169888,7 +169686,7 @@
 <code>789300</code>
 <name>Bluetooth-аудіоприймач Borofone BC51</name>
 <description><![CDATA[Bluetooth-аудіоприймач Borofone BC51 додає бездротове відтворення аудіо системам із сумісним аудіовходом. Основні характеристики: • Тип: Bluetooth-аудіоприймач • Підключення: Bluetooth 5,0 • Інтерфейси: AUX 3,5 мм, USB • Призначення: автомобільна або домашня аудіосистема]]></description>
-<quantity_in_stock>13</quantity_in_stock>
+<quantity_in_stock>12</quantity_in_stock>
 <param name="Бренд">Borofone</param>
 <param name="Автоаксесуари">Bluetooth Car Adapter</param>
 <param name="Опт від 3 шт">$3.74</param>
@@ -170738,7 +170536,7 @@
 <code>791327</code>
 <name>Автовізитівка Hoco ZP131</name>
 <description><![CDATA[Автовізитівка Hoco ZP131 використовується для розміщення контактного номера під лобовим склом автомобіля. Основні характеристики: • Тип: паркувальна автовізитівка • Призначення: відображення номера телефону під час паркування]]></description>
-<quantity_in_stock>7</quantity_in_stock>
+<quantity_in_stock>2</quantity_in_stock>
 <param name="Бренд">Hoco</param>
 <param name="Опт від 3 шт">$2.69</param>
 <param name="Опт від 7 шт">$2.63</param>
@@ -171001,60 +170799,6 @@
 <param name="Опт від 7 шт">$6.49</param>
 <param name="Опт від 10 шт">$6.35</param>
 <param name="Drop">$7.15</param>
-</offer>
-<offer id="ts000078700" available="true">
-<url>https://kmt5.com.ua/videoregistrator-hoco-dv4</url>
-<price>1950</price>
-<vendorprice>1657</vendorprice>
-<vendorpricedoll>36.57</vendorpricedoll>
-<rrcdoll>43.05</rrcdoll>
-<currencyId>UAH</currencyId>
-<categoryId>71383016</categoryId>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZmYvNjQv0KYtMDAwMDc4NzAwXzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMDYvMmEv0KYtMDAwMDc4NzAwXzUuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYTIvZmYv0KYtMDAwMDc4NzAwXzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZGMvMWMv0KYtMDAwMDc4NzAwXzMuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMTMvYzUv0KYtMDAwMDc4NzAwXzQuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNTEvMDEv0KYtMDAwMDc4NzAwXzYuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNmYvYzcv0KYtMDAwMDc4NzAwXzcuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<vendor>Hoco</vendor>
-<vendorCode>Ц-000078700</vendorCode>
-<code>778165</code>
-<name>Автомобільний відеореєстратор Hoco DV4</name>
-<description><![CDATA[Автомобільний відеореєстратор Hoco DV4 призначений для відеофіксації подій під час руху або стоянки транспортного засобу. Основні характеристики: • Тип: автомобільний відеореєстратор • Роздільна здатність відео: 480 × 854 • Дисплей: IPS, 4,5″ • Карта пам’яті: до 128 ГБ • Акумулятор: 200 мА·год • Особливості: підтримка задньої камери]]></description>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Бренд">Hoco</param>
-<param name="Опт від 3 шт">$34.08</param>
-<param name="Опт від 7 шт">$33.37</param>
-<param name="Опт від 10 шт">$32.66</param>
-<param name="Drop">$39.05</param>
-</offer>
-<offer id="ts000080107" available="true">
-<url>https://kmt5.com.ua/videoregistrator-hoco-dv9</url>
-<price>1350</price>
-<vendorprice>1097</vendorprice>
-<vendorpricedoll>24.21</vendorpricedoll>
-<rrcdoll>29.8</rrcdoll>
-<currencyId>UAH</currencyId>
-<categoryId>71383016</categoryId>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYTEvZWEv0KYtMDAwMDgwMTA3XzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMTMvM2Mv0KYtMDAwMDgwMTA3XzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvY2UvZTQv0KYtMDAwMDgwMTA3XzMuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNzIvMDUv0KYtMDAwMDgwMTA3XzQuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMjkvNjAv0KYtMDAwMDgwMTA3XzUuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYTQvMmEv0KYtMDAwMDgwMTA3XzYuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZDQvOWUv0KYtMDAwMDgwMTA3XzcuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<vendor>Hoco</vendor>
-<vendorCode>Ц-000080107</vendorCode>
-<code>781903</code>
-<name>Автомобільний відеореєстратор Hoco DV9</name>
-<description><![CDATA[Автомобільний відеореєстратор Hoco DV9 призначений для відеофіксації подій під час руху або стоянки транспортного засобу. Основні характеристики: • Тип: автомобільний відеореєстратор • Роздільна здатність відео: 1280 × 720 • Дисплей: IPS, 3,0″ • Кут огляду: 120° • Акумулятор: 200 мА·год • Матеріали: ABS-пластик]]></description>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Бренд">Hoco</param>
-<param name="Опт від 3 шт">$22.56</param>
-<param name="Опт від 7 шт">$22.09</param>
-<param name="Опт від 10 шт">$21.62</param>
-<param name="Drop">$25.85</param>
 </offer>
 <offer id="ts000079635" available="true">
 <url>https://kmt5.com.ua/beetle-vehicle-hook-baseus-acggjk0g-dark-grey</url>
@@ -172104,7 +171848,7 @@
 <code>789279</code>
 <name>Магнітний автотримач Borofone BH139, на присосці</name>
 <description><![CDATA[Магнітний автотримач Borofone BH139, на присосці призначений для фіксації смартфона в салоні автомобіля. Основні характеристики: • Тип: магнітний автомобільний тримач • Кріплення в автомобілі: вакуумна присоска • Особливості: магнітна фіксація смартфона]]></description>
-<quantity_in_stock>8</quantity_in_stock>
+<quantity_in_stock>6</quantity_in_stock>
 <param name="Бренд">Borofone</param>
 <param name="Опт від 3 шт">$3.7</param>
 <param name="Опт від 7 шт">$3.62</param>
@@ -172370,7 +172114,7 @@
 <code>789670</code>
 <name>Магнітний автотримач Earldom ET-EH259, на повітропровід</name>
 <description><![CDATA[Магнітний автотримач Earldom ET-EH259, на повітропровід призначений для фіксації смартфона в салоні автомобіля. Основні характеристики: • Тип: магнітний автомобільний тримач • Кріплення в автомобілі: решітка повітропроводу • Особливості: магнітна фіксація смартфона]]></description>
-<quantity_in_stock>31</quantity_in_stock>
+<quantity_in_stock>30</quantity_in_stock>
 <param name="Бренд">Earldom</param>
 <param name="Автоаксесуари">Автотримачі</param>
 <param name="Спосіб встановлення">На повітропровід</param>
@@ -172560,7 +172304,7 @@
 <code>790833</code>
 <name>Магнітний автотримач Earldom ET-EH325, на присосці</name>
 <description><![CDATA[Магнітний автотримач Earldom ET-EH325, на присосці призначений для фіксації смартфона в салоні автомобіля. Основні характеристики: • Тип: магнітний автомобільний тримач • Кріплення в автомобілі: вакуумна присоска • Особливості: магнітна фіксація смартфона]]></description>
-<quantity_in_stock>4</quantity_in_stock>
+<quantity_in_stock>2</quantity_in_stock>
 <param name="Бренд">Earldom</param>
 <param name="Автоаксесуари">Автотримачі</param>
 <param name="Спосіб встановлення">На присосці</param>
@@ -172866,7 +172610,7 @@
 <code>791855</code>
 <name>Магнітний автотримач Hoco H57, на дисплей</name>
 <description><![CDATA[Магнітний автотримач Hoco H57, на дисплей призначений для фіксації смартфона в салоні автомобіля. Основні характеристики: • Тип: магнітний автомобільний тримач • Кріплення в автомобілі: автомобільний дисплей • Особливості: магнітна фіксація смартфона]]></description>
-<quantity_in_stock>16</quantity_in_stock>
+<quantity_in_stock>15</quantity_in_stock>
 <param name="Бренд">Hoco</param>
 <param name="Опт від 3 шт">$4.03</param>
 <param name="Опт від 7 шт">$3.95</param>
@@ -173376,7 +173120,7 @@
 <code>778249</code>
 <name>Набір металевих пластин для магнітних тримачів Veron MP48, 2 шт., прямокутні</name>
 <description><![CDATA[Набір металевих пластин для магнітних тримачів Veron MP48, 2 шт., прямокутні використовується разом із магнітним тримачем для фіксації смартфона. Основні характеристики: • Тип: металеві пластини для тримача • Кількість: 2 шт. • Форма: прямокутна • Матеріал: метал]]></description>
-<quantity_in_stock>56</quantity_in_stock>
+<quantity_in_stock>46</quantity_in_stock>
 <param name="Бренд">VERON</param>
 <param name="Опт від 3 шт">$0.53</param>
 <param name="Опт від 7 шт">$0.52</param>
@@ -173562,10 +173306,10 @@
 </offer>
 <offer id="ts000073956000024414" available="true">
 <url>https://kmt5.com.ua/baseus-sujs0300-metal-age-gravity-car-mount-round-air-vent-version-sujs030013-dark-grey</url>
-<price>534</price>
+<price>540</price>
 <vendorprice>374</vendorprice>
 <vendorpricedoll>8.24</vendorpricedoll>
-<rrcdoll>11.78</rrcdoll>
+<rrcdoll>11.91</rrcdoll>
 <currencyId>UAH</currencyId>
 <categoryId>29376332</categoryId>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNjgvMzQv0KYtMDAwMDczOTU2XzcuanBnOjEwMDA6MTAwMA==.jpg</picture>
@@ -173608,7 +173352,7 @@
 <code>787404</code>
 <name>Розсувний автотримач Borofone BH129, на повітропровід</name>
 <description><![CDATA[Розсувний автотримач Borofone BH129, на повітропровід призначений для фіксації смартфона в салоні автомобіля. Основні характеристики: • Тип: розсувний автомобільний тримач • Кріплення в автомобілі: решітка повітропроводу • Особливості: механічні розсувні затискачі]]></description>
-<quantity_in_stock>8</quantity_in_stock>
+<quantity_in_stock>7</quantity_in_stock>
 <param name="Бренд">Borofone</param>
 <param name="Опт від 3 шт">$1.59</param>
 <param name="Опт від 7 шт">$1.56</param>
@@ -174748,7 +174492,7 @@
 <code>774134</code>
 <name>Розсувний автотримач Hoco HW5, на присосці, бездротова зарядка — Black</name>
 <description><![CDATA[Розсувний автотримач Hoco HW5, на присосці, бездротова зарядка призначений для фіксації смартфона в салоні автомобіля. Основні характеристики: • Тип: розсувний автомобільний тримач • Кріплення в автомобілі: вакуумна присоска • Бездротова зарядка: підтримується • Особливості: механічні розсувні затискачі]]></description>
-<quantity_in_stock>6</quantity_in_stock>
+<quantity_in_stock>5</quantity_in_stock>
 <param name="Бренд">Hoco</param>
 <param name="Опт від 3 шт">$7.2</param>
 <param name="Опт від 7 шт">$7.05</param>
@@ -174769,7 +174513,7 @@
 <code>771400</code>
 <name>Розсувний автотримач JY-068, на присосці</name>
 <description><![CDATA[Розсувний автотримач JY-068, на присосці призначений для фіксації смартфона в салоні автомобіля. Основні характеристики: • Тип: розсувний автомобільний тримач • Кріплення в автомобілі: вакуумна присоска • Особливості: механічні розсувні затискачі]]></description>
-<quantity_in_stock>4</quantity_in_stock>
+<quantity_in_stock>3</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Автоаксесуари">Автотримачі</param>
 <param name="Спосіб встановлення">На присосці</param>
@@ -174991,7 +174735,7 @@
 <code>788409</code>
 <name>Розсувний автотримач X01, на повітропровід</name>
 <description><![CDATA[Розсувний автотримач X01, на повітропровід призначений для фіксації смартфона в салоні автомобіля. Основні характеристики: • Тип: розсувний автомобільний тримач • Кріплення в автомобілі: решітка повітропроводу • Особливості: механічні розсувні затискачі]]></description>
-<quantity_in_stock>2</quantity_in_stock>
+<quantity_in_stock>1</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Автоаксесуари">Автотримачі</param>
 <param name="Спосіб встановлення">На повітропровід</param>
@@ -175239,32 +174983,6 @@
 <param name="Опт від 5 шт">$4.14</param>
 <param name="Drop">$4.95</param>
 </offer>
-<offer id="ts000081330000030077" available="true">
-<url>https://kmt5.com.ua/igrushka-3d-ruchka-v-komplekte-s-plastikom-3h-tsvetov-blue</url>
-<price>550</price>
-<vendorprice>371</vendorprice>
-<vendorpricedoll>8.19</vendorpricedoll>
-<rrcdoll>12.14</rrcdoll>
-<currencyId>UAH</currencyId>
-<categoryId>75087609</categoryId>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNmIvYTQv0KYtMDAwMDgxMzMwXzE0LmpwZzoxMDAwOjEwMDA=.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZmEvMDAv0KYtMDAwMDgxMzMwXzE1LmpwZzoxMDAwOjEwMDA=.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZTYvZGMv0KYtMDAwMDgxMzMwXzMuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMmIvZDYv0KYtMDAwMDgxMzMwXzQuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZTYvNTQv0KYtMDAwMDgxMzMwXzUuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvOWUvNTQv0KYtMDAwMDgxMzMwXzYuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvOGEvNTcv0KYtMDAwMDgxMzMwXzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<vendor>Различные</vendor>
-<vendorCode>Ц-000081330</vendorCode>
-<code>787596</code>
-<name>Дитяча 3D-ручка, пластик 3 кольорів у комплекті — Blue</name>
-<description><![CDATA[Дитяча 3D-ручка дає змогу створювати об’ємні фігури, малюнки та декоративні елементи. У комплекті передбачений пластик трьох кольорів для перших творчих робіт.]]></description>
-<quantity_in_stock>2</quantity_in_stock>
-<param name="Опт від 2 шт">$7.63</param>
-<param name="Опт від 3 шт">$7.47</param>
-<param name="Опт від 5 шт">$7.31</param>
-<param name="Drop">$8.75</param>
-</offer>
 <offer id="ts000081330000030076" available="true">
 <url>https://kmt5.com.ua/igrushka-3d-ruchka-v-komplekte-s-plastikom-3h-tsvetov-pink</url>
 <price>550</price>
@@ -175334,7 +175052,7 @@
 <code>778276</code>
 <name>Дитяча рація Kids Walkie Talkie X23</name>
 <description><![CDATA[Дитяча рація Kids Walkie Talkie X23 призначена для зв’язку під час ігор, прогулянок і сімейних подорожей. Просте керування підходить дітям від 3 років; пристрій дає змогу підтримувати голосовий зв’язок без мобільної мережі в межах робочої дальності.]]></description>
-<quantity_in_stock>2</quantity_in_stock>
+<quantity_in_stock>7</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Опт від 2 шт">$15.17</param>
 <param name="Опт від 3 шт">$14.85</param>
@@ -175437,7 +175155,7 @@
 <code>789239</code>
 <name>Дитячий планшет Hoco HI16, дитячий режим, батьківський контроль — Blue</name>
 <description><![CDATA[Дитячий планшет HOCO HI16 – ідеальний помічник для навчання, творчості та розваг HOCO HI16 створений спеціально для дітей, враховуючи потреби маленьких користувачів і турботу батьків. Це не просто планшет, а безпечний освітньо-розважальний простір, який допомагає дитині навчатися, розвиватися й пізнавати світ у захищеному цифровому середовищі. Основні переваги HOCO HI16 Безпека та батьківський контроль: Дитячий режим обмежує доступ до небажаного контенту та сторонніх програм. Батьки можуть налаштовувати час використання, дозволені додатки та функції, гарантуючи повний контроль і безпеку дитини Дитячий простір: Зручне, дружнє середовище для навчання, ігор і творчості. Малюк може користуватися планшетом без ризику натрапити на небажаний контент Творчі та навчальні додатки: Передвстановлені програми для малювання, музики, розвитку логіки й уяви сприяють творчому мисленню дитини Інтерактивні книги та відео: Стимулюють інтерес до читання, навчання й пізнання навколишнього світу у формі гр]]></description>
-<quantity_in_stock>4</quantity_in_stock>
+<quantity_in_stock>3</quantity_in_stock>
 <param name="Опт від 2 шт">$29.04</param>
 <param name="Опт від 3 шт">$28.44</param>
 <param name="Опт від 5 шт">$27.83</param>
@@ -175707,7 +175425,7 @@
 <code>787908</code>
 <name>Портативна ігрова ретро-консоль R36S, 3,5″ IPS 640×480, 1 ГБ RAM, Linux — Black</name>
 <description><![CDATA[R36S — портативна ретро-консоль на Linux із 3,5-дюймовим IPS-екраном 640×480, процесором Rockchip RK3326 і 1 ГБ оперативної пам’яті. Підтримує емуляцію класичних ігрових систем і карти пам’яті microSD.]]></description>
-<quantity_in_stock>7</quantity_in_stock>
+<quantity_in_stock>5</quantity_in_stock>
 <param name="Опт від 2 шт">$23.33</param>
 <param name="Опт від 3 шт">$22.84</param>
 <param name="Опт від 5 шт">$22.36</param>
@@ -175880,29 +175598,6 @@
 <param name="Опт від 5 шт">$41.86</param>
 <param name="Drop">$50.05</param>
 </offer>
-<offer id="ts000078705" available="true">
-<url>https://kmt5.com.ua/ekshn-kamera-hoco-dv100</url>
-<price>1167</price>
-<vendorprice>864</vendorprice>
-<vendorpricedoll>19.06</vendorpricedoll>
-<rrcdoll>25.76</rrcdoll>
-<currencyId>UAH</currencyId>
-<categoryId>22825303</categoryId>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNjYvNjQv0KYtMDAwMDc4NzA1XzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMWQvN2Ev0KYtMDAwMDc4NzA1XzMuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZTMvZGIv0KYtMDAwMDc4NzA1XzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<vendor>Все</vendor>
-<vendorCode>Ц-000078705</vendorCode>
-<code>778170</code>
-<name>Екшн-камера Hoco DV100</name>
-<description><![CDATA[Компактна екшн-камера з відеозаписом Full HD 1080p для повсякденної зйомки, подорожей і активного відпочинку.]]></description>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Бренд">Hoco</param>
-<param name="Опт від 2 шт">$17.76</param>
-<param name="Опт від 3 шт">$17.39</param>
-<param name="Опт від 5 шт">$17.02</param>
-<param name="Drop">$20.35</param>
-</offer>
 <offer id="ts000082684" available="true">
 <url>https://kmt5.com.ua/ekshn-kamera-hoco-dv105</url>
 <price>1600</price>
@@ -175946,11 +175641,34 @@
 <code>791049</code>
 <name>Ендоскопічна камера 3-в-1, 10 м</name>
 <description><![CDATA[Ендоскопічна камера з кабелем 10 м і підключенням 3-в-1 для детального огляду труб, механізмів і важкодоступних зон.]]></description>
-<quantity_in_stock>1</quantity_in_stock>
+<quantity_in_stock>11</quantity_in_stock>
 <param name="Опт від 2 шт">$9.31</param>
 <param name="Опт від 3 шт">$9.12</param>
 <param name="Опт від 5 шт">$8.92</param>
 <param name="Drop">$10.67</param>
+</offer>
+<offer id="ts000083734" available="true">
+<url>https://kmt5.com.ua/endoskopicheskaya-kamera-5m-3in1</url>
+<price>439</price>
+<vendorprice>322</vendorprice>
+<vendorpricedoll>7.09</vendorpricedoll>
+<rrcdoll>9.69</rrcdoll>
+<currencyId>UAH</currencyId>
+<categoryId>22825303</categoryId>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvOWIvNWUv0KYtMDAwMDgzNzM0XzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNzUvNWUv0KYtMDAwMDgzNzM0XzQuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMzQvOTAv0KYtMDAwMDgzNzM0XzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYWIvNDgv0KYtMDAwMDgzNzM0XzMuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<vendor>Различные</vendor>
+<vendorCode>Ц-000083734</vendorCode>
+<code>791048</code>
+<name>Ендоскопічна камера 3-в-1, 5 м</name>
+<description><![CDATA[Ендоскопічна камера з кабелем 5 м і підключенням 3-в-1 для огляду важкодоступних місць, труб, техніки та механізмів.]]></description>
+<quantity_in_stock>1</quantity_in_stock>
+<param name="Опт від 2 шт">$6.6</param>
+<param name="Опт від 3 шт">$6.47</param>
+<param name="Опт від 5 шт">$6.33</param>
+<param name="Drop">$7.57</param>
 </offer>
 <offer id="ts000078764" available="true">
 <url>https://kmt5.com.ua/mini-videokamera-cs06</url>
@@ -177742,7 +177460,7 @@
 <vendorCode>Ц-000084327</vendorCode>
 <code>792228</code>
 <name>Пилосос 6635</name>
-<quantity_in_stock>7</quantity_in_stock>
+<quantity_in_stock>6</quantity_in_stock>
 <param name="Опт від 2 шт">$18.72</param>
 <param name="Опт від 3 шт">$18.33</param>
 <param name="Опт від 5 шт">$17.94</param>
@@ -177836,7 +177554,7 @@
 <code>791018</code>
 <name>Портативне радіо Veron PR30</name>
 <description><![CDATA["1. Bluetooth: 5.3; Чіп: JL AC7066A 2. Матеріал: ABS + силіконова кнопка 3. Розмір: 138 * 31.5 * 75.5 мм; Вага: 216.5 г 4. Ємність акумулятора: 1200 мАг; Час заряджання: 4 години 5. Час використання: відтворення MP3 протягом 3,5 годин, відтворення радіо протягом 5 годин 6. Динамік: 45 мм; Потужність: 5 Вт 7. Підтримка карт пам'яті TF та USB-накопичувачів; Підтримка 3,5-мм роз'єму для навушників 8. Діапазон частот: FM87.5 МГц-108 МГц AM520-1710 кГц"]]></description>
-<quantity_in_stock>135</quantity_in_stock>
+<quantity_in_stock>134</quantity_in_stock>
 <param name="Опт від 2 шт">$9.98</param>
 <param name="Опт від 3 шт">$9.78</param>
 <param name="Опт від 5 шт">$9.57</param>
@@ -179045,28 +178763,6 @@
 <param name="Опт від 5 шт">$6.62</param>
 <param name="Drop">$7.92</param>
 </offer>
-<offer id="ts000081192" available="true">
-<url>https://kmt5.com.ua/fen-leafless-hair-drier</url>
-<price>1200</price>
-<vendorprice>887</vendorprice>
-<vendorpricedoll>19.57</vendorpricedoll>
-<rrcdoll>26.49</rrcdoll>
-<currencyId>UAH</currencyId>
-<categoryId>16918768</categoryId>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMmUvOWEv0KYtMDAwMDgxMTkyXzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNjAvODAv0KYtMDAwMDgxMTkyXzMuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYjAvMDUv0KYtMDAwMDgxMTkyXzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<vendor>Различные</vendor>
-<vendorCode>Ц-000081192</vendorCode>
-<code>786520</code>
-<name>Безлопатевий фен 5 в 1</name>
-<description><![CDATA[Фен для швидкого сушіння та укладання волосся. Зручний для щоденного використання вдома або в салоні.]]></description>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Опт від 2 шт">$18.24</param>
-<param name="Опт від 3 шт">$17.86</param>
-<param name="Опт від 5 шт">$17.48</param>
-<param name="Drop">$20.9</param>
-</offer>
 <offer id="ts000079289000027073" available="true">
 <url>https://kmt5.com.ua/vyipryamitel-dlya-pryamyih-i-vyuschihsya-volos-hoco-hp41-white</url>
 <price>1050</price>
@@ -179238,7 +178934,7 @@
 <code>787389</code>
 <name>Електробритва для голови Suttik 372</name>
 <description><![CDATA[Акумуляторна електробритва для гоління голови та догляду за тілом. Зручна для використання вдома та в дорозі.]]></description>
-<quantity_in_stock>44</quantity_in_stock>
+<quantity_in_stock>43</quantity_in_stock>
 <param name="Опт від 2 шт">$15.55</param>
 <param name="Опт від 3 шт">$15.23</param>
 <param name="Опт від 5 шт">$14.9</param>
@@ -179490,7 +179186,7 @@
 <code>787409</code>
 <name>Масажер Hoco HP51</name>
 <description><![CDATA[Масажер для догляду та розслаблення. Підходить для домашнього використання після роботи, тренувань або тривалого навантаження.]]></description>
-<quantity_in_stock>5</quantity_in_stock>
+<quantity_in_stock>4</quantity_in_stock>
 <param name="Опт від 2 шт">$14.21</param>
 <param name="Опт від 3 шт">$13.91</param>
 <param name="Опт від 5 шт">$13.62</param>
@@ -180954,7 +180650,7 @@
 <code>790042</code>
 <name>Магнітний тримач для телефона Hoco H102 Whale, складаний, для смартфонів 4,5–7″ — Metal Grey</name>
 <description><![CDATA[Hoco H102 Whale — компактний магнітний тримач із корпусом із цинкового сплаву. Підходить для смартфонів 4,5–7″ та складається до товщини близько 10 мм.]]></description>
-<quantity_in_stock>22</quantity_in_stock>
+<quantity_in_stock>21</quantity_in_stock>
 <param name="Опт від 3 шт">$5.28</param>
 <param name="Опт від 5 шт">$5.17</param>
 <param name="Опт від 7 шт">$5.06</param>
@@ -181153,27 +180849,6 @@
 <name>Магнітний тримач-кільце для телефона, MagSafe, декоративний «Colorful» — Blue</name>
 <description><![CDATA[Магнітний тримач-кільце для телефона, MagSafe, декоративний «Colorful» фіксує смартфон у зручному положенні для перегляду відео, дзвінків, навігації або знімання. Магнітне кріплення спрощує встановлення сумісного смартфона.]]></description>
 <quantity_in_stock>2</quantity_in_stock>
-<param name="Опт від 3 шт">$1.34</param>
-<param name="Опт від 5 шт">$1.32</param>
-<param name="Опт від 7 шт">$1.29</param>
-<param name="Drop">$1.54</param>
-</offer>
-<offer id="ts000075737000024519" available="true">
-<url>https://kmt5.com.ua/pdstavka-dlya-telefonu-ring-with-magsafe-colorful-gold</url>
-<price>150</price>
-<vendorprice>66</vendorprice>
-<vendorpricedoll>1.44</vendorpricedoll>
-<rrcdoll>3.31</rrcdoll>
-<currencyId>UAH</currencyId>
-<categoryId>52765482</categoryId>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYzkvZmEv0KYtMDAwMDc1NzM3XzMuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvOTUvOWUv0KYtMDAwMDc1NzM3XzguanBnOjEwMDA6MTAwMA==.jpg</picture>
-<vendor>Все</vendor>
-<vendorCode>Ц-000075737</vendorCode>
-<code>771094</code>
-<name>Магнітний тримач-кільце для телефона, MagSafe, декоративний «Colorful» — Gold</name>
-<description><![CDATA[Магнітний тримач-кільце для телефона, MagSafe, декоративний «Colorful» фіксує смартфон у зручному положенні для перегляду відео, дзвінків, навігації або знімання. Магнітне кріплення спрощує встановлення сумісного смартфона.]]></description>
-<quantity_in_stock>1</quantity_in_stock>
 <param name="Опт від 3 шт">$1.34</param>
 <param name="Опт від 5 шт">$1.32</param>
 <param name="Опт від 7 шт">$1.29</param>
@@ -182182,7 +181857,7 @@
 <code>786144</code>
 <name>Підставка для телефона та планшета Hoco HD11 Volar, складана, ультратонка, для пристроїв 4,5–7″</name>
 <description><![CDATA[Ультратонка складана підставка Hoco HD11 Volar підходить для смартфонів діагоналлю 4,5–7″. Виготовлена з алюмінієвого сплаву та силікону; розміри у складеному вигляді — 128 × 60 × 5 мм, вага — 77 г. Підходить для використання на столі, кухні або в офісі.]]></description>
-<quantity_in_stock>2</quantity_in_stock>
+<quantity_in_stock>30</quantity_in_stock>
 <param name="Опт від 3 шт">$3.36</param>
 <param name="Опт від 5 шт">$3.29</param>
 <param name="Опт від 7 шт">$3.22</param>
@@ -182283,7 +181958,7 @@
 <code>787593</code>
 <name>Підставка для телефона та планшета S81 — Black</name>
 <description><![CDATA[Підставка для телефона та планшета S81 утримує смартфон або планшет у зручному положенні для перегляду відео, навчання чи відеозв’язку.]]></description>
-<quantity_in_stock>184</quantity_in_stock>
+<quantity_in_stock>179</quantity_in_stock>
 <param name="Опт від 3 шт">$2.02</param>
 <param name="Опт від 5 шт">$1.97</param>
 <param name="Опт від 7 шт">$1.93</param>
@@ -182522,7 +182197,7 @@
 <vendorCode>Ц-000084864</vendorCode>
 <code>793711</code>
 <name>Акумуляторна світлодіодна GL-90 LED лампа E27, 30 Вт з гачком 3 батарейки 18650, аварійна лампочка (USB-C)</name>
-<quantity_in_stock>42</quantity_in_stock>
+<quantity_in_stock>41</quantity_in_stock>
 <param name="Опт від 3 шт">$6.04</param>
 <param name="Опт від 5 шт">$5.91</param>
 <param name="Опт від 7 шт">$5.79</param>
