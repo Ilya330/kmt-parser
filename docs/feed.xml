@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-27 15:53">
+<yml_catalog date="2026-12-28 11:28">
 <shop>
 <name>KMT5</name><company>KMT5</company><url>https://kmt5.com.ua/</url>
 <currencies><currency id="UAH" rate="1"/></currencies>
@@ -588,7 +588,7 @@
 <vendorCode>Ц-000084892</vendorCode>
 <code>793765</code>
 <name>TPU-чохол Fruct Clear Mag— iPhone 17 Pro/iPhone 18 Pro</name>
-<quantity_in_stock>8</quantity_in_stock>
+<quantity_in_stock>6</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 17 Pro, Apple iPhone 18 Pro</param>
@@ -3295,7 +3295,7 @@
 <code>793073</code>
 <name>Чохол Clin Mag з MagSafe — iPhone Duo</name>
 <description><![CDATA[Чохол для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe.]]></description>
-<quantity_in_stock>30</quantity_in_stock>
+<quantity_in_stock>28</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone Duo</param>
@@ -17086,10 +17086,10 @@
 </offer>
 <offer id="ts000084040000031950" available="true">
 <url>https://kmt5.com.ua/rimova-metal-case-iphone-14-pro-max-blue</url>
-<price>310</price>
+<price>317</price>
 <vendorprice>176</vendorprice>
 <vendorpricedoll>3.88</vendorpricedoll>
-<rrcdoll>6.85</rrcdoll>
+<rrcdoll>7.01</rrcdoll>
 <currencyId>UAH</currencyId>
 <categoryId>65522936</categoryId>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYmEvOWQv0KYtMDAwMDg0MDQwXzguanBnOjEwMDA6MTAwMA==.jpg</picture>
@@ -25133,7 +25133,7 @@
 <vendorCode>Ц-000084897</vendorCode>
 <code>793770</code>
 <name>TPU-чохол Fruct Crystal Mag — Phone 17 Pro Max/iPhone 18 Pro Max</name>
-<quantity_in_stock>7</quantity_in_stock>
+<quantity_in_stock>4</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 17 Pro Max, Apple iPhone 18 Pro Max</param>
@@ -25157,7 +25157,7 @@
 <vendorCode>Ц-000084896</vendorCode>
 <code>793769</code>
 <name>TPU-чохол Fruct Crystal Mag— iPhone 17 Pro/iPhone 18 Pro</name>
-<quantity_in_stock>8</quantity_in_stock>
+<quantity_in_stock>6</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 17 Pro, Apple iPhone 18 Pro</param>
@@ -25205,7 +25205,7 @@
 <vendorCode>Ц-000084899</vendorCode>
 <code>793772</code>
 <name>TPU-чохол Fruct Guard — Phone 17 Pro Max/iPhone 18 Pro Max</name>
-<quantity_in_stock>8</quantity_in_stock>
+<quantity_in_stock>6</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 17 Pro Max, Apple iPhone 18 Pro Max</param>
@@ -35606,10 +35606,10 @@
 </offer>
 <offer id="ts000077302000028463" available="true">
 <url>https://kmt5.com.ua/uag-adventure-magnetic-case-iphone-14-pro-61-black</url>
-<price>285</price>
+<price>292</price>
 <vendorprice>168</vendorprice>
 <vendorpricedoll>3.71</vendorpricedoll>
-<rrcdoll>6.31</rrcdoll>
+<rrcdoll>6.46</rrcdoll>
 <currencyId>UAH</currencyId>
 <categoryId>65522936</categoryId>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvOGQvZjEv0KYtMDAwMDc3MzAyXzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
@@ -43231,7 +43231,7 @@
 <price>113</price>
 <vendorprice>66</vendorprice>
 <vendorpricedoll>1.44</vendorpricedoll>
-<rrcdoll>2.49</rrcdoll>
+<rrcdoll>2.51</rrcdoll>
 <currencyId>UAH</currencyId>
 <categoryId>7649743</categoryId>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvODgvZWYv0KYtMDAwMDc1ODAwXzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
@@ -45114,6 +45114,31 @@
 <param name="Опт від 10 шт">$2.3</param>
 <param name="Drop">$2.75</param>
 </offer>
+<offer id="ts000082295" available="true">
+<url>https://kmt5.com.ua/carbon-case-with-magsafe-iphone-1212-pro</url>
+<price>297</price>
+<vendorprice>171</vendorprice>
+<vendorpricedoll>3.78</vendorpricedoll>
+<rrcdoll>6.57</rrcdoll>
+<currencyId>UAH</currencyId>
+<categoryId>36174719</categoryId>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNDIvOTUv0KYtMDAwMDgyMjk1XzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvN2UvYjgv0KYtMDAwMDgyMjk1XzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
+<vendor>Apple</vendor>
+<vendorCode>Ц-000082295</vendorCode>
+<code>788346</code>
+<name>Карбоновий чохол з MagSafe — iPhone 12 / 12 Pro</name>
+<description><![CDATA[Чохол для iPhone 12 для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe.]]></description>
+<quantity_in_stock>1</quantity_in_stock>
+<param name="Форм-фактор">Накладка</param>
+<param name="Марка">Apple</param>
+<param name="Модель девайса">Apple iPhone 12 6.1&quot;, Apple iPhone 12 Pro 6.1&quot;</param>
+<param name="Бренд">Apple</param>
+<param name="Опт від 5 шт">$3.52</param>
+<param name="Опт від 7 шт">$3.45</param>
+<param name="Опт від 10 шт">$3.38</param>
+<param name="Drop">$4.04</param>
+</offer>
 <offer id="ts000082298" available="true">
 <url>https://kmt5.com.ua/carbon-case-with-magsafe-iphone-13-pro-max</url>
 <price>297</price>
@@ -45129,7 +45154,7 @@
 <code>788349</code>
 <name>Карбоновий чохол з MagSafe — iPhone 13 Pro Max</name>
 <description><![CDATA[Чохол для iPhone 13 Pro Max для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe.]]></description>
-<quantity_in_stock>2</quantity_in_stock>
+<quantity_in_stock>3</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 13 Pro Max 6.7&quot;</param>
@@ -68961,31 +68986,6 @@
 <param name="Опт від 10 шт">$2.3</param>
 <param name="Drop">$2.75</param>
 </offer>
-<offer id="ts000080622" available="true">
-<url>https://kmt5.com.ua/black-hybrid-case-with-magsafe-iphone-16-pro-max</url>
-<price>187</price>
-<vendorprice>117</vendorprice>
-<vendorpricedoll>2.58</vendorpricedoll>
-<rrcdoll>4.14</rrcdoll>
-<currencyId>UAH</currencyId>
-<categoryId>60652165</categoryId>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNjAvZTAv0KYtMDAwMDgwNjIyXzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNDkvOTQv0KYtMDAwMDgwNjIyXzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<vendor>Все</vendor>
-<vendorCode>Ц-000080622</vendorCode>
-<code>785225</code>
-<name>Чорний Hybrid чохол з MagSafe — iPhone 16 Pro Max</name>
-<description><![CDATA[Чохол для iPhone 16 Pro Max для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe.]]></description>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Форм-фактор">Накладка</param>
-<param name="Марка">Apple</param>
-<param name="Модель девайса">Apple iPhone 16 Pro Max</param>
-<param name="Бренд">Apple</param>
-<param name="Опт від 5 шт">$2.4</param>
-<param name="Опт від 7 шт">$2.35</param>
-<param name="Опт від 10 шт">$2.3</param>
-<param name="Drop">$2.75</param>
-</offer>
 <offer id="ts000081747" available="true">
 <url>https://kmt5.com.ua/black-hybrid-case-with-magsafe-iphone-16e</url>
 <price>188</price>
@@ -70036,7 +70036,7 @@
 <code>789941</code>
 <name>Чохол AG Glass з MagSafe — iPhone 17 Pro Max/iPhone 18 Pro Max — Orange</name>
 <description><![CDATA[Чохол для iPhone 17 Pro Max/iPhone 18 Pro Max для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe.]]></description>
-<quantity_in_stock>2</quantity_in_stock>
+<quantity_in_stock>1</quantity_in_stock>
 <param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 17 Pro Max, Apple iPhone 18 Pro Max</param>
@@ -75712,10 +75712,10 @@
 </offer>
 <offer id="ts000083856000031721" available="true">
 <url>https://kmt5.com.ua/gloss-case-with-magsafe-iphone-11-pro-max-black</url>
-<price>159</price>
+<price>158</price>
 <vendorprice>91</vendorprice>
 <vendorpricedoll>2.01</vendorpricedoll>
-<rrcdoll>3.51</rrcdoll>
+<rrcdoll>3.5</rrcdoll>
 <currencyId>UAH</currencyId>
 <categoryId>32288668</categoryId>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMWMvNjIv0KYtMDAwMDgzODU2XzMuanBnOjEwMDA6MTAwMA==.jpg</picture>
@@ -75726,7 +75726,7 @@
 <name>Чохол Gloss з MagSafe — iPhone 11 Pro Max — Black</name>
 <description><![CDATA[Чохол для iPhone 11 Pro Max для щоденного захисту корпусу смартфона від подряпин, потертостей і дрібних пошкоджень. Сумісний із магнітними аксесуарами MagSafe.]]></description>
 <quantity_in_stock>1</quantity_in_stock>
-<param name="Форм фактор">Накладка</param>
+<param name="Форм-фактор">Накладка</param>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 11 Pro Max</param>
 <param name="Бренд">Apple</param>
@@ -85813,10 +85813,10 @@
 </offer>
 <offer id="ts000083158000031101" available="true">
 <url>https://kmt5.com.ua/swarovski-case-with-magsafe-iphone-17-pro-pink</url>
-<price>381</price>
+<price>383</price>
 <vendorprice>229</vendorprice>
 <vendorpricedoll>5.05</vendorpricedoll>
-<rrcdoll>8.43</rrcdoll>
+<rrcdoll>8.48</rrcdoll>
 <currencyId>UAH</currencyId>
 <categoryId>54622491</categoryId>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYWMvNzMv0KYtMDAwMDgzMTU4XzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
@@ -103647,7 +103647,7 @@
 <code>788038</code>
 <name>Захисне скло Remax HD GL-27 для iPhone 17 Pro Max/iPhone 18 Pro Max чорне</name>
 <description><![CDATA[Захисне скло для iPhone 17 Pro Max/iPhone 18 Pro Max допомагає захистити дисплей від подряпин, потертостей і дрібних ударів під час щоденного використання.]]></description>
-<quantity_in_stock>54</quantity_in_stock>
+<quantity_in_stock>52</quantity_in_stock>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 17 Pro Max, Apple iPhone 18 Pro Max</param>
 <param name="Бренд">Remax</param>
@@ -103813,7 +103813,7 @@
 <code>781009</code>
 <name>Захисне скло Remax Privacy GL-27 для iPhone 13 Pro Max / 14 Plus 6.1&quot;, чорне</name>
 <description><![CDATA[Захисне скло Privacy для iPhone 13 Pro Max / 14 Plus 6.1" обмежує огляд екрана збоку та допомагає захистити дисплей від подряпин і потертостей.]]></description>
-<quantity_in_stock>9</quantity_in_stock>
+<quantity_in_stock>5</quantity_in_stock>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 14 Plus 6.7&quot;, Apple iPhone 13 Pro Max 6.7&quot;</param>
 <param name="Бренд">Remax</param>
@@ -103840,7 +103840,7 @@
 <code>781006</code>
 <name>Захисне скло Remax Privacy GL-27 для iPhone 15 Pro Max, чорне</name>
 <description><![CDATA[Захисне скло Privacy для iPhone 15 Pro Max обмежує огляд екрана збоку та допомагає захистити дисплей від подряпин і потертостей.]]></description>
-<quantity_in_stock>8</quantity_in_stock>
+<quantity_in_stock>2</quantity_in_stock>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 15 Pro Max</param>
 <param name="Бренд">Remax</param>
@@ -103867,7 +103867,7 @@
 <code>781005</code>
 <name>Захисне скло Remax Privacy GL-27 для iPhone 15 Pro, чорне</name>
 <description><![CDATA[Захисне скло Privacy для iPhone 15 Pro обмежує огляд екрана збоку та допомагає захистити дисплей від подряпин і потертостей.]]></description>
-<quantity_in_stock>24</quantity_in_stock>
+<quantity_in_stock>18</quantity_in_stock>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 15 Pro</param>
 <param name="Бренд">Remax</param>
@@ -103894,7 +103894,7 @@
 <code>781377</code>
 <name>Захисне скло Remax Privacy GL-27 для iPhone 16 Pro Max, чорне</name>
 <description><![CDATA[Захисне скло Privacy для iPhone 16 Pro Max обмежує огляд екрана збоку та допомагає захистити дисплей від подряпин і потертостей.]]></description>
-<quantity_in_stock>22</quantity_in_stock>
+<quantity_in_stock>16</quantity_in_stock>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 16 Pro Max</param>
 <param name="Бренд">Remax</param>
@@ -103921,7 +103921,7 @@
 <code>781376</code>
 <name>Захисне скло Remax Privacy GL-27 для iPhone 16 Pro/17, чорне</name>
 <description><![CDATA[Захисне скло Privacy для iPhone 16 Pro/17 обмежує огляд екрана збоку та допомагає захистити дисплей від подряпин і потертостей.]]></description>
-<quantity_in_stock>23</quantity_in_stock>
+<quantity_in_stock>17</quantity_in_stock>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 16 Pro, Apple iPhone 17</param>
 <param name="Бренд">Remax</param>
@@ -103975,7 +103975,7 @@
 <code>788035</code>
 <name>Захисне скло Remax Privacy GL-27 для iPhone 17 Pro Max, чорне</name>
 <description><![CDATA[Захисне скло Privacy для iPhone 17 Pro Max обмежує огляд екрана збоку та допомагає захистити дисплей від подряпин і потертостей.]]></description>
-<quantity_in_stock>45</quantity_in_stock>
+<quantity_in_stock>37</quantity_in_stock>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 17 Pro Max</param>
 <param name="Бренд">Remax</param>
@@ -104002,7 +104002,7 @@
 <code>788036</code>
 <name>Захисне скло Remax Privacy GL-27 для iPhone 17 Pro, чорне</name>
 <description><![CDATA[Захисне скло Privacy для iPhone 17 Pro обмежує огляд екрана збоку та допомагає захистити дисплей від подряпин і потертостей.]]></description>
-<quantity_in_stock>21</quantity_in_stock>
+<quantity_in_stock>13</quantity_in_stock>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 17 Pro</param>
 <param name="Бренд">Remax</param>
@@ -104028,7 +104028,7 @@
 <vendorCode>Ц-000084665</vendorCode>
 <code>793359</code>
 <name>Захисне скло Remax Privacy Tempered Glass GL-27 iPhone 18 Pro 6.3&quot;</name>
-<quantity_in_stock>50</quantity_in_stock>
+<quantity_in_stock>40</quantity_in_stock>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 18 Pro</param>
 <param name="Бренд">Remax</param>
@@ -104054,7 +104054,7 @@
 <vendorCode>Ц-000084666</vendorCode>
 <code>793360</code>
 <name>Захисне скло Remax Privacy Tempered Glass GL-27 iPhone 18 Pro Max 6.9&quot;</name>
-<quantity_in_stock>76</quantity_in_stock>
+<quantity_in_stock>66</quantity_in_stock>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone 18 Pro Max</param>
 <param name="Бренд">Remax</param>
@@ -104127,7 +104127,7 @@
 <code>793084</code>
 <name>Захисне скло 2.5D HD для iPhone Duo</name>
 <description><![CDATA[Захисне скло Privacy для iPhone Ultra обмежує огляд екрана збоку та допомагає захистити дисплей від подряпин і потертостей.]]></description>
-<quantity_in_stock>55</quantity_in_stock>
+<quantity_in_stock>54</quantity_in_stock>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone Duo</param>
 <param name="Бренд">Различные</param>
@@ -108765,7 +108765,7 @@
 <code>700760</code>
 <name>Захисне скло Veron ESD Big ARC Edge для iPhone XS Max / 11 Pro Max, чорне</name>
 <description><![CDATA[Захисне скло для iPhone XS Max / 11 Pro Max допомагає захистити дисплей від подряпин, потертостей і дрібних ударів під час щоденного використання.]]></description>
-<quantity_in_stock>93</quantity_in_stock>
+<quantity_in_stock>94</quantity_in_stock>
 <param name="Марка">Apple</param>
 <param name="Модель девайса">Apple iPhone Xs Max, Apple iPhone 11 Pro Max</param>
 <param name="Бренд">VERON</param>
@@ -110602,10 +110602,10 @@
 </offer>
 <offer id="ts000075920000024702" available="true">
 <url>https://kmt5.com.ua/sumka-156-162-wiwu-pioneer-pro-handbag-bag-nv-black</url>
-<price>899</price>
+<price>1505</price>
 <vendorprice>862</vendorprice>
 <vendorpricedoll>19.06</vendorpricedoll>
-<rrcdoll>19.89</rrcdoll>
+<rrcdoll>33.3</rrcdoll>
 <currencyId>UAH</currencyId>
 <categoryId>71284098</categoryId>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMzEvMTEv0KYtMDAwMDc1OTIwXzMuanBnOjEwMDA6MTAwMA==.jpg</picture>
@@ -110621,7 +110621,7 @@
 <param name="Опт від 5 шт">$16.7</param>
 <param name="Опт від 7 шт">$16.36</param>
 <param name="Опт від 10 шт">$16.01</param>
-<param name="Drop">$19.14</param>
+<param name="Drop">$20.35</param>
 </offer>
 <offer id="ts000081325000029805" available="true">
 <url>https://kmt5.com.ua/glitter-protective-case-macbook-air-133-a1932-a2179-a2337-clear</url>
@@ -114073,10 +114073,10 @@
 </offer>
 <offer id="ts000078834" available="true">
 <url>https://kmt5.com.ua/nochnoy-svetilnik-317</url>
-<price>500</price>
+<price>441</price>
 <vendorprice>303</vendorprice>
 <vendorpricedoll>6.7</vendorpricedoll>
-<rrcdoll>11.06</rrcdoll>
+<rrcdoll>9.75</rrcdoll>
 <currencyId>UAH</currencyId>
 <categoryId>36525104</categoryId>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZGEvY2Ev0KYtMDAwMDc4ODM0XzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
@@ -114094,7 +114094,7 @@
 <param name="Опт від 3 шт">$7.39</param>
 <param name="Опт від 5 шт">$7.24</param>
 <param name="Опт від 7 шт">$7.08</param>
-<param name="Drop">$8.47</param>
+<param name="Drop">$7.15</param>
 </offer>
 <offer id="ts000070674000019122" available="true">
 <url>https://kmt5.com.ua/nochnoy-svetilnik-neon-amazing-among-us-green</url>
@@ -114639,10 +114639,10 @@
 </offer>
 <offer id="ts000083980000031769" available="true">
 <url>https://kmt5.com.ua/brelok-strawberry-necklace</url>
-<price>100</price>
+<price>94</price>
 <vendorprice>52</vendorprice>
 <vendorpricedoll>1.13</vendorpricedoll>
-<rrcdoll>2.21</rrcdoll>
+<rrcdoll>2.09</rrcdoll>
 <currencyId>UAH</currencyId>
 <categoryId>26128749</categoryId>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMmIvZDEv0KYtMDAwMDgzOTgwXzMuanBnOjEwMDA6MTAwMA==.jpg</picture>
@@ -114657,14 +114657,14 @@
 <param name="Опт від 3 шт">$1.15</param>
 <param name="Опт від 5 шт">$1.13</param>
 <param name="Опт від 7 шт">$1.1</param>
-<param name="Drop">$1.32</param>
+<param name="Drop">$1.21</param>
 </offer>
 <offer id="ts000083980000032118" available="true">
 <url>https://kmt5.com.ua/brelok-strawberry-pearl</url>
-<price>100</price>
+<price>94</price>
 <vendorprice>52</vendorprice>
 <vendorpricedoll>1.13</vendorpricedoll>
-<rrcdoll>2.21</rrcdoll>
+<rrcdoll>2.09</rrcdoll>
 <currencyId>UAH</currencyId>
 <categoryId>26128749</categoryId>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMzMvNGYv0KYtMDAwMDgzOTgwXzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
@@ -114679,14 +114679,14 @@
 <param name="Опт від 3 шт">$1.15</param>
 <param name="Опт від 5 шт">$1.13</param>
 <param name="Опт від 7 шт">$1.1</param>
-<param name="Drop">$1.32</param>
+<param name="Drop">$1.21</param>
 </offer>
 <offer id="ts000082632000031252" available="true">
 <url>https://kmt5.com.ua/shnurok-na-sheyu-multicore-marina-green</url>
-<price>200</price>
+<price>206</price>
 <vendorprice>112</vendorprice>
 <vendorpricedoll>2.47</vendorpricedoll>
-<rrcdoll>4.43</rrcdoll>
+<rrcdoll>4.56</rrcdoll>
 <currencyId>UAH</currencyId>
 <categoryId>26128749</categoryId>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvODYvODQv0KYtMDAwMDgyNjMyXzYuanBnOjEwMDA6MTAwMA==.jpg</picture>
@@ -114702,7 +114702,7 @@
 <param name="Опт від 3 шт">$2.4</param>
 <param name="Опт від 5 шт">$2.35</param>
 <param name="Опт від 7 шт">$2.3</param>
-<param name="Drop">$2.75</param>
+<param name="Drop">$2.64</param>
 </offer>
 <offer id="ts000079358000031020" available="true">
 <url>https://kmt5.com.ua/shnurok-na-sheyu-round-clip-blue</url>
@@ -121279,10 +121279,10 @@
 </offer>
 <offer id="ts000084342" available="true">
 <url>https://kmt5.com.ua/kabel-lightning-24-a-1-m-hoco-x89</url>
-<price>54</price>
+<price>61</price>
 <vendorprice>40</vendorprice>
 <vendorpricedoll>0.88</vendorpricedoll>
-<rrcdoll>1.2</rrcdoll>
+<rrcdoll>1.36</rrcdoll>
 <currencyId>UAH</currencyId>
 <categoryId>23161731</categoryId>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvM2UvNGIv0KYtMDAwMDg0MzQyXzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
@@ -121298,7 +121298,7 @@
 <param name="Опт від 5 шт">$0.72</param>
 <param name="Опт від 7 шт">$0.71</param>
 <param name="Опт від 10 шт">$0.69</param>
-<param name="Drop">$0.83</param>
+<param name="Drop">$0.94</param>
 </offer>
 <offer id="ts000082097" available="true">
 <url>https://kmt5.com.ua/kabel-usb-c-to-c-60w-1m-hoco-x121</url>
@@ -122796,7 +122796,7 @@
 <code>790654</code>
 <name>Адаптер USB-C — USB-C+3,5 мм — Hoco UPA34</name>
 <description><![CDATA[Аудіоадаптер для підключення навушників, гарнітури або акустики з роз’ємом 3,5 мм до сумісного пристрою.]]></description>
-<quantity_in_stock>40</quantity_in_stock>
+<quantity_in_stock>41</quantity_in_stock>
 <param name="Бренд">Hoco</param>
 <param name="Опт від 5 шт">$2.59</param>
 <param name="Опт від 7 шт">$2.54</param>
@@ -127738,10 +127738,10 @@
 </offer>
 <offer id="ts000083726" available="true">
 <url>https://kmt5.com.ua/car-charger-83w-1u-1c-earldom-escc44</url>
-<price>350</price>
+<price>282</price>
 <vendorprice>182</vendorprice>
 <vendorpricedoll>4.02</vendorpricedoll>
-<rrcdoll>7.74</rrcdoll>
+<rrcdoll>6.24</rrcdoll>
 <currencyId>UAH</currencyId>
 <categoryId>36953857</categoryId>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMGMvOGMv0KYtMDAwMDgzNzI2XzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
@@ -127766,14 +127766,14 @@
 <param name="Опт від 5 шт">$4.32</param>
 <param name="Опт від 7 шт">$4.23</param>
 <param name="Опт від 10 шт">$4.14</param>
-<param name="Drop">$4.95</param>
+<param name="Drop">$4.29</param>
 </offer>
 <offer id="ts000082292" available="true">
 <url>https://kmt5.com.ua/car-charger-24a-1u-1c-earldom-escc46</url>
-<price>300</price>
+<price>244</price>
 <vendorprice>157</vendorprice>
 <vendorpricedoll>3.47</vendorpricedoll>
-<rrcdoll>6.64</rrcdoll>
+<rrcdoll>5.39</rrcdoll>
 <currencyId>UAH</currencyId>
 <categoryId>88941842</categoryId>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNGQvMWYv0KYtMDAwMDgyMjkyXzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
@@ -127799,7 +127799,7 @@
 <param name="Опт від 5 шт">$3.41</param>
 <param name="Опт від 7 шт">$3.34</param>
 <param name="Опт від 10 шт">$3.27</param>
-<param name="Drop">$3.91</param>
+<param name="Drop">$3.71</param>
 </offer>
 <offer id="ts000082287" available="true">
 <url>https://kmt5.com.ua/car-charger-24a-1u-1c-earldom-escc47</url>
@@ -127833,10 +127833,10 @@
 </offer>
 <offer id="ts000083425" available="true">
 <url>https://kmt5.com.ua/car-charger-60w-1u-1c-earldom-escc53</url>
-<price>264</price>
+<price>253</price>
 <vendorprice>163</vendorprice>
 <vendorpricedoll>3.61</vendorpricedoll>
-<rrcdoll>5.84</rrcdoll>
+<rrcdoll>5.6</rrcdoll>
 <currencyId>UAH</currencyId>
 <categoryId>36953857</categoryId>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNGYvNTIv0KYtMDAwMDgzNDI1XzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
@@ -127861,14 +127861,14 @@
 <param name="Опт від 5 шт">$3.53</param>
 <param name="Опт від 7 шт">$3.46</param>
 <param name="Опт від 10 шт">$3.39</param>
-<param name="Drop">$4.05</param>
+<param name="Drop">$3.85</param>
 </offer>
 <offer id="ts000083725" available="true">
 <url>https://kmt5.com.ua/car-charger-30w-2u-1c-earldom-escc54</url>
-<price>550</price>
+<price>560</price>
 <vendorprice>361</vendorprice>
 <vendorpricedoll>7.98</vendorpricedoll>
-<rrcdoll>12.17</rrcdoll>
+<rrcdoll>12.4</rrcdoll>
 <currencyId>UAH</currencyId>
 <categoryId>36953857</categoryId>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvOTUvOTgv0KYtMDAwMDgzNzI1XzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
@@ -127893,14 +127893,14 @@
 <param name="Опт від 5 шт">$8.5</param>
 <param name="Опт від 7 шт">$8.32</param>
 <param name="Опт від 10 шт">$8.14</param>
-<param name="Drop">$9.74</param>
+<param name="Drop">$8.53</param>
 </offer>
 <offer id="ts000083724" available="true">
 <url>https://kmt5.com.ua/car-charger-75w1u-1c-earldom-escc55</url>
-<price>450</price>
+<price>499</price>
 <vendorprice>322</vendorprice>
 <vendorpricedoll>7.11</vendorpricedoll>
-<rrcdoll>9.96</rrcdoll>
+<rrcdoll>11.04</rrcdoll>
 <currencyId>UAH</currencyId>
 <categoryId>36953857</categoryId>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNWUvYTMv0KYtMDAwMDgzNzI0XzMuanBnOjEwMDA6MTAwMA==.jpg</picture>
@@ -127919,14 +127919,14 @@
 <param name="Опт від 5 шт">$7.49</param>
 <param name="Опт від 7 шт">$7.33</param>
 <param name="Опт від 10 шт">$7.18</param>
-<param name="Drop">$8.58</param>
+<param name="Drop">$7.59</param>
 </offer>
 <offer id="ts000083376" available="true">
 <url>https://kmt5.com.ua/car-charger-65w1u-1c-earldom-escc56</url>
-<price>538</price>
+<price>448</price>
 <vendorprice>289</vendorprice>
 <vendorpricedoll>6.39</vendorpricedoll>
-<rrcdoll>11.91</rrcdoll>
+<rrcdoll>9.92</rrcdoll>
 <currencyId>UAH</currencyId>
 <categoryId>36953857</categoryId>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvOTQvOTcv0KYtMDAwMDgzMzc2XzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
@@ -127951,7 +127951,7 @@
 <param name="Опт від 5 шт">$7.2</param>
 <param name="Опт від 7 шт">$7.05</param>
 <param name="Опт від 10 шт">$6.9</param>
-<param name="Drop">$8.25</param>
+<param name="Drop">$6.82</param>
 </offer>
 <offer id="ts000081844" available="true">
 <url>https://kmt5.com.ua/car-charger-60w-2pd-qc30-hoco-nz18</url>
@@ -128139,10 +128139,10 @@
 </offer>
 <offer id="ts000075498" available="true">
 <url>https://kmt5.com.ua/azu--2-usb-21-a-</url>
-<price>50</price>
+<price>40</price>
 <vendorprice>26</vendorprice>
 <vendorpricedoll>0.57</vendorpricedoll>
-<rrcdoll>1.11</rrcdoll>
+<rrcdoll>0.88</rrcdoll>
 <currencyId>UAH</currencyId>
 <categoryId>88941842</categoryId>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZWQvMDQv0KYtMDAwMDc1NDk4XzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
@@ -128161,7 +128161,7 @@
 <param name="Опт від 5 шт">$0.67</param>
 <param name="Опт від 7 шт">$0.66</param>
 <param name="Опт від 10 шт">$0.64</param>
-<param name="Drop">$0.77</param>
+<param name="Drop">$0.61</param>
 </offer>
 <offer id="ts000083173" available="true">
 <url>https://kmt5.com.ua/uvlajnitel-starlight-car-charger-5-in-1-d1</url>
@@ -130224,44 +130224,13 @@
 <code>785350</code>
 <name>Мережевий зарядний пристрій Samsung, 45 Вт, USB-A + кабель USB-C, оригінальний</name>
 <description><![CDATA[Мережевий зарядний пристрій для заряджання сумісних смартфонів, планшетів та інших гаджетів. Потужність — до 45 Вт.]]></description>
-<quantity_in_stock>27</quantity_in_stock>
+<quantity_in_stock>29</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Кількість USB портів">1 USB-C</param>
 <param name="Опт від 5 шт">$6.14</param>
 <param name="Опт від 7 шт">$6.02</param>
 <param name="Опт від 10 шт">$5.89</param>
 <param name="Drop">$7.04</param>
-</offer>
-<offer id="ts000083798" available="true">
-<url>https://kmt5.com.ua/power-extension-4u-6p-1c-earldom-essc09</url>
-<price>600</price>
-<vendorprice>503</vendorprice>
-<vendorpricedoll>11.12</vendorpricedoll>
-<rrcdoll>13.27</rrcdoll>
-<currencyId>UAH</currencyId>
-<categoryId>13869335</categoryId>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNmYvMDAv0KYtMDAwMDgzNzk4XzEuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZGUvZGUv0KYtMDAwMDgzNzk4XzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZjIvODgv0KYtMDAwMDgzNzk4XzMuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZWMvMGMv0KYtMDAwMDgzNzk4XzQuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMmMvNDUv0KYtMDAwMDgzNzk4XzUuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMGYvOTkv0KYtMDAwMDgzNzk4XzYuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMDkvZjUv0KYtMDAwMDgzNzk4XzcuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvN2MvODAv0KYtMDAwMDgzNzk4XzguanBnOjEwMDA6MTAwMA==.jpg</picture>
-<picture>https://kmt5.com.ua/images/cHJvZHVjdHMvM2UvYzUv0KYtMDAwMDgzNzk4XzkuanBnOjEwMDA6MTAwMA==.jpg</picture>
-<vendor>Все</vendor>
-<vendorCode>Ц-000083798</vendorCode>
-<code>791141</code>
-<name>Мережевий подовжувач Earldom ES-SC09, 4×USB-A, 6P, USB-C __</name>
-<description><![CDATA[Мережевий фільтр Earldom ES-SC09, 6 розетки, USB-C + 4×USB-A призначений для підключення кількох пристроїв до електромережі.]]></description>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Бренд">Earldom</param>
-<param name="Кількість USB портів">4USB + 1 USB-C</param>
-<param name="Зарядні пристрої">Фільтр живлення</param>
-<param name="Опт від 5 шт">$10.37</param>
-<param name="Опт від 7 шт">$10.15</param>
-<param name="Опт від 10 шт">$9.94</param>
-<param name="Drop">$11.88</param>
 </offer>
 <offer id="ts000081012" available="true">
 <url>https://kmt5.com.ua/power-extension-2u-1p-2c-earldom-essc22</url>
@@ -130353,7 +130322,7 @@
 <code>748318</code>
 <name>Мережевий подовжувач Ldnio SC2311, 20 Вт, 2×USB-A, 2P, USB-C</name>
 <description><![CDATA[Мережевий фільтр Ldnio SC2311, 20 Вт, 2 розетки, USB-C + 2×USB-A призначений для підключення кількох пристроїв до електромережі.]]></description>
-<quantity_in_stock>2</quantity_in_stock>
+<quantity_in_stock>1</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Кількість USB портів">2 U | 1 C | 2 P</param>
 <param name="Зарядні пристрої">Фільтр живлення</param>
@@ -130486,10 +130455,10 @@
 </offer>
 <offer id="ts000056723000009282" available="true">
 <url>https://kmt5.com.ua/usb-hub-hoco-hb1-line-machine-usb-to-4-usb-silver</url>
-<price>290</price>
+<price>443</price>
 <vendorprice>229</vendorprice>
 <vendorpricedoll>5.05</vendorpricedoll>
-<rrcdoll>6.41</rrcdoll>
+<rrcdoll>9.8</rrcdoll>
 <currencyId>UAH</currencyId>
 <categoryId>44564650</categoryId>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYTAvNTYv0KYtMDAwMDU2NzIzXzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
@@ -130506,14 +130475,14 @@
 <param name="Опт від 3 шт">$3.07</param>
 <param name="Опт від 5 шт">$3.01</param>
 <param name="Опт від 7 шт">$2.94</param>
-<param name="Drop">$3.52</param>
+<param name="Drop">$5.39</param>
 </offer>
 <offer id="ts000056723000009281" available="true">
 <url>https://kmt5.com.ua/hoco-hb1-line-machine-usb-hub-4-usb-tarnish</url>
-<price>290</price>
+<price>443</price>
 <vendorprice>229</vendorprice>
 <vendorpricedoll>5.05</vendorpricedoll>
-<rrcdoll>6.41</rrcdoll>
+<rrcdoll>9.8</rrcdoll>
 <currencyId>UAH</currencyId>
 <categoryId>44564650</categoryId>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvMTUvNDUv0KYtMDAwMDU2NzIzXzYuanBnOjEwMDA6MTAwMA==.jpg</picture>
@@ -130530,14 +130499,14 @@
 <param name="Опт від 3 шт">$3.07</param>
 <param name="Опт від 5 шт">$3.01</param>
 <param name="Опт від 7 шт">$2.94</param>
-<param name="Drop">$3.52</param>
+<param name="Drop">$5.39</param>
 </offer>
 <offer id="ts000082755000030704" available="true">
 <url>https://kmt5.com.ua/bezdrotova-misha-wiwu-wm113-white</url>
-<price>400</price>
+<price>479</price>
 <vendorprice>247</vendorprice>
 <vendorpricedoll>5.46</vendorpricedoll>
-<rrcdoll>8.85</rrcdoll>
+<rrcdoll>10.6</rrcdoll>
 <currencyId>UAH</currencyId>
 <categoryId>48368747</categoryId>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvNzUvZjcv0KYtMDAwMDgyNzU1XzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
@@ -130552,7 +130521,7 @@
 <param name="Опт від 3 шт">$5.28</param>
 <param name="Опт від 5 шт">$5.17</param>
 <param name="Опт від 7 шт">$5.06</param>
-<param name="Drop">$6.05</param>
+<param name="Drop">$5.83</param>
 </offer>
 <offer id="ts000083243000031162" available="true">
 <url>https://kmt5.com.ua/portativna-kolonka-borofone-br102-obsidian-black</url>
@@ -132016,7 +131985,7 @@
 <code>786871</code>
 <name>Ігровий геймпад Ipega PG-9666B</name>
 <description><![CDATA[Ігровий геймпад Ipega PG-9666B сумісний з Android, iOS, ПК, Nintendo Switch, PlayStation 3 і PlayStation 4. Підтримує RGB-підсвічування, програмовані кнопки, регулювання тригерів, подвійну вібровіддачу та режим Turbo.]]></description>
-<quantity_in_stock>3</quantity_in_stock>
+<quantity_in_stock>2</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Опт від 3 шт">$21.89</param>
 <param name="Опт від 5 шт">$21.43</param>
@@ -134126,7 +134095,7 @@
 <code>790978</code>
 <name>Кабель 2 м гніздо — штекер 5,5×2,1 мм DC</name>
 <description><![CDATA[Кабель для заряджання та підключення сумісних пристроїв.]]></description>
-<quantity_in_stock>129</quantity_in_stock>
+<quantity_in_stock>127</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Роз'єм підключення">Кабель живлення DC</param>
 <param name="Довжина кабелю">1m</param>
@@ -134198,7 +134167,7 @@
 <code>775031</code>
 <name>Кабель VGA (M) → VGA (M), 1.5 м, з феритовим фільтром — Black</name>
 <description><![CDATA[Кабель VGA (M) → VGA (M), 1.5 м, з феритовим фільтром призначений для надійного з’єднання сумісних пристроїв. Типи роз’ємів, стандарт і довжина наведені в назві товару.]]></description>
-<quantity_in_stock>19</quantity_in_stock>
+<quantity_in_stock>18</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Довжина кабелю">1.5m</param>
 <param name="Комп'ютерні аксесуари">Кабелі</param>
@@ -136665,10 +136634,10 @@
 </offer>
 <offer id="ts000079390000027245" available="true">
 <url>https://kmt5.com.ua/fotofon-veron-2m3m-background-fabric-green</url>
-<price>448</price>
+<price>557</price>
 <vendorprice>410</vendorprice>
 <vendorpricedoll>9.06</vendorpricedoll>
-<rrcdoll>9.91</rrcdoll>
+<rrcdoll>12.32</rrcdoll>
 <currencyId>UAH</currencyId>
 <categoryId>50049047</categoryId>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYzIvYzUv0KYtMDAwMDc5MzkwXzE1LmpwZzoxMDAwOjEwMDA=.jpg</picture>
@@ -136685,7 +136654,7 @@
 <param name="Опт від 2 шт">$6.82</param>
 <param name="Опт від 3 шт">$6.67</param>
 <param name="Опт від 5 шт">$6.53</param>
-<param name="Drop">$7.81</param>
+<param name="Drop">$9.68</param>
 </offer>
 <offer id="ts000079391000027248" available="true">
 <url>https://kmt5.com.ua/fotofon-veron-3m3m-background-fabric-green</url>
@@ -138445,10 +138414,10 @@
 </offer>
 <offer id="ts000083733" available="true">
 <url>https://kmt5.com.ua/akkumulyator-dlya-videosveta-74v-10050-mah-326-wh-f970</url>
-<price>850</price>
+<price>585</price>
 <vendorprice>431</vendorprice>
 <vendorpricedoll>9.53</vendorpricedoll>
-<rrcdoll>18.81</rrcdoll>
+<rrcdoll>12.95</rrcdoll>
 <currencyId>UAH</currencyId>
 <categoryId>50117853</categoryId>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvOWIvOTQv0KYtMDAwMDgzNzMzXzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
@@ -138461,7 +138430,7 @@
 <param name="Опт від 2 шт">$11.23</param>
 <param name="Опт від 3 шт">$11.0</param>
 <param name="Опт від 5 шт">$10.76</param>
-<param name="Drop">$12.87</param>
+<param name="Drop">$10.18</param>
 </offer>
 <offer id="ts000079482" available="true">
 <url>https://kmt5.com.ua/blok-pitaniya-yb100r</url>
@@ -139715,7 +139684,7 @@
 <code>780144</code>
 <name>Блок живлення універсальний HJ-1250 12 В, 5 А с разъемом 5,5 × 2,5 мм</name>
 <description><![CDATA[Блок живлення для LED-відеосвітла та сумісного обладнання, призначений для стабільної роботи від електромережі. Ключові характеристики: адаптер/блок живлення, напруга 12 В, струм 5 А.]]></description>
-<quantity_in_stock>104</quantity_in_stock>
+<quantity_in_stock>107</quantity_in_stock>
 <param name="Бренд">Различные</param>
 <param name="Мережеве обладнання">Зарядні пристрої для роутерів</param>
 <param name="Опт від 2 шт">$2.86</param>
@@ -145444,7 +145413,7 @@
 <code>770455</code>
 <name>Удлинитель на штатив/трипод/монопод Veron M-71, 0,71 м, ¼</name>
 <description><![CDATA[Тримач або кріплення для фото- та відеообладнання, яке допомагає надійно зафіксувати смартфон, камеру, лампу чи аксесуар. Ключові характеристики: висота/довжина до 0,71 м, різьба 1/4″.]]></description>
-<quantity_in_stock>3</quantity_in_stock>
+<quantity_in_stock>4</quantity_in_stock>
 <param name="Бренд">VERON</param>
 <param name="Опт від 2 шт">$3.84</param>
 <param name="Опт від 3 шт">$3.76</param>
@@ -146690,10 +146659,10 @@
 </offer>
 <offer id="ts000080898000030810" available="true">
 <url>https://kmt5.com.ua/bluetooth-garntura-tws-hoco-eq24-white-star</url>
-<price>469</price>
+<price>598</price>
 <vendorprice>410</vendorprice>
 <vendorpricedoll>9.06</vendorpricedoll>
-<rrcdoll>10.38</rrcdoll>
+<rrcdoll>13.23</rrcdoll>
 <currencyId>UAH</currencyId>
 <categoryId>54581499</categoryId>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvYjAvNTUv0KYtMDAwMDgwODk4XzkuanBnOjEwMDA6MTAwMA==.jpg</picture>
@@ -146711,7 +146680,7 @@
 <param name="Опт від 2 шт">$8.45</param>
 <param name="Опт від 3 шт">$8.27</param>
 <param name="Опт від 5 шт">$8.1</param>
-<param name="Drop">$7.92</param>
+<param name="Drop">$9.68</param>
 </offer>
 <offer id="ts000084087" available="true">
 <url>https://kmt5.com.ua/bezdrotov-twsnavushniki-wiwu-o201</url>
@@ -165122,7 +165091,7 @@
 <code>791857</code>
 <name>Смарт-годинник Borofone BD17 — Gold</name>
 <description><![CDATA[Смарт-годинник Borofone BD17 використовується для сповіщень, контролю активності та роботи з функціями підключеного смартфона. Основні характеристики: • Тип: смарт-годинник • Функції: сповіщення зі смартфона]]></description>
-<quantity_in_stock>1</quantity_in_stock>
+<quantity_in_stock>2</quantity_in_stock>
 <param name="Бренд">Borofone</param>
 <param name="Опт від 3 шт">$11.42</param>
 <param name="Опт від 5 шт">$11.19</param>
@@ -169022,10 +168991,10 @@
 </offer>
 <offer id="ts000077144000025146" available="true">
 <url>https://kmt5.com.ua/remnets-rolex-3-bead-unversalniy-22-mm-black</url>
-<price>245</price>
+<price>250</price>
 <vendorprice>131</vendorprice>
 <vendorpricedoll>2.88</vendorpricedoll>
-<rrcdoll>5.41</rrcdoll>
+<rrcdoll>5.53</rrcdoll>
 <currencyId>UAH</currencyId>
 <categoryId>66318281</categoryId>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZjUvOWYv0KYtMDAwMDc3MTQ0XzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
@@ -175291,10 +175260,10 @@
 </offer>
 <offer id="ts000082332" available="true">
 <url>https://kmt5.com.ua/planshet-detskiy-earldom-ettp03</url>
-<price>2200</price>
+<price>2784</price>
 <vendorprice>2049</vendorprice>
 <vendorpricedoll>45.32</vendorpricedoll>
-<rrcdoll>48.67</rrcdoll>
+<rrcdoll>61.6</rrcdoll>
 <currencyId>UAH</currencyId>
 <categoryId>39173668</categoryId>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvODQvODUv0KYtMDAwMDgyMzMyXzIuanBnOjEwMDA6MTAwMA==.jpg</picture>
@@ -175312,7 +175281,7 @@
 <param name="Опт від 2 шт">$37.44</param>
 <param name="Опт від 3 шт">$36.66</param>
 <param name="Опт від 5 шт">$35.88</param>
-<param name="Drop">$42.9</param>
+<param name="Drop">$48.4</param>
 </offer>
 <offer id="ts000067143000008532" available="true">
 <url>https://kmt5.com.ua/planshet-dlya-zapisey-8-rgeek-kids-with-pen-black</url>
@@ -175736,10 +175705,10 @@
 </offer>
 <offer id="ts000078835" available="true">
 <url>https://kmt5.com.ua/nochnik-kolonka-s-bluetooth-k1206</url>
-<price>1950</price>
+<price>2271</price>
 <vendorprice>1560</vendorprice>
 <vendorpricedoll>34.51</vendorpricedoll>
-<rrcdoll>43.14</rrcdoll>
+<rrcdoll>50.25</rrcdoll>
 <currencyId>UAH</currencyId>
 <categoryId>91548169</categoryId>
 <picture>https://kmt5.com.ua/images/cHJvZHVjdHMvZGEvM2Qv0KYtMDAwMDc4ODM1XzQuanBnOjEwMDA6MTAwMA==.jpg</picture>
@@ -175759,7 +175728,7 @@
 <param name="Опт від 3 шт">$32.64</param>
 <param name="Опт від 5 шт">$31.96</param>
 <param name="Опт від 7 шт">$31.28</param>
-<param name="Drop">$37.4</param>
+<param name="Drop">$36.85</param>
 </offer>
 <offer id="ts000080773000029460" available="true">
 <url>https://kmt5.com.ua/igrushka-double-sided-amphibious-stunt-vehicle-jc04-blue</url>
@@ -178782,7 +178751,7 @@
 <code>790014</code>
 <name>Трекер для пошуку речей Hoco E102</name>
 <description><![CDATA[Трекер для пошуку речей Hoco E102 використовується для визначення місцезнаходження речей або транспорту. Основні характеристики: • Тип: трекер для пошуку речей]]></description>
-<quantity_in_stock>3</quantity_in_stock>
+<quantity_in_stock>2</quantity_in_stock>
 <param name="Опт від 3 шт">$9.5</param>
 <param name="Опт від 7 шт">$9.31</param>
 <param name="Опт від 10 шт">$9.11</param>
@@ -179779,7 +179748,7 @@
 <code>791328</code>
 <name>Машинка для стрижки волосся Hoco HP300</name>
 <description><![CDATA[Машинка для стрижки волосся та створення акуратних контурів. Підходить для домашнього та професійного догляду.]]></description>
-<quantity_in_stock>5</quantity_in_stock>
+<quantity_in_stock>4</quantity_in_stock>
 <param name="Опт від 2 шт">$12.38</param>
 <param name="Опт від 3 шт">$12.13</param>
 <param name="Опт від 5 шт">$11.87</param>
